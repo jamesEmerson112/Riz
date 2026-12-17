@@ -1,0 +1,28 @@
+so101 arm host (sim) listening on /tmp/so101-arm.sock; run record /home/user/riz-hermes/main-t1-k01/home/runs/20261217-023243-6b3b56.jsonl
+{"req": "{\"op\": \"ping\"}", "reply": {"ok": true, "arm": "sim", "t": 0.0}}
+{"req": "{\"op\": \"inject\", \"fault\": \"block_shift\", \"params\": {\"dx_mm\": -14.16271451771115, \"dy_mm\": -28.902799575770082}}", "reply": {"ok": true, "fault": {"at": 0.0, "dx_mm": -14.16271451771115, "dy_mm": -28.902799575770082}}}
+{"req": "{\"op\": \"inject\", \"fault\": \"camera_noise\", \"params\": {\"mm\": 6.0}}", "reply": {"ok": true, "fault": {"at": 0.0, "mm": 6.0}}}
+{"req": "{\"op\": \"inject\", \"fault\": \"joint_noise\", \"params\": {\"deg\": 2.0}}", "reply": {"ok": true, "fault": {"at": 0.0, "deg": 2.0}}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 0.0, "load_nm": 0.0}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": 0.0, "shoulder_lift.pos": -95.0, "elbow_flex.pos": 90.0, "wrist_flex.pos": 55.0, "wrist_roll.pos": 90.8, "gripper.pos": 0.0}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 7, "us": 42, "st": "out_of_range"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 0.0, "load_nm": 0.0}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"skill\", \"name\": \"go_home\"}", "reply": {"ok": true, "skill": "go_home", "result": {"arrived": true, "max_err_deg": 0.02, "seconds": 0.0}, "t": 1.5}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.0, "load_nm": 0.027}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"skill\", \"name\": \"approach\"}", "reply": {"ok": true, "skill": "approach", "result": {"arrived": true, "max_err_deg": 0.02, "seconds": 0.0, "steps": 14, "readings": [140, 136, 117, 112, 118, 108, 116, 106, 97, 106, 101, 101, 86, 79, 67], "switched_at_mm": 67, "offset_mm": [0.0, 0.0]}, "t": 15.0}}
+{"req": "{\"op\": \"skill\", \"name\": \"grip\"}", "reply": {"ok": true, "skill": "grip", "result": {"max_err_deg": 0.02, "seconds": 0.0, "grasp": {"holding": false, "gripper": -0.0, "load_nm": 0.23}, "status": [0, 0, 0, 0, 0, 0]}, "t": 15.8}}
+{"req": "{\"op\": \"look\", \"aim_mm\": [0.0, 0.0]}", "reply": {"ok": true, "top": "/home/user/riz-hermes/main-t1-k01/home/frames/look-001-top.png", "side": "/home/user/riz-hermes/main-t1-k01/home/frames/look-001-side.png", "grid_mm": 10, "aim_mm": [0.0, 0.0], "how_to_read": "Top view, arm hidden: up is forward (+dx), left is +dy. The grid's numbers are the dx_mm/dy_mm that aim the arm at that s
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": -0.0, "load_nm": 0.23}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": 3.7908770293076683, "shoulder_lift.pos": -6.09966955590679, "elbow_flex.pos": 32.58789950630073, "wrist_flex.pos": 61.01868320219096, "wrist_roll.pos": 90.8000343432008, "gripper.pos": -0.008246665994654463}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 7, "us": 42, "st": "out_of_range"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": -0.0, "load_nm": 0.23}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"skill\", \"name\": \"release\"}", "reply": {"ok": true, "skill": "release", "result": {"arrived": true, "max_err_deg": 0.02, "seconds": 0.0}, "t": 16.4}}
+{"req": "{\"op\": \"rehearse\", \"candidates\": [], \"inline\": true}", "reply": {"ok": false, "error": "the block is seen at [-24, -43], past the 40 mm the arm may correct: tell the user to move it back near the marked spot"}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.1, "load_nm": 1.464}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": 3.791042821593352, "shoulder_lift.pos": -6.0788149666859885, "elbow_flex.pos": 32.60626166747663, "wrist_flex.pos": 61.01861450209864, "wrist_roll.pos": 90.800047130077, "gripper.pos": 60.05114936173682}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 67, "us": 391, "st": "ok"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.1, "load_nm": 1.464}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"shutdown\"}", "reply": {"ok": true, "bye": true}}

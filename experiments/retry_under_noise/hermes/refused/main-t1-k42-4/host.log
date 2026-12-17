@@ -1,0 +1,7 @@
+so101 arm host (sim) listening on /tmp/so101-arm.sock; run record /home/user/riz-hermes/main-t1-k42/home/runs/20261217-105250-a7576c.jsonl
+{"req": "{\"op\": \"ping\"}", "reply": {"ok": true, "arm": "sim", "t": 0.0}}
+{"req": "{\"op\": \"inject\", \"fault\": \"block_shift\", \"params\": {\"dx_mm\": -13.629211016079147, \"dy_mm\": 3.8938513091781175}}", "reply": {"ok": true, "fault": {"at": 0.0, "dx_mm": -13.629211016079147, "dy_mm": 3.8938513091781175}}}
+{"req": "{\"op\": \"inject\", \"fault\": \"camera_noise\", \"params\": {\"mm\": 6.0}}", "reply": {"ok": true, "fault": {"at": 0.0, "mm": 6.0}}}
+{"req": "{\"op\": \"inject\", \"fault\": \"joint_noise\", \"params\": {\"deg\": 2.0}}", "reply": {"ok": true, "fault": {"at": 0.0, "deg": 2.0}}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 0.0, "load_nm": 0.0}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"shutdown\"}", "reply": {"ok": true, "bye": true}}

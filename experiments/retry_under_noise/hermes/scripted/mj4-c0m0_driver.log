@@ -1,0 +1,502 @@
+{"k": 0, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.9}
+{"k": 1, "outcome": "stopped: block seen out of reach", "picks": 2, "wall_s": 18.6}
+{"k": 2, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.1}
+{"k": 4, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 21.5}
+{"k": 3, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 42.7}
+{"k": 5, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.5}
+{"k": 6, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 33.8}
+{"k": 7, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.7}
+{"k": 8, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.5}
+{"k": 10, "outcome": "held on the first pick", "picks": 1, "wall_s": 14.6}
+{"k": 9, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.6}
+{"k": 11, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.9}
+{"k": 13, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.4}
+{"k": 12, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 78.3}
+{"k": 14, "outcome": "held on the first pick", "picks": 1, "wall_s": 9.9}
+{"k": 15, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.9}
+{"k": 16, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 16.1}
+{"k": 18, "outcome": "held on the first pick", "picks": 1, "wall_s": 16.7}
+{"k": 17, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 44.0}
+{"k": 19, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.0}
+{"k": 20, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.6}
+{"k": 21, "outcome": "held on the first pick", "picks": 1, "wall_s": 17.1}
+{"k": 23, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.8}
+{"k": 24, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.4}
+{"k": 25, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 14.9}
+{"k": 22, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 35.7}
+{"k": 26, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 42.8}
+{"k": 27, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 44.9}
+{"k": 29, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.3}
+{"k": 28, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 62.7}
+{"k": 30, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.7}
+{"k": 31, "outcome": "stopped: block seen out of reach", "picks": 2, "wall_s": 42.5}
+{"k": 33, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.1}
+{"k": 32, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 43.1}
+{"k": 35, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.0}
+{"k": 34, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.0}
+{"k": 36, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.1}
+{"k": 37, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 43.2}
+{"k": 38, "outcome": "held on the first pick", "picks": 1, "wall_s": 22.2}
+{"k": 39, "outcome": "held on the first pick", "picks": 1, "wall_s": 13.5}
+{"k": 40, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.1}
+{"k": 42, "outcome": "held on the first pick", "picks": 1, "wall_s": 7.6}
+{"k": 41, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 42.8}
+{"k": 43, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 45.2}
+{"k": 45, "outcome": "held on the first pick", "picks": 1, "wall_s": 6.9}
+{"k": 46, "outcome": "held on the first pick", "picks": 1, "wall_s": 9.5}
+{"k": 44, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.1}
+{"k": 48, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 9.2}
+{"k": 47, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 41.7}
+{"k": 50, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 17.6}
+{"k": 49, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 41.3}
+{"k": 51, "outcome": "held on the first pick", "picks": 1, "wall_s": 14.3}
+{"k": 52, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 43.2}
+{"k": 54, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 15.3}
+{"k": 53, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 70.1}
+{"k": 55, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 48.7}
+{"k": 56, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.6}
+{"k": 58, "outcome": "held on the first pick", "picks": 1, "wall_s": 17.4}
+{"k": 57, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.9}
+{"k": 59, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.2}
+{"k": 60, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 72.2}
+{"k": 61, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 43.7}
+{"k": 62, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 43.6}
+{"k": 63, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 42.6}
+{"k": 64, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.9}
+{"k": 65, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 49.3}
+{"k": 66, "outcome": "held on the first pick", "picks": 1, "wall_s": 13.5}
+{"k": 67, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 42.2}
+{"k": 68, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.6}
+{"k": 69, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.1}
+{"k": 70, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 44.0}
+{"k": 71, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 43.7}
+{"k": 72, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.7}
+{"k": 74, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.5}
+{"k": 75, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.3}
+{"k": 76, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.3}
+{"k": 73, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.8}
+{"k": 78, "outcome": "held on the first pick", "picks": 1, "wall_s": 6.9}
+{"k": 79, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 11.4}
+{"k": 80, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 12.0}
+{"k": 77, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 32.7}
+{"k": 81, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.9}
+{"k": 82, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.1}
+{"k": 84, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 35.0}
+{"k": 83, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.9}
+{"k": 86, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.2}
+{"k": 85, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.9}
+{"k": 88, "outcome": "held on the first pick", "picks": 1, "wall_s": 9.5}
+{"k": 87, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 63.9}
+{"k": 89, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 54.9}
+{"k": 90, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.1}
+{"k": 91, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.0}
+{"k": 92, "outcome": "held on the first pick", "picks": 1, "wall_s": 11.4}
+{"k": 93, "outcome": "held on the first pick", "picks": 1, "wall_s": 16.3}
+{"k": 95, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.5}
+{"k": 94, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 59.7}
+{"k": 96, "outcome": "held on the first pick", "picks": 1, "wall_s": 5.3}
+{"k": 97, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 7.4}
+{"k": 99, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 8.5}
+{"k": 100, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 8.1}
+{"k": 98, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 24.9}
+{"k": 101, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 5.3}
+{"k": 102, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 103, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.3}
+{"k": 104, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 105, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.5}
+{"k": 106, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 107, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 22.7}
+{"k": 108, "outcome": "held on the first pick", "picks": 1, "wall_s": 15.7}
+{"k": 109, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.7}
+{"k": 110, "outcome": "held on the first pick", "picks": 1, "wall_s": 9.6}
+{"k": 112, "outcome": "held on the first pick", "picks": 1, "wall_s": 14.0}
+{"k": 111, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 66.1}
+{"k": 113, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 44.1}
+{"k": 115, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 8.2}
+{"k": 116, "outcome": "held on the first pick", "picks": 1, "wall_s": 13.6}
+{"k": 114, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 35.4}
+{"k": 117, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.9}
+{"k": 118, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.4}
+{"k": 119, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.7}
+{"k": 120, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.3}
+{"k": 121, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.8}
+{"k": 122, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.3}
+{"k": 123, "outcome": "held on the first pick", "picks": 1, "wall_s": 11.5}
+{"k": 124, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.7}
+{"k": 125, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.6}
+{"k": 126, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.5}
+{"k": 127, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.0}
+{"k": 129, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 49.0}
+{"k": 128, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 77.0}
+{"k": 130, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.6}
+{"k": 131, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.5}
+{"k": 133, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.0}
+{"k": 132, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 44.8}
+{"k": 134, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 18.9}
+{"k": 135, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 41.2}
+{"k": 136, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 46.5}
+{"k": 138, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 49.3}
+{"k": 137, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 71.2}
+{"k": 139, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 50.6}
+{"k": 140, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.0}
+{"k": 142, "outcome": "held on the first pick", "picks": 1, "wall_s": 14.2}
+{"k": 141, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.1}
+{"k": 144, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 11.1}
+{"k": 143, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 48.8}
+{"k": 145, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.7}
+{"k": 146, "outcome": "held on the first pick", "picks": 1, "wall_s": 7.3}
+{"k": 147, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.6}
+{"k": 148, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 41.9}
+{"k": 149, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 35.2}
+{"k": 150, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.6}
+{"k": 152, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.0}
+{"k": 153, "outcome": "held on the first pick", "picks": 1, "wall_s": 13.0}
+{"k": 151, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.8}
+{"k": 155, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.0}
+{"k": 156, "outcome": "held on the first pick", "picks": 1, "wall_s": 14.1}
+{"k": 154, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 60.4}
+{"k": 158, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 7.8}
+{"k": 157, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 10.3}
+{"k": 159, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.1}
+{"k": 160, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.4}
+{"k": 162, "outcome": "held on the first pick", "picks": 1, "wall_s": 9.0}
+{"k": 161, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 14.4}
+{"k": 163, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 12.7}
+{"k": 164, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 48.7}
+{"k": 165, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.6}
+{"k": 166, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 36.6}
+{"k": 167, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.9}
+{"k": 169, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 6.5}
+{"k": 168, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 32.9}
+{"k": 170, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 28.6}
+{"k": 171, "outcome": "held on the first pick", "picks": 1, "wall_s": 11.6}
+{"k": 173, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.2}
+{"k": 172, "outcome": "stopped: block seen out of reach", "picks": 2, "wall_s": 43.4}
+{"k": 174, "outcome": "held on the first pick", "picks": 1, "wall_s": 8.8}
+{"k": 175, "outcome": "held on the first pick", "picks": 1, "wall_s": 9.4}
+{"k": 176, "outcome": "held on the first pick", "picks": 1, "wall_s": 12.3}
+{"k": 178, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 8.5}
+{"k": 177, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.2}
+{"k": 180, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.5}
+{"k": 179, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.8}
+{"k": 181, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 47.3}
+{"k": 182, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 42.7}
+{"k": 183, "outcome": "held on the first pick", "picks": 1, "wall_s": 11.9}
+{"k": 185, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 9.7}
+{"k": 184, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.7}
+{"k": 187, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 11.0}
+{"k": 186, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 42.0}
+{"k": 188, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.3}
+{"k": 189, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 40.2}
+{"k": 191, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 41.3}
+{"k": 192, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.2}
+{"k": 190, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 62.2}
+{"k": 194, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.1}
+{"k": 193, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 39.8}
+{"k": 196, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 38.5}
+{"k": 195, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 59.4}
+{"k": 197, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 37.7}
+{"k": 198, "outcome": "held on the first pick", "picks": 1, "wall_s": 17.3}
+{"k": 199, "outcome": "held on the first pick", "picks": 1, "wall_s": 10.1}
+exit=0
+{"k": 203, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.5}
+{"k": 200, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 204, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.5}
+{"k": 202, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.8}
+{"k": 205, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.0}
+{"k": 201, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.4}
+{"k": 208, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 207, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.4}
+{"k": 206, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.6}
+{"k": 211, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.1}
+{"k": 215, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 5.4}
+{"k": 209, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.5}
+{"k": 210, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.0}
+{"k": 214, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.8}
+{"k": 212, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.8}
+{"k": 220, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 221, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 217, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.2}
+{"k": 213, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.7}
+{"k": 218, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 223, "outcome": "held on the first pick", "picks": 1, "wall_s": 4.3}
+{"k": 225, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.5}
+{"k": 216, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.4}
+{"k": 226, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 219, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 21.3}
+{"k": 230, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 222, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 231, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 232, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.2}
+{"k": 224, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.1}
+{"k": 228, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.5}
+{"k": 233, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.3}
+{"k": 234, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 235, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 227, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.3}
+{"k": 239, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 229, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 34.3}
+{"k": 236, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.0}
+{"k": 243, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.1}
+{"k": 241, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 3.3}
+{"k": 244, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 237, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 247, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 238, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.1}
+{"k": 248, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 240, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.7}
+{"k": 249, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 242, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.6}
+{"k": 245, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.7}
+{"k": 253, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.2}
+{"k": 255, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 246, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.8}
+{"k": 251, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.1}
+{"k": 252, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 258, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 254, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.4}
+{"k": 256, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.0}
+{"k": 262, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 250, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.1}
+{"k": 259, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.4}
+{"k": 265, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 260, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 261, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.0}
+{"k": 257, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 36.2}
+{"k": 263, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 269, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 3.8}
+{"k": 271, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 272, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 273, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 266, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.5}
+{"k": 274, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.5}
+{"k": 268, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.4}
+{"k": 270, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.6}
+{"k": 264, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 35.6}
+{"k": 267, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 32.1}
+{"k": 280, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 276, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 275, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.5}
+{"k": 282, "outcome": "held on the first pick", "picks": 1, "wall_s": 4.0}
+{"k": 277, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.3}
+{"k": 285, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 278, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.2}
+{"k": 279, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 287, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.0}
+{"k": 281, "outcome": "stopped: block seen out of reach", "picks": 2, "wall_s": 20.8}
+{"k": 283, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 291, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 284, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 290, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.7}
+{"k": 293, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 295, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 288, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.4}
+{"k": 289, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.9}
+{"k": 297, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 7.1}
+{"k": 299, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 286, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 32.5}
+{"k": 292, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 294, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 301, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.7}
+{"k": 303, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 296, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 305, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 300, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.4}
+{"k": 302, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.4}
+{"k": 304, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.0}
+{"k": 309, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 298, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 32.9}
+{"k": 312, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 306, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.9}
+{"k": 307, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.3}
+{"k": 310, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.4}
+{"k": 311, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.4}
+{"k": 313, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.2}
+{"k": 314, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 308, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.2}
+{"k": 320, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 317, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.5}
+{"k": 315, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 31.5}
+{"k": 316, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.0}
+{"k": 318, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 319, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 321, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.3}
+{"k": 323, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.5}
+{"k": 322, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.4}
+{"k": 329, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 328, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.5}
+{"k": 326, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 330, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 331, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.0}
+{"k": 333, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.5}
+{"k": 335, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 327, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.7}
+{"k": 324, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.0}
+{"k": 325, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 31.1}
+{"k": 332, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.6}
+{"k": 340, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 334, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 336, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.3}
+{"k": 343, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 3.1}
+{"k": 337, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.0}
+{"k": 339, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.8}
+{"k": 341, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.9}
+{"k": 342, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 347, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 338, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 34.4}
+{"k": 349, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 6.5}
+{"k": 344, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 345, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.0}
+{"k": 352, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.0}
+{"k": 346, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 355, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.1}
+{"k": 350, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 7.0}
+{"k": 354, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.5}
+{"k": 356, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.3}
+{"k": 359, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.1}
+{"k": 348, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 351, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.5}
+{"k": 353, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.3}
+{"k": 362, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 363, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 357, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.6}
+{"k": 358, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.8}
+{"k": 364, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 367, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.2}
+{"k": 368, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.0}
+{"k": 360, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.5}
+{"k": 361, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.8}
+{"k": 365, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.3}
+{"k": 366, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.1}
+{"k": 373, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 369, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.4}
+{"k": 371, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.3}
+{"k": 370, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 375, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 372, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 379, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.4}
+{"k": 381, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 382, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 383, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 374, "outcome": "stopped: block seen out of reach", "picks": 2, "wall_s": 19.2}
+{"k": 376, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.5}
+{"k": 377, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 378, "outcome": "stopped: block seen out of reach", "picks": 2, "wall_s": 20.2}
+{"k": 386, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.9}
+{"k": 380, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 387, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 6.7}
+{"k": 390, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 3.2}
+{"k": 384, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.9}
+{"k": 388, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.9}
+{"k": 389, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.8}
+{"k": 395, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 4.4}
+{"k": 392, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.0}
+{"k": 397, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 385, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 34.1}
+{"k": 391, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 32.6}
+{"k": 396, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.6}
+{"k": 393, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 31.2}
+{"k": 402, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 398, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 399, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 403, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.4}
+{"k": 405, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 394, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 32.3}
+{"k": 400, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.6}
+{"k": 408, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 4.9}
+{"k": 409, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.2}
+{"k": 401, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 404, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.6}
+{"k": 407, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.6}
+{"k": 406, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 22.4}
+{"k": 414, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.1}
+{"k": 410, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.4}
+{"k": 411, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 412, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.9}
+{"k": 416, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 6.2}
+{"k": 413, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 421, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 422, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 423, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.1}
+{"k": 417, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.8}
+{"k": 418, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.4}
+{"k": 420, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.7}
+{"k": 426, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.0}
+{"k": 419, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.7}
+{"k": 428, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 415, "outcome": "stopped after misses", "picks": 3, "wall_s": 31.0}
+{"k": 430, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.6}
+{"k": 424, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.0}
+{"k": 425, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.9}
+{"k": 433, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 427, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.0}
+{"k": 429, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.8}
+{"k": 432, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 434, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.5}
+{"k": 435, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 16.0}
+{"k": 436, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.7}
+{"k": 440, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.5}
+{"k": 437, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 431, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 35.6}
+{"k": 444, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.1}
+{"k": 445, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.9}
+{"k": 442, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.5}
+{"k": 438, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 34.1}
+{"k": 443, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.6}
+{"k": 448, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 446, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.8}
+{"k": 439, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.2}
+{"k": 441, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 31.3}
+{"k": 447, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 449, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.2}
+{"k": 451, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.0}
+{"k": 452, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.8}
+{"k": 450, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.0}
+{"k": 455, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.1}
+{"k": 458, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 460, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.3}
+{"k": 453, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.5}
+{"k": 456, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.9}
+{"k": 457, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.3}
+{"k": 462, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.5}
+{"k": 454, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 32.3}
+{"k": 464, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.0}
+{"k": 459, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.2}
+{"k": 468, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 461, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 463, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 469, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 6.4}
+{"k": 467, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.2}
+{"k": 473, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.3}
+{"k": 470, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 20.7}
+{"k": 465, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 34.5}
+{"k": 466, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 34.1}
+{"k": 471, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.8}
+{"k": 472, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.7}
+{"k": 476, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.8}
+{"k": 480, "outcome": "stopped: watchdog incident", "picks": 0, "wall_s": 3.2}
+{"k": 474, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.6}
+{"k": 478, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 479, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.2}
+{"k": 483, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.6}
+{"k": 482, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.7}
+{"k": 475, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 30.5}
+{"k": 487, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 477, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 31.6}
+{"k": 484, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.1}
+{"k": 481, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.7}
+{"k": 485, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.8}
+{"k": 491, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.7}
+{"k": 492, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.2}
+{"k": 490, "outcome": "stopped: block seen out of reach", "picks": 1, "wall_s": 6.6}
+{"k": 493, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.3}
+{"k": 486, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.4}
+{"k": 496, "outcome": "held on the first pick", "picks": 1, "wall_s": 3.0}
+{"k": 489, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 19.6}
+{"k": 499, "outcome": "held on the first pick", "picks": 1, "wall_s": 2.1}
+{"k": 494, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.7}
+{"k": 497, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 18.8}
+{"k": 498, "outcome": "held after a rehearsal", "picks": 2, "wall_s": 17.0}
+{"k": 488, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 33.9}
+{"k": 495, "outcome": "held after a rehearsal", "picks": 3, "wall_s": 27.6}
+exit=0

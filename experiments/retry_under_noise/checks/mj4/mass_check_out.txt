@@ -1,0 +1,4 @@
+mass 0.5 asis: 288 copies, 116 held, 24 counted unstable
+mass 0.5 setconst: 288 copies, 132 held, 0 counted unstable
+mass 1.5 asis: 288 copies, 80 held, 103 counted unstable
+mass 1.5 setconst: 288 copies, 133 held, 0 counted unstable

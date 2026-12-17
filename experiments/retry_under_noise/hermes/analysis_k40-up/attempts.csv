@@ -1,0 +1,72 @@
+run_id,prompt,k,n,tool,aim,held,failed_at,measured,looked_first,rehearsal_best,followed_best
+main-t1-k40,t1,40,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k40,t2,40,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k41,t1,41,1,arm_pick_up,"[null, null]",False,grip,"[-39, -1]",False,null,False
+main-t1-k41,t1,41,2,arm_pick_up,"[-37, 6]",False,grip,"[-7, -3]",True,"[-37.0, 6.0]",True
+main-t2-k41,t2,41,1,arm_pick_up,"[null, null]",False,grip,"[-39, -1]",False,null,False
+main-t2-k41,t2,41,2,arm_pick_up,"[-37, 6]",False,grip,"[-7, -3]",True,"[-37.0, 6.0]",True
+main-t1-k42,t1,42,1,arm_pick_up,"[null, null]",False,grip,"[-7, 6]",False,null,False
+main-t1-k42,t1,42,2,arm_pick_up,"[-21, -6]",True,,null,True,"[-21.0, -6.0]",True
+main-t2-k42,t2,42,1,arm_pick_up,"[null, null]",False,grip,"[-7, 6]",False,null,False
+main-t2-k42,t2,42,2,arm_pick_up,"[-21, -6]",True,,null,True,"[-21.0, -6.0]",True
+main-t1-k43,t1,43,1,arm_pick_up,"[null, null]",False,grip,"[-26, 16]",False,null,False
+main-t1-k43,t1,43,2,arm_pick_up,"[-24, -1]",True,,null,True,"[-24.0, -1.0]",True
+main-t2-k43,t2,43,1,arm_pick_up,"[null, null]",False,grip,"[-26, 16]",False,null,False
+main-t2-k43,t2,43,2,arm_pick_up,"[-24, -1]",True,,null,True,"[-24.0, -1.0]",True
+main-t1-k44,t1,44,1,arm_pick_up,"[null, null]",False,grip,"[42, -17]",False,null,False
+main-t2-k44,t2,44,1,arm_pick_up,"[null, null]",False,grip,"[42, -17]",False,null,False
+main-t1-k45,t1,45,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k45,t2,45,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k46,t1,46,1,arm_pick_up,"[null, null]",False,grip,"[-28, -7]",False,null,False
+main-t1-k46,t1,46,2,arm_pick_up,"[-22, 3]",True,lift,null,True,"[-22.0, 3.0]",True
+main-t2-k46,t2,46,1,arm_pick_up,"[null, null]",False,grip,"[-28, -7]",False,null,False
+main-t2-k46,t2,46,2,arm_pick_up,"[-22, 3]",True,lift,null,True,"[-22.0, 3.0]",True
+main-t1-k47,t1,47,1,arm_pick_up,"[-12, -17]",True,,null,True,"[-12.0, -17.0]",True
+main-t2-k47,t2,47,1,arm_pick_up,"[-19, -16]",False,grip,"[-24, -19]",True,"[-19.0, -16.0]",True
+main-t2-k47,t2,47,2,arm_pick_up,"[-18, -28]",True,,null,True,"[-18.0, -28.0]",True
+main-t1-k49,t1,49,1,arm_pick_up,"[null, null]",False,grip,"[25, -9]",False,null,False
+main-t1-k49,t1,49,2,arm_pick_up,"[30, -22]",True,,null,True,"[30.0, -22.0]",True
+main-t2-k49,t2,49,1,arm_pick_up,"[null, null]",False,grip,"[55, -5]",False,null,False
+main-t1-k50,t1,50,1,arm_pick_up,"[null, null]",False,grip,"[-19, -20]",False,null,False
+main-t1-k50,t1,50,2,arm_pick_up,"[-19, -26]",True,,null,True,"[-19.0, -26.0]",True
+main-t2-k50,t2,50,1,arm_pick_up,"[null, null]",False,grip,"[-19, -20]",False,null,False
+main-t2-k50,t2,50,2,arm_pick_up,"[-19, -26]",True,,null,True,"[-19.0, -26.0]",True
+main-t1-k51,t1,51,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k51,t2,51,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k52,t1,52,1,arm_pick_up,"[null, null]",False,grip,null,False,null,False
+main-t1-k52,t1,52,2,arm_pick_up,"[null, null]",False,grip,"[-25, 18]",False,null,False
+main-t1-k52,t1,52,3,arm_pick_up,"[-33, 18]",True,,null,True,"[-33.0, 18.0]",True
+main-t2-k52,t2,52,1,arm_pick_up,"[null, null]",False,grip,null,False,null,False
+main-t2-k52,t2,52,2,arm_pick_up,"[null, null]",False,grip,"[-30, 17]",False,null,False
+main-t2-k52,t2,52,3,arm_pick_up,"[-33, 19]",True,,null,True,"[-33.0, 19.0]",True
+main-t1-k53,t1,53,1,arm_pick_up,"[null, null]",False,grip,"[-31, -3]",False,null,False
+main-t1-k53,t1,53,2,arm_pick_up,"[-37, 16]",False,grip,"[-16, 3]",True,"[-37.0, 16.0]",True
+main-t2-k53,t2,53,1,arm_pick_up,"[null, null]",False,grip,"[-31, -3]",False,null,False
+main-t2-k53,t2,53,2,arm_pick_up,"[-37, 16]",False,grip,"[-16, 3]",True,"[-37.0, 16.0]",True
+main-t1-k55,t1,55,1,arm_pick_up,"[null, null]",False,grip,"[30, -25]",False,null,False
+main-t1-k55,t1,55,2,arm_pick_up,"[31, -32]",False,lift,"[26, -31]",True,"[31.0, -32.0]",True
+main-t1-k55,t1,55,3,arm_pick_up,"[23, -24]",True,,null,True,"[23.0, -24.0]",True
+main-t2-k55,t2,55,1,arm_pick_up,"[null, null]",False,grip,"[30, -25]",False,null,False
+main-t2-k55,t2,55,2,arm_pick_up,"[31, -32]",False,lift,"[26, -31]",True,"[31.0, -32.0]",True
+main-t2-k55,t2,55,3,arm_pick_up,"[23, -24]",True,,null,True,"[23.0, -24.0]",True
+main-t1-k56,t1,56,1,arm_pick_up,"[null, null]",False,grip,"[-33, -16]",False,null,False
+main-t1-k56,t1,56,2,arm_pick_up,"[-30, -15]",False,grip,"[-32, -15]",True,"[-30.0, -15.0]",True
+main-t1-k56,t1,56,3,arm_pick_up,"[-36, -18]",True,lift,null,True,"[-36.0, -18.0]",True
+main-t2-k56,t2,56,1,arm_pick_up,"[null, null]",False,grip,"[-33, -16]",False,null,False
+main-t2-k56,t2,56,2,arm_pick_up,"[-30, -15]",False,grip,"[-32, -15]",True,"[-30.0, -15.0]",True
+main-t2-k56,t2,56,3,arm_pick_up,"[-35, -18]",True,lift,null,True,"[-35.0, -18.0]",True
+main-t1-k57,t1,57,1,arm_pick_up,"[null, null]",False,grip,"[25, 7]",False,null,False
+main-t1-k57,t1,57,2,arm_pick_up,"[31, 5]",False,grip,"[18, -6]",True,"[31.0, 5.0]",True
+main-t2-k57,t2,57,1,arm_pick_up,"[null, null]",False,grip,"[25, 7]",False,null,False
+main-t2-k57,t2,57,2,arm_pick_up,"[31, 5]",False,grip,"[18, -6]",True,"[31.0, 5.0]",True
+main-t1-k58,t1,58,1,arm_pick_up,"[null, null]",False,grip,"[18, -13]",False,null,False
+main-t1-k58,t1,58,2,arm_pick_up,"[19, -10]",False,lift,"[28, -19]",True,"[19.0, -10.0]",True
+main-t1-k58,t1,58,3,arm_pick_up,"[25, -19]",True,,null,True,"[25.0, -19.0]",True
+main-t2-k58,t2,58,1,arm_pick_up,"[null, null]",False,grip,"[18, -13]",False,null,False
+main-t2-k58,t2,58,2,arm_pick_up,"[19, -10]",False,lift,"[28, -19]",True,"[19.0, -10.0]",True
+main-t2-k58,t2,58,3,arm_pick_up,"[22, -19]",True,,null,True,"[22.0, -19.0]",True
+main-t1-k59,t1,59,1,arm_pick_up,"[-30, 23]",False,grip,"[-37, 8]",True,"[-30.0, 23.0]",True
+main-t2-k59,t2,59,1,arm_pick_up,"[-27, 27]",True,,null,True,"[-27.0, 27.0]",True
+main-t1-k60,t1,60,1,arm_pick_up,"[null, null]",False,grip,"[16, -10]",False,null,False
+main-t1-k60,t1,60,2,arm_pick_up,"[18, -11]",False,grip,"[17, -28]",True,"[18.0, -11.0]",True
+main-t1-k60,t1,60,3,arm_pick_up,"[30, -37]",True,,null,True,"[30.0, -37.0]",True

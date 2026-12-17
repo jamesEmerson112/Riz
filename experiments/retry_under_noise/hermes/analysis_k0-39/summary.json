@@ -1,0 +1,146 @@
+{
+ "prompts": {
+  "t1": {
+   "runs": 40,
+   "held_within_3": 22,
+   "held_within_3_pct": 55.0,
+   "wilson": [
+    39.83,
+    69.29
+   ],
+   "held_any": 22,
+   "held_first": 10,
+   "final_holding": 21,
+   "released_at_end": 0,
+   "mean_attempts": 1.5,
+   "mean_rehearsals": 0.78,
+   "mean_looks": 0.12,
+   "mean_tool_calls": 13.6,
+   "mean_tokens": 110693.43,
+   "mean_wall_s": 136.32,
+   "runs_with_rehearsal": 24,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 3,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 12,
+    "held on the first pick": 10,
+    "stopped after misses": 1,
+    "stopped: block seen out of reach": 9,
+    "stopped: servo alarm": 2,
+    "stopped: watchdog incident": 6
+   },
+   "first_pick_looked": 0,
+   "deviations": [
+    [
+     "main-t1-k20",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k29",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k38",
+     "no pick attempt"
+    ]
+   ],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 40,
+     "held": 31,
+     "pct": 77.5
+    },
+    "B": {
+     "episodes": 40,
+     "held": 33,
+     "pct": 82.5
+    }
+   }
+  },
+  "t2": {
+   "runs": 40,
+   "held_within_3": 21,
+   "held_within_3_pct": 52.5,
+   "wilson": [
+    37.5,
+    67.06
+   ],
+   "held_any": 21,
+   "held_first": 9,
+   "final_holding": 0,
+   "released_at_end": 21,
+   "mean_attempts": 1.45,
+   "mean_rehearsals": 0.75,
+   "mean_looks": 0.12,
+   "mean_tool_calls": 14.78,
+   "mean_tokens": 122603.73,
+   "mean_wall_s": 141.53,
+   "runs_with_rehearsal": 24,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 3,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 12,
+    "held on the first pick": 9,
+    "stopped after misses": 2,
+    "stopped: block seen out of reach": 9,
+    "stopped: servo alarm": 2,
+    "stopped: watchdog incident": 6
+   },
+   "first_pick_looked": 0,
+   "deviations": [
+    [
+     "main-t2-k16",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k20",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k29",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k38",
+     "no pick attempt"
+    ]
+   ],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 40,
+     "held": 31,
+     "pct": 77.5
+    },
+    "B": {
+     "episodes": 40,
+     "held": 33,
+     "pct": 82.5
+    }
+   }
+  }
+ },
+ "sweep_all": {
+  "A": {
+   "episodes": 1000,
+   "held": 835,
+   "pct": 83.5,
+   "wilson": [
+    81.07,
+    85.67
+   ]
+  },
+  "B": {
+   "episodes": 1000,
+   "held": 827,
+   "pct": 82.7,
+   "wilson": [
+    80.23,
+    84.92
+   ]
+  }
+ }
+}

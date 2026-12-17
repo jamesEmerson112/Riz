@@ -1,0 +1,12 @@
+2026-12-16 01:16:40 start: 0 episodes already done, stop at 2026-12-16T09:17:23+00:00, 10 workers
+2026-12-16 01:17:03 primary seed 1: 12 episodes in 23 s
+2026-12-16 01:17:03 part primary finished
+2026-12-16 01:17:03 part grid finished
+2026-12-16 01:18:16 stop time reached: workers stopped
+2026-12-16 01:18:18 start: 24 episodes already done, stop at 2026-12-16T12:45:00-08:00, 10 workers
+2026-12-16 01:18:18 part primary finished
+2026-12-16 01:18:18 part grid finished
+2026-12-16 01:18:18 part copies finished
+2026-12-16 01:18:52 wrong_world seed 1: 18 episodes in 34 s
+2026-12-16 01:18:52 part wrong_world finished
+2026-12-16 01:18:52 all parts finished

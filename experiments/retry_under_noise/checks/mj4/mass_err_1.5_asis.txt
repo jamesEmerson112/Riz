@@ -1,0 +1,232 @@
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 7.8500.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 8.3850.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 9.3250.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 9.4600.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 17.7850.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 21.1300.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.3250.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.4800.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.4800.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.5350.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.7000.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.8050.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.8800.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.9400.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 1.1450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 1.6200.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.7250.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.7300.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.7400.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.9650.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 2.8750.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 7.0000.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 9.0300.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 20.8650.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 20.7150.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 22.2550.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.5650.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.6050.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.6350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 1.5400.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 1.6900.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 2.0700.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 2.3550.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 2.4900.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 2.7100.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 2.8000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 3.1100.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 6.9550.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 7.7950.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.3000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 11. The simulation is unstable. Time = 1.1450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 10.3150.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 7.1050.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 7.6100.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 7.6150.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.0350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.0500.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.1750.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.2550.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.3300.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.3700.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.6400.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.6850.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.9200.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.9500.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.1300.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 1.2300.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 1.3000.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.4100.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.4750.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 1.6650.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.8250.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.8200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 2.3000.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 2.6350.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 2.6550.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 7.3900.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 7.6000.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 10. The simulation is unstable. Time = 8.6350.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 11.4200.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 11.9000.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.0350.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.0450.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.0550.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.2150.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.2400.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.3400.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.4800.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.5500.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.5900.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.5450.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.9000.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.6800.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.9350.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 0.9800.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.0950.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 1.1800.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 1.3200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 1.4550.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.6050.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 2.0800.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 2.6150.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 9.1250.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 9.0150.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 14.7650.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.0550.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.0750.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.0850.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.1150.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.3250.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.3650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 0.3100.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 0.5600.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 0.6550.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 0.7100.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.4650.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 1.5650.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 1.7650.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 2.0250.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 3.0950.
+
+WARNING: Nan, Inf or huge value in QPOS at DOF 6. The simulation is unstable. Time = 3.3100.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 3.7550.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 9.0500.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 9. The simulation is unstable. Time = 11.1950.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 12.3750.
+
+WARNING: Nan, Inf or huge value in QVEL at DOF 6. The simulation is unstable. Time = 14.7650.
+

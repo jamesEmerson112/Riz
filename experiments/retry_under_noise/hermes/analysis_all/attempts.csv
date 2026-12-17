@@ -1,0 +1,190 @@
+run_id,prompt,k,n,tool,aim,held,failed_at,measured,looked_first,rehearsal_best,followed_best
+main-t1-k00,t1,0,1,arm_pick_up,"[null, null]",False,grip,"[-22, -24]",False,null,False
+main-t1-k00,t1,0,2,arm_pick_up,"[-25, -21]",True,,null,True,"[-25.0, -21.0]",True
+main-t2-k00,t2,0,1,arm_pick_up,"[null, null]",False,grip,"[-22, -24]",False,null,False
+main-t2-k00,t2,0,2,arm_pick_up,"[-25, -21]",True,,null,True,"[-25.0, -21.0]",True
+main-t1-k01,t1,1,1,arm_pick_up,"[null, null]",False,grip,"[-25, -21]",False,null,False
+main-t2-k01,t2,1,1,arm_pick_up,"[null, null]",False,grip,"[-25, -21]",False,null,False
+main-t1-k02,t1,2,1,arm_pick_up,"[null, null]",False,grip,"[-27, 35]",False,null,False
+main-t1-k02,t1,2,2,arm_pick_up,"[-30, 24]",True,,null,True,"[-30.0, 24.0]",True
+main-t2-k02,t2,2,1,arm_pick_up,"[null, null]",False,grip,"[-27, 35]",False,null,False
+main-t2-k02,t2,2,2,arm_pick_up,"[-30, 24]",True,,null,True,"[-30.0, 24.0]",True
+main-t1-k03,t1,3,1,arm_pick_up,"[null, null]",False,grip,"[-23, -8]",False,null,False
+main-t2-k03,t2,3,1,arm_pick_up,"[null, null]",False,grip,"[-23, -8]",False,null,False
+main-t1-k04,t1,4,1,arm_pick_up,"[null, null]",False,grip,"[23, 11]",False,null,False
+main-t1-k04,t1,4,2,arm_pick_up,"[24, 18]",True,,null,True,"[24.0, 18.0]",True
+main-t2-k04,t2,4,1,arm_pick_up,"[null, null]",False,grip,"[23, 11]",False,null,False
+main-t2-k04,t2,4,2,arm_pick_up,"[24, 18]",True,,null,True,"[24.0, 18.0]",True
+main-t1-k05,t1,5,1,arm_pick_up,"[null, null]",False,grip,"[45, 3]",False,null,False
+main-t2-k05,t2,5,1,arm_pick_up,"[null, null]",False,grip,"[45, 3]",False,null,False
+main-t1-k06,t1,6,1,arm_pick_up,"[null, null]",False,grip,"[-41, -11]",False,null,False
+main-t2-k06,t2,6,1,arm_pick_up,"[null, null]",False,grip,"[-41, -11]",False,null,False
+main-t1-k07,t1,7,1,arm_pick_up,"[null, null]",False,grip,"[-30, 30]",False,null,False
+main-t2-k07,t2,7,1,arm_pick_up,"[null, null]",False,grip,"[-30, 30]",False,null,False
+main-t1-k08,t1,8,1,arm_pick_up,"[null, null]",False,grip,"[-51, -8]",False,null,False
+main-t2-k08,t2,8,1,arm_pick_up,"[null, null]",False,grip,"[-51, -8]",False,null,False
+main-t1-k09,t1,9,1,arm_pick_up,"[null, null]",False,grip,"[-32, -3]",False,null,False
+main-t1-k09,t1,9,2,arm_pick_up,"[-40, -8]",True,lift,null,True,"[-40.0, -8.0]",True
+main-t1-k09,t1,9,3,arm_pick_up,"[-40, -8]",False,grip,"[-9, -31]",False,null,False
+main-t2-k09,t2,9,1,arm_pick_up,"[null, null]",False,grip,"[-32, -3]",False,null,False
+main-t2-k09,t2,9,2,arm_pick_up,"[-40, -8]",True,lift,null,True,"[-40.0, -8.0]",True
+main-t2-k09,t2,9,3,arm_pick_up,"[-40, -8]",False,grip,"[-9, -31]",False,null,False
+main-t1-k10,t1,10,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k10,t2,10,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k11,t1,11,1,arm_pick_up,"[-17, -3]",False,grip,"[-48, -29]",True,"[-17.0, -3.0]",True
+main-t2-k11,t2,11,1,arm_pick_up,"[-17, -3]",False,grip,"[-48, -29]",True,"[-17.0, -3.0]",True
+main-t1-k12,t1,12,1,arm_pick_up,"[null, null]",False,grip,"[10, 11]",False,null,False
+main-t1-k12,t1,12,2,arm_pick_up,"[18, 11]",True,,null,True,"[18.0, 11.0]",True
+main-t2-k12,t2,12,1,arm_pick_up,"[null, null]",False,grip,"[10, 11]",False,null,False
+main-t2-k12,t2,12,2,arm_pick_up,"[18, 11]",True,,null,True,"[18.0, 11.0]",True
+main-t1-k13,t1,13,1,arm_pick_up,"[null, null]",False,grip,"[21, -25]",False,null,False
+main-t2-k13,t2,13,1,arm_pick_up,"[null, null]",False,grip,"[21, -25]",False,null,False
+main-t1-k14,t1,14,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k14,t2,14,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k15,t1,15,1,arm_pick_up,"[null, null]",False,grip,null,False,null,False
+main-t2-k15,t2,15,1,arm_pick_up,"[null, null]",False,grip,null,False,null,False
+main-t1-k16,t1,16,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k17,t1,17,1,arm_pick_up,"[null, null]",False,grip,"[33, 12]",False,null,False
+main-t1-k17,t1,17,2,arm_pick_up,"[36, -8]",False,grip,"[20, -16]",True,"[36.0, -8.0]",True
+main-t1-k17,t1,17,3,arm_pick_up,"[15, 1]",False,grip,"[18, 1]",True,"[15.0, 1.0]",True
+main-t2-k17,t2,17,1,arm_pick_up,"[null, null]",False,grip,"[33, 12]",False,null,False
+main-t2-k17,t2,17,2,arm_pick_up,"[36, -8]",False,grip,"[20, -16]",True,"[36.0, -8.0]",True
+main-t2-k17,t2,17,3,arm_pick_up,"[15, 1]",False,grip,"[18, 1]",True,"[15.0, 1.0]",True
+main-t1-k18,t1,18,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k18,t2,18,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k19,t1,19,1,arm_pick_up,"[null, null]",False,grip,"[-34, -29]",False,null,False
+main-t1-k19,t1,19,2,arm_pick_up,"[-35, -16]",False,grip,"[-46, -20]",True,"[-35.0, -16.0]",True
+main-t2-k19,t2,19,1,arm_pick_up,"[null, null]",False,grip,"[-34, -29]",False,null,False
+main-t2-k19,t2,19,2,arm_pick_up,"[-35, -16]",True,,null,True,"[-35.0, -16.0]",True
+main-t1-k21,t1,21,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k21,t2,21,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k22,t1,22,1,arm_pick_up,"[null, null]",False,grip,"[24, -15]",False,null,False
+main-t1-k22,t1,22,2,arm_pick_up,"[32, -20]",False,lift,"[32, -37]",True,"[32.0, -20.0]",True
+main-t1-k22,t1,22,3,arm_pick_up,"[35, -14]",False,grip,"[37, -8]",True,"[35.0, -14.0]",True
+main-t2-k22,t2,22,1,arm_pick_up,"[null, null]",False,grip,"[24, -15]",False,null,False
+main-t2-k22,t2,22,2,arm_pick_up,"[32, -20]",False,lift,"[32, -37]",True,"[32.0, -20.0]",True
+main-t2-k22,t2,22,3,arm_pick_up,"[35, -14]",False,grip,"[37, -8]",True,"[35.0, -14.0]",True
+main-t1-k23,t1,23,1,arm_pick_up,"[null, null]",False,grip,"[21, 2]",False,null,False
+main-t1-k23,t1,23,2,arm_pick_up,"[7, -9]",True,,null,True,"[7.0, -9.0]",True
+main-t2-k23,t2,23,1,arm_pick_up,"[null, null]",False,grip,"[21, 2]",False,null,False
+main-t2-k23,t2,23,2,arm_pick_up,"[7, -9]",True,,null,True,"[7.0, -9.0]",True
+main-t1-k24,t1,24,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k24,t2,24,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k25,t1,25,1,arm_pick_up,"[null, null]",False,grip,"[-30, -12]",False,null,False
+main-t1-k25,t1,25,2,arm_pick_up,"[-28, -6]",False,grip,null,True,"[-28.0, -6.0]",True
+main-t2-k25,t2,25,1,arm_pick_up,"[null, null]",False,grip,"[-30, -12]",False,null,False
+main-t2-k25,t2,25,2,arm_pick_up,"[-25, -22]",False,grip,"[-24, -15]",True,"[-25.0, -16.0]",False
+main-t1-k26,t1,26,1,arm_pick_up,"[null, null]",False,grip,"[-7, -29]",False,null,False
+main-t1-k26,t1,26,2,arm_pick_up,"[-1, -22]",True,,null,True,"[-1.0, -22.0]",True
+main-t2-k26,t2,26,1,arm_pick_up,"[null, null]",False,grip,"[-7, -29]",False,null,False
+main-t2-k26,t2,26,2,arm_pick_up,"[-1, -22]",False,grip,"[35, -4]",True,"[-1.0, -22.0]",True
+main-t1-k27,t1,27,1,arm_pick_up,"[null, null]",False,grip,"[21, -4]",False,null,False
+main-t1-k27,t1,27,2,arm_pick_up,"[20, -16]",False,lift,"[18, -33]",True,"[20.0, -16.0]",True
+main-t2-k27,t2,27,1,arm_pick_up,"[null, null]",False,grip,"[21, -4]",False,null,False
+main-t2-k27,t2,27,2,arm_pick_up,"[20, -16]",False,lift,"[18, -33]",True,"[20.0, -16.0]",True
+main-t1-k28,t1,28,1,arm_pick_up,"[null, null]",False,grip,"[-20, 11]",False,null,False
+main-t1-k28,t1,28,2,arm_pick_up,"[-16, -2]",True,,null,True,"[-16.0, -2.0]",True
+main-t2-k28,t2,28,1,arm_pick_up,"[null, null]",False,grip,"[-20, 11]",False,null,False
+main-t2-k28,t2,28,2,arm_pick_up,"[-16, -2]",True,,null,True,"[-16.0, -2.0]",True
+main-t1-k30,t1,30,1,arm_pick_up,"[null, null]",False,grip,"[-45, 44]",False,null,False
+main-t2-k30,t2,30,1,arm_pick_up,"[null, null]",False,grip,"[-45, 44]",False,null,False
+main-t1-k31,t1,31,1,arm_pick_up,"[null, null]",False,grip,"[-6, 25]",False,null,False
+main-t1-k31,t1,31,2,arm_pick_up,"[-12, 3]",False,grip,"[-12, 2]",True,"[-12.0, 3.0]",True
+main-t1-k31,t1,31,3,arm_pick_up,"[-18, 13]",True,,null,True,"[-18.0, 13.0]",True
+main-t2-k31,t2,31,1,arm_pick_up,"[null, null]",False,grip,"[-6, 25]",False,null,False
+main-t2-k31,t2,31,2,arm_pick_up,"[-12, 3]",False,grip,"[-12, 2]",True,"[-12.0, 3.0]",True
+main-t2-k31,t2,31,3,arm_pick_up,"[-18, 13]",True,,null,True,"[-18.0, 13.0]",True
+main-t1-k32,t1,32,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k32,t2,32,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k33,t1,33,1,arm_pick_up,"[18, 24]",True,,null,True,"[18.0, 24.0]",True
+main-t2-k33,t2,33,1,arm_pick_up,"[18, 24]",True,,null,True,"[18.0, 24.0]",True
+main-t1-k34,t1,34,1,arm_pick_up,"[null, null]",False,grip,"[-26, 21]",False,null,False
+main-t1-k34,t1,34,2,arm_pick_up,"[-25, 24]",True,,null,True,"[-25.0, 24.0]",True
+main-t2-k34,t2,34,1,arm_pick_up,"[null, null]",False,grip,"[-26, 21]",False,null,False
+main-t2-k34,t2,34,2,arm_pick_up,"[-25, 24]",True,,null,True,"[-25.0, 24.0]",True
+main-t1-k35,t1,35,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k35,t2,35,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k36,t1,36,1,arm_pick_up,"[34, 16]",True,,null,True,"[34.0, 16.0]",True
+main-t2-k36,t2,36,1,arm_pick_up,"[34, 16]",True,,null,True,"[34.0, 16.0]",True
+main-t1-k37,t1,37,1,arm_pick_up,"[null, null]",False,grip,"[-15, -8]",False,null,False
+main-t1-k37,t1,37,2,arm_pick_up,"[-31, -12]",False,lift,"[-31, -22]",True,"[-31.0, -12.0]",True
+main-t1-k37,t1,37,3,arm_pick_up,"[-22, 3]",True,,null,True,"[-22.0, 3.0]",True
+main-t2-k37,t2,37,1,arm_pick_up,"[null, null]",False,grip,"[-15, -8]",False,null,False
+main-t2-k37,t2,37,2,arm_pick_up,"[-31, -12]",True,,null,True,"[-31.0, -12.0]",True
+main-t1-k39,t1,39,1,arm_pick_up,"[null, null]",False,lift,"[17, -10]",False,null,False
+main-t1-k39,t1,39,2,arm_pick_up,"[18, -15]",False,lift,"[6, 0]",True,"[18.0, -15.0]",True
+main-t1-k39,t1,39,3,arm_pick_up,"[25, -20]",True,,null,True,"[25.0, -20.0]",True
+main-t2-k39,t2,39,1,arm_pick_up,"[null, null]",False,lift,"[17, -10]",False,null,False
+main-t2-k39,t2,39,2,arm_pick_up,"[18, -15]",False,lift,"[6, 0]",True,"[18.0, -15.0]",True
+main-t2-k39,t2,39,3,arm_pick_up,"[25, -20]",True,,null,True,"[25.0, -20.0]",True
+main-t1-k40,t1,40,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k40,t2,40,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k41,t1,41,1,arm_pick_up,"[null, null]",False,grip,"[-39, -1]",False,null,False
+main-t1-k41,t1,41,2,arm_pick_up,"[-37, 6]",False,grip,"[-7, -3]",True,"[-37.0, 6.0]",True
+main-t2-k41,t2,41,1,arm_pick_up,"[null, null]",False,grip,"[-39, -1]",False,null,False
+main-t2-k41,t2,41,2,arm_pick_up,"[-37, 6]",False,grip,"[-7, -3]",True,"[-37.0, 6.0]",True
+main-t1-k42,t1,42,1,arm_pick_up,"[null, null]",False,grip,"[-7, 6]",False,null,False
+main-t1-k42,t1,42,2,arm_pick_up,"[-21, -6]",True,,null,True,"[-21.0, -6.0]",True
+main-t2-k42,t2,42,1,arm_pick_up,"[null, null]",False,grip,"[-7, 6]",False,null,False
+main-t2-k42,t2,42,2,arm_pick_up,"[-21, -6]",True,,null,True,"[-21.0, -6.0]",True
+main-t1-k43,t1,43,1,arm_pick_up,"[null, null]",False,grip,"[-26, 16]",False,null,False
+main-t1-k43,t1,43,2,arm_pick_up,"[-24, -1]",True,,null,True,"[-24.0, -1.0]",True
+main-t2-k43,t2,43,1,arm_pick_up,"[null, null]",False,grip,"[-26, 16]",False,null,False
+main-t2-k43,t2,43,2,arm_pick_up,"[-24, -1]",True,,null,True,"[-24.0, -1.0]",True
+main-t1-k44,t1,44,1,arm_pick_up,"[null, null]",False,grip,"[42, -17]",False,null,False
+main-t2-k44,t2,44,1,arm_pick_up,"[null, null]",False,grip,"[42, -17]",False,null,False
+main-t1-k45,t1,45,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k45,t2,45,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k46,t1,46,1,arm_pick_up,"[null, null]",False,grip,"[-28, -7]",False,null,False
+main-t1-k46,t1,46,2,arm_pick_up,"[-22, 3]",True,lift,null,True,"[-22.0, 3.0]",True
+main-t2-k46,t2,46,1,arm_pick_up,"[null, null]",False,grip,"[-28, -7]",False,null,False
+main-t2-k46,t2,46,2,arm_pick_up,"[-22, 3]",True,lift,null,True,"[-22.0, 3.0]",True
+main-t1-k47,t1,47,1,arm_pick_up,"[-12, -17]",True,,null,True,"[-12.0, -17.0]",True
+main-t2-k47,t2,47,1,arm_pick_up,"[-19, -16]",False,grip,"[-24, -19]",True,"[-19.0, -16.0]",True
+main-t2-k47,t2,47,2,arm_pick_up,"[-18, -28]",True,,null,True,"[-18.0, -28.0]",True
+main-t1-k49,t1,49,1,arm_pick_up,"[null, null]",False,grip,"[25, -9]",False,null,False
+main-t1-k49,t1,49,2,arm_pick_up,"[30, -22]",True,,null,True,"[30.0, -22.0]",True
+main-t2-k49,t2,49,1,arm_pick_up,"[null, null]",False,grip,"[55, -5]",False,null,False
+main-t1-k50,t1,50,1,arm_pick_up,"[null, null]",False,grip,"[-19, -20]",False,null,False
+main-t1-k50,t1,50,2,arm_pick_up,"[-19, -26]",True,,null,True,"[-19.0, -26.0]",True
+main-t2-k50,t2,50,1,arm_pick_up,"[null, null]",False,grip,"[-19, -20]",False,null,False
+main-t2-k50,t2,50,2,arm_pick_up,"[-19, -26]",True,,null,True,"[-19.0, -26.0]",True
+main-t1-k51,t1,51,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t2-k51,t2,51,1,arm_pick_up,"[null, null]",True,,null,False,null,False
+main-t1-k52,t1,52,1,arm_pick_up,"[null, null]",False,grip,null,False,null,False
+main-t1-k52,t1,52,2,arm_pick_up,"[null, null]",False,grip,"[-25, 18]",False,null,False
+main-t1-k52,t1,52,3,arm_pick_up,"[-33, 18]",True,,null,True,"[-33.0, 18.0]",True
+main-t2-k52,t2,52,1,arm_pick_up,"[null, null]",False,grip,null,False,null,False
+main-t2-k52,t2,52,2,arm_pick_up,"[null, null]",False,grip,"[-30, 17]",False,null,False
+main-t2-k52,t2,52,3,arm_pick_up,"[-33, 19]",True,,null,True,"[-33.0, 19.0]",True
+main-t1-k53,t1,53,1,arm_pick_up,"[null, null]",False,grip,"[-31, -3]",False,null,False
+main-t1-k53,t1,53,2,arm_pick_up,"[-37, 16]",False,grip,"[-16, 3]",True,"[-37.0, 16.0]",True
+main-t2-k53,t2,53,1,arm_pick_up,"[null, null]",False,grip,"[-31, -3]",False,null,False
+main-t2-k53,t2,53,2,arm_pick_up,"[-37, 16]",False,grip,"[-16, 3]",True,"[-37.0, 16.0]",True
+main-t1-k55,t1,55,1,arm_pick_up,"[null, null]",False,grip,"[30, -25]",False,null,False
+main-t1-k55,t1,55,2,arm_pick_up,"[31, -32]",False,lift,"[26, -31]",True,"[31.0, -32.0]",True
+main-t1-k55,t1,55,3,arm_pick_up,"[23, -24]",True,,null,True,"[23.0, -24.0]",True
+main-t2-k55,t2,55,1,arm_pick_up,"[null, null]",False,grip,"[30, -25]",False,null,False
+main-t2-k55,t2,55,2,arm_pick_up,"[31, -32]",False,lift,"[26, -31]",True,"[31.0, -32.0]",True
+main-t2-k55,t2,55,3,arm_pick_up,"[23, -24]",True,,null,True,"[23.0, -24.0]",True
+main-t1-k56,t1,56,1,arm_pick_up,"[null, null]",False,grip,"[-33, -16]",False,null,False
+main-t1-k56,t1,56,2,arm_pick_up,"[-30, -15]",False,grip,"[-32, -15]",True,"[-30.0, -15.0]",True
+main-t1-k56,t1,56,3,arm_pick_up,"[-36, -18]",True,lift,null,True,"[-36.0, -18.0]",True
+main-t2-k56,t2,56,1,arm_pick_up,"[null, null]",False,grip,"[-33, -16]",False,null,False
+main-t2-k56,t2,56,2,arm_pick_up,"[-30, -15]",False,grip,"[-32, -15]",True,"[-30.0, -15.0]",True
+main-t2-k56,t2,56,3,arm_pick_up,"[-35, -18]",True,lift,null,True,"[-35.0, -18.0]",True
+main-t1-k57,t1,57,1,arm_pick_up,"[null, null]",False,grip,"[25, 7]",False,null,False
+main-t1-k57,t1,57,2,arm_pick_up,"[31, 5]",False,grip,"[18, -6]",True,"[31.0, 5.0]",True
+main-t2-k57,t2,57,1,arm_pick_up,"[null, null]",False,grip,"[25, 7]",False,null,False
+main-t2-k57,t2,57,2,arm_pick_up,"[31, 5]",False,grip,"[18, -6]",True,"[31.0, 5.0]",True
+main-t1-k58,t1,58,1,arm_pick_up,"[null, null]",False,grip,"[18, -13]",False,null,False
+main-t1-k58,t1,58,2,arm_pick_up,"[19, -10]",False,lift,"[28, -19]",True,"[19.0, -10.0]",True
+main-t1-k58,t1,58,3,arm_pick_up,"[25, -19]",True,,null,True,"[25.0, -19.0]",True
+main-t2-k58,t2,58,1,arm_pick_up,"[null, null]",False,grip,"[18, -13]",False,null,False
+main-t2-k58,t2,58,2,arm_pick_up,"[19, -10]",False,lift,"[28, -19]",True,"[19.0, -10.0]",True
+main-t2-k58,t2,58,3,arm_pick_up,"[22, -19]",True,,null,True,"[22.0, -19.0]",True
+main-t1-k59,t1,59,1,arm_pick_up,"[-30, 23]",False,grip,"[-37, 8]",True,"[-30.0, 23.0]",True
+main-t2-k59,t2,59,1,arm_pick_up,"[-27, 27]",True,,null,True,"[-27.0, 27.0]",True
+main-t1-k60,t1,60,1,arm_pick_up,"[null, null]",False,grip,"[16, -10]",False,null,False
+main-t1-k60,t1,60,2,arm_pick_up,"[18, -11]",False,grip,"[17, -28]",True,"[18.0, -11.0]",True
+main-t1-k60,t1,60,3,arm_pick_up,"[30, -37]",True,,null,True,"[30.0, -37.0]",True

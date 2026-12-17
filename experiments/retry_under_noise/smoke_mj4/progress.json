@@ -1,0 +1,14 @@
+{
+ "updated": "2026-12-17T01:50:48",
+ "elapsed_h": 0.04,
+ "episodes_this_launch": 42,
+ "by_part": {
+  "primary": 12,
+  "copies": 12,
+  "wrong_world": 18
+ },
+ "cpu_h": 0.13,
+ "cpu_per_wall": 3.0,
+ "trims": [],
+ "paused": []
+}

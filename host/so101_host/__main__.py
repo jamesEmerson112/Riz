@@ -1,6 +1,6 @@
 """python -m so101_host <command>
 
-  serve [--real] [--gif] [--video] [--view] [--realtime]
+  serve [--real] [--gif] [--video] [--view] [--realtime] [--seed N]
                                                   run the arm host (default: the MuJoCo sim)
   status                                          ask the running host how the arm is
   fault <name> [key=value ...]                    sim: plant a fault for a demo (us_frozen, us_scale

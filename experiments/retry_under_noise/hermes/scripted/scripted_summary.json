@@ -1,0 +1,1239 @@
+{
+ "runs": {
+  "mj4": {
+   "cell": [
+    6.0,
+    2.0
+   ],
+   "look_first": false,
+   "episodes": 1000,
+   "held_within_3": 651,
+   "held_within_3_pct": 65.1,
+   "wilson": [
+    62.09,
+    67.99
+   ],
+   "held_first": 278,
+   "mean_picks": 1.62,
+   "outcomes": {
+    "held after a rehearsal": 373,
+    "held on the first pick": 278,
+    "stopped: block seen out of reach": 139,
+    "stopped: watchdog incident": 133,
+    "stopped after misses": 63,
+    "stopped: servo alarm": 14
+   },
+   "incident_kinds": {
+    "joint_stall": 206,
+    "us_noisy": 99,
+    "overload": 94
+   },
+   "episodes_with_incident": 283,
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 1000,
+     "held": 835,
+     "pct": 83.5
+    },
+    "B": {
+     "episodes": 1000,
+     "held": 827,
+     "pct": 82.7
+    },
+    "D": {
+     "episodes": 1000,
+     "held": 874,
+     "pct": 87.4
+    }
+   },
+   "follower_minus_sweep": {
+    "A": {
+     "pairs": 1000,
+     "diff_pts": -18.4,
+     "ci_low_pts": -22.1,
+     "ci_high_pts": -14.7,
+     "x_only_held": 95,
+     "y_only_held": 279
+    },
+    "B": {
+     "pairs": 1000,
+     "diff_pts": -17.6,
+     "ci_low_pts": -21.3,
+     "ci_high_pts": -14.0,
+     "x_only_held": 98,
+     "y_only_held": 274
+    },
+    "D": {
+     "pairs": 1000,
+     "diff_pts": -22.3,
+     "ci_low_pts": -25.9,
+     "ci_high_pts": -18.7,
+     "x_only_held": 76,
+     "y_only_held": 299
+    }
+   },
+   "vs_B": {
+    "pairs": 1000,
+    "follower_only": 98,
+    "B_only": 274
+   }
+  },
+  "mj317": {
+   "cell": [
+    6.0,
+    2.0
+   ],
+   "look_first": false,
+   "episodes": 860,
+   "held_within_3": 541,
+   "held_within_3_pct": 62.91,
+   "wilson": [
+    59.63,
+    66.07
+   ],
+   "held_first": 235,
+   "mean_picks": 1.58,
+   "outcomes": {
+    "held after a rehearsal": 306,
+    "held on the first pick": 235,
+    "stopped: watchdog incident": 130,
+    "stopped: block seen out of reach": 113,
+    "stopped after misses": 62,
+    "stopped: servo alarm": 13,
+    "stopped: rehearsal failed": 1
+   },
+   "incident_kinds": {
+    "joint_stall": 199,
+    "us_noisy": 92,
+    "overload": 71
+   },
+   "episodes_with_incident": 257,
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 860,
+     "held": 711,
+     "pct": 82.67
+    },
+    "B": {
+     "episodes": 860,
+     "held": 713,
+     "pct": 82.91
+    },
+    "D": {
+     "episodes": 860,
+     "held": 748,
+     "pct": 86.98
+    }
+   },
+   "follower_minus_sweep": {
+    "A": {
+     "pairs": 860,
+     "diff_pts": -19.77,
+     "ci_low_pts": -23.6,
+     "ci_high_pts": -15.81,
+     "x_only_held": 79,
+     "y_only_held": 249
+    },
+    "B": {
+     "pairs": 860,
+     "diff_pts": -20.0,
+     "ci_low_pts": -23.84,
+     "ci_high_pts": -16.05,
+     "x_only_held": 78,
+     "y_only_held": 250
+    },
+    "D": {
+     "pairs": 860,
+     "diff_pts": -24.07,
+     "ci_low_pts": -27.91,
+     "ci_high_pts": -20.23,
+     "x_only_held": 63,
+     "y_only_held": 270
+    }
+   },
+   "vs_B": {
+    "pairs": 860,
+    "follower_only": 78,
+    "B_only": 250
+   }
+  },
+  "mj4-look": {
+   "cell": [
+    6.0,
+    2.0
+   ],
+   "look_first": true,
+   "episodes": 1000,
+   "held_within_3": 817,
+   "held_within_3_pct": 81.7,
+   "wilson": [
+    79.18,
+    83.97
+   ],
+   "held_first": 700,
+   "mean_picks": 1.22,
+   "outcomes": {
+    "held on the first pick": 700,
+    "held after a rehearsal": 117,
+    "stopped: block seen out of reach": 75,
+    "stopped: watchdog incident": 61,
+    "stopped after misses": 38,
+    "stopped: servo alarm": 9
+   },
+   "incident_kinds": {
+    "joint_stall": 153,
+    "overload": 59,
+    "us_noisy": 24
+   },
+   "episodes_with_incident": 173,
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 1000,
+     "held": 835,
+     "pct": 83.5
+    },
+    "B": {
+     "episodes": 1000,
+     "held": 827,
+     "pct": 82.7
+    },
+    "D": {
+     "episodes": 1000,
+     "held": 874,
+     "pct": 87.4
+    }
+   },
+   "follower_minus_sweep": {
+    "A": {
+     "pairs": 1000,
+     "diff_pts": -1.8,
+     "ci_low_pts": -5.1,
+     "ci_high_pts": 1.4,
+     "x_only_held": 129,
+     "y_only_held": 147
+    },
+    "B": {
+     "pairs": 1000,
+     "diff_pts": -1.0,
+     "ci_low_pts": -4.3,
+     "ci_high_pts": 2.3,
+     "x_only_held": 136,
+     "y_only_held": 146
+    },
+    "D": {
+     "pairs": 1000,
+     "diff_pts": -5.7,
+     "ci_low_pts": -8.9,
+     "ci_high_pts": -2.6,
+     "x_only_held": 98,
+     "y_only_held": 155
+    }
+   },
+   "vs_B": {
+    "pairs": 1000,
+    "follower_only": 136,
+    "B_only": 146
+   }
+  },
+  "mj4-c6m0": {
+   "cell": [
+    6.0,
+    0.0
+   ],
+   "look_first": false,
+   "episodes": 500,
+   "held_within_3": 337,
+   "held_within_3_pct": 67.4,
+   "wilson": [
+    63.17,
+    71.36
+   ],
+   "held_first": 142,
+   "mean_picks": 1.59,
+   "outcomes": {
+    "held after a rehearsal": 195,
+    "held on the first pick": 142,
+    "stopped: block seen out of reach": 87,
+    "stopped: watchdog incident": 53,
+    "stopped after misses": 23
+   },
+   "incident_kinds": {
+    "joint_stall": 106,
+    "overload": 23,
+    "us_noisy": 23,
+    "us_residual": 1
+   },
+   "episodes_with_incident": 112,
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 200,
+     "held": 198,
+     "pct": 99.0
+    },
+    "B": {
+     "episodes": 200,
+     "held": 199,
+     "pct": 99.5
+    },
+    "D": {
+     "episodes": 200,
+     "held": 197,
+     "pct": 98.5
+    }
+   },
+   "follower_minus_sweep": {
+    "A": {
+     "pairs": 200,
+     "diff_pts": -29.0,
+     "ci_low_pts": -35.5,
+     "ci_high_pts": -22.5,
+     "x_only_held": 1,
+     "y_only_held": 59
+    },
+    "B": {
+     "pairs": 200,
+     "diff_pts": -29.5,
+     "ci_low_pts": -36.0,
+     "ci_high_pts": -23.5,
+     "x_only_held": 0,
+     "y_only_held": 59
+    },
+    "D": {
+     "pairs": 200,
+     "diff_pts": -28.5,
+     "ci_low_pts": -35.0,
+     "ci_high_pts": -22.0,
+     "x_only_held": 2,
+     "y_only_held": 59
+    }
+   },
+   "vs_B": {
+    "pairs": 200,
+    "follower_only": 0,
+    "B_only": 59
+   }
+  },
+  "mj4-c0m2": {
+   "cell": [
+    0.0,
+    2.0
+   ],
+   "look_first": false,
+   "episodes": 500,
+   "held_within_3": 364,
+   "held_within_3_pct": 72.8,
+   "wilson": [
+    68.74,
+    76.52
+   ],
+   "held_first": 134,
+   "mean_picks": 1.69,
+   "outcomes": {
+    "held after a rehearsal": 230,
+    "held on the first pick": 134,
+    "stopped: watchdog incident": 47,
+    "stopped: block seen out of reach": 41,
+    "stopped after misses": 37,
+    "stopped: servo alarm": 11
+   },
+   "incident_kinds": {
+    "joint_stall": 98,
+    "overload": 63,
+    "us_noisy": 47
+   },
+   "episodes_with_incident": 142,
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 200,
+     "held": 192,
+     "pct": 96.0
+    },
+    "B": {
+     "episodes": 200,
+     "held": 188,
+     "pct": 94.0
+    },
+    "D": {
+     "episodes": 200,
+     "held": 192,
+     "pct": 96.0
+    }
+   },
+   "follower_minus_sweep": {
+    "A": {
+     "pairs": 200,
+     "diff_pts": -20.0,
+     "ci_low_pts": -26.5,
+     "ci_high_pts": -13.5,
+     "x_only_held": 4,
+     "y_only_held": 44
+    },
+    "B": {
+     "pairs": 200,
+     "diff_pts": -18.0,
+     "ci_low_pts": -24.5,
+     "ci_high_pts": -11.5,
+     "x_only_held": 6,
+     "y_only_held": 42
+    },
+    "D": {
+     "pairs": 200,
+     "diff_pts": -20.0,
+     "ci_low_pts": -26.5,
+     "ci_high_pts": -13.5,
+     "x_only_held": 4,
+     "y_only_held": 44
+    }
+   },
+   "vs_B": {
+    "pairs": 200,
+    "follower_only": 6,
+    "B_only": 42
+   }
+  },
+  "mj4-c0m0": {
+   "cell": [
+    0.0,
+    0.0
+   ],
+   "look_first": false,
+   "episodes": 500,
+   "held_within_3": 450,
+   "held_within_3_pct": 90.0,
+   "wilson": [
+    87.06,
+    92.33
+   ],
+   "held_first": 142,
+   "mean_picks": 1.69,
+   "outcomes": {
+    "held after a rehearsal": 308,
+    "held on the first pick": 142,
+    "stopped: block seen out of reach": 31,
+    "stopped: watchdog incident": 18,
+    "stopped after misses": 1
+   },
+   "incident_kinds": {
+    "joint_stall": 57,
+    "overload": 21,
+    "us_noisy": 19,
+    "us_residual": 1
+   },
+   "episodes_with_incident": 72,
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 200,
+     "held": 200,
+     "pct": 100.0
+    },
+    "B": {
+     "episodes": 200,
+     "held": 200,
+     "pct": 100.0
+    },
+    "D": {
+     "episodes": 200,
+     "held": 200,
+     "pct": 100.0
+    }
+   },
+   "follower_minus_sweep": {
+    "A": {
+     "pairs": 200,
+     "diff_pts": -8.5,
+     "ci_low_pts": -12.5,
+     "ci_high_pts": -5.0,
+     "x_only_held": 0,
+     "y_only_held": 17
+    },
+    "B": {
+     "pairs": 200,
+     "diff_pts": -8.5,
+     "ci_low_pts": -12.5,
+     "ci_high_pts": -5.0,
+     "x_only_held": 0,
+     "y_only_held": 17
+    },
+    "D": {
+     "pairs": 200,
+     "diff_pts": -8.5,
+     "ci_low_pts": -12.5,
+     "ci_high_pts": -5.0,
+     "x_only_held": 0,
+     "y_only_held": 17
+    }
+   },
+   "vs_B": {
+    "pairs": 200,
+    "follower_only": 0,
+    "B_only": 17
+   }
+  }
+ },
+ "hermes_agreement": {
+  "mj4 vs Hermes t1": {
+   "episodes": 61,
+   "same_outcome": 49,
+   "same_held": 53,
+   "hermes_only_held": 6,
+   "follower_only_held": 2,
+   "differing": [
+    [
+     11,
+     "held after a rehearsal",
+     "stopped: block seen out of reach"
+    ],
+    [
+     16,
+     "stopped: watchdog incident",
+     "held on the first pick"
+    ],
+    [
+     19,
+     "stopped: watchdog incident",
+     "stopped: block seen out of reach"
+    ],
+    [
+     22,
+     "stopped after misses",
+     "stopped: block seen out of reach"
+    ],
+    [
+     36,
+     "stopped after misses",
+     "held on the first pick"
+    ],
+    [
+     47,
+     "stopped: watchdog incident",
+     "held on the first pick"
+    ],
+    [
+     48,
+     "stopped: block seen out of reach",
+     "stopped: watchdog incident"
+    ],
+    [
+     49,
+     "stopped: block seen out of reach",
+     "held after a rehearsal"
+    ],
+    [
+     52,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     53,
+     "stopped: watchdog incident",
+     "stopped after misses"
+    ],
+    [
+     59,
+     "held after a rehearsal",
+     "stopped after misses"
+    ],
+    [
+     60,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ]
+   ]
+  },
+  "mj4 vs Hermes t2": {
+   "episodes": 60,
+   "same_outcome": 50,
+   "same_held": 54,
+   "hermes_only_held": 4,
+   "follower_only_held": 2,
+   "differing": [
+    [
+     11,
+     "held after a rehearsal",
+     "stopped: block seen out of reach"
+    ],
+    [
+     19,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     22,
+     "stopped after misses",
+     "stopped: block seen out of reach"
+    ],
+    [
+     25,
+     "stopped: watchdog incident",
+     "stopped after misses"
+    ],
+    [
+     26,
+     "held after a rehearsal",
+     "stopped: block seen out of reach"
+    ],
+    [
+     36,
+     "stopped after misses",
+     "held on the first pick"
+    ],
+    [
+     47,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     48,
+     "stopped: block seen out of reach",
+     "stopped: watchdog incident"
+    ],
+    [
+     52,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     59,
+     "held after a rehearsal",
+     "held on the first pick"
+    ]
+   ]
+  },
+  "mj4-look vs Hermes t1": {
+   "episodes": 61,
+   "same_outcome": 12,
+   "same_held": 32,
+   "hermes_only_held": 6,
+   "follower_only_held": 23,
+   "differing": [
+    [
+     0,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     1,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     2,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     3,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     4,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     5,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     6,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     7,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     8,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     9,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     11,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     12,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     13,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     14,
+     "held after a rehearsal",
+     "held on the first pick"
+    ],
+    [
+     15,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     17,
+     "held on the first pick",
+     "stopped after misses"
+    ],
+    [
+     19,
+     "stopped: watchdog incident",
+     "stopped: block seen out of reach"
+    ],
+    [
+     20,
+     "held on the first pick",
+     "stopped: servo alarm"
+    ],
+    [
+     22,
+     "stopped after misses",
+     "stopped: block seen out of reach"
+    ],
+    [
+     23,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     24,
+     "held after a rehearsal",
+     "held on the first pick"
+    ],
+    [
+     25,
+     "held after a rehearsal",
+     "stopped: servo alarm"
+    ],
+    [
+     26,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     27,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     28,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     29,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     30,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     31,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     34,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     37,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     38,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     39,
+     "stopped after misses",
+     "held after a rehearsal"
+    ],
+    [
+     41,
+     "held on the first pick",
+     "stopped after misses"
+    ],
+    [
+     42,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     43,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     44,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     46,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     48,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     49,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     50,
+     "held on the first pick",
+     "held after a rehearsal"
+    ]
+   ]
+  },
+  "mj4-look vs Hermes t2": {
+   "episodes": 60,
+   "same_outcome": 10,
+   "same_held": 30,
+   "hermes_only_held": 6,
+   "follower_only_held": 24,
+   "differing": [
+    [
+     0,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     1,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     2,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     3,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     4,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     5,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     6,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     7,
+     "held on the first pick",
+     "stopped: servo alarm"
+    ],
+    [
+     8,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     9,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     11,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     12,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     13,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     14,
+     "held after a rehearsal",
+     "held on the first pick"
+    ],
+    [
+     15,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     16,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     17,
+     "held on the first pick",
+     "stopped after misses"
+    ],
+    [
+     19,
+     "stopped: watchdog incident",
+     "held after a rehearsal"
+    ],
+    [
+     20,
+     "held on the first pick",
+     "stopped: servo alarm"
+    ],
+    [
+     22,
+     "stopped after misses",
+     "stopped: block seen out of reach"
+    ],
+    [
+     23,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     24,
+     "held after a rehearsal",
+     "held on the first pick"
+    ],
+    [
+     25,
+     "held after a rehearsal",
+     "stopped after misses"
+    ],
+    [
+     26,
+     "stopped: watchdog incident",
+     "stopped: block seen out of reach"
+    ],
+    [
+     27,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     28,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     29,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     30,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     31,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     34,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     37,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     38,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ],
+    [
+     39,
+     "stopped after misses",
+     "held after a rehearsal"
+    ],
+    [
+     41,
+     "held on the first pick",
+     "stopped after misses"
+    ],
+    [
+     42,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     43,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     44,
+     "held on the first pick",
+     "stopped: block seen out of reach"
+    ],
+    [
+     46,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     47,
+     "held on the first pick",
+     "held after a rehearsal"
+    ],
+    [
+     48,
+     "held on the first pick",
+     "stopped: watchdog incident"
+    ]
+   ]
+  }
+ },
+ "look_first": {
+  "episodes": 1000,
+  "look_minus_blind": {
+   "pairs": 1000,
+   "diff_pts": 16.6,
+   "ci_low_pts": 12.9,
+   "ci_high_pts": 20.4,
+   "x_only_held": 273,
+   "y_only_held": 107
+  },
+  "look_only_held": 273,
+  "blind_only_held": 107
+ },
+ "versions": {
+  "episodes": 860,
+  "flips": 121,
+  "same_outcome": 669
+ },
+ "by_distance": [
+  {
+   "bin": "0-10 mm",
+   "episodes": 88,
+   "sweep_4.2.0_A": "81.82% of 88",
+   "sweep_4.2.0_B": "80.68% of 88",
+   "mj4_held3": "86.36% of 88",
+   "mj4-look_held3": "85.23% of 88",
+   "hermes_t1_held3": "100.0% of 3",
+   "hermes_t2_held3": "100.0% of 3"
+  },
+  {
+   "bin": "10-20 mm",
+   "episodes": 257,
+   "sweep_4.2.0_A": "82.49% of 257",
+   "sweep_4.2.0_B": "84.44% of 257",
+   "mj4_held3": "67.7% of 257",
+   "mj4-look_held3": "84.82% of 257",
+   "hermes_t1_held3": "64.29% of 14",
+   "hermes_t2_held3": "53.85% of 13"
+  },
+  {
+   "bin": "20-30 mm",
+   "episodes": 439,
+   "sweep_4.2.0_A": "85.88% of 439",
+   "sweep_4.2.0_B": "82.46% of 439",
+   "mj4_held3": "61.05% of 439",
+   "mj4-look_held3": "83.83% of 439",
+   "hermes_t1_held3": "58.06% of 31",
+   "hermes_t2_held3": "51.61% of 31"
+  },
+  {
+   "bin": "30-43 mm",
+   "episodes": 216,
+   "sweep_4.2.0_A": "80.56% of 216",
+   "sweep_4.2.0_B": "81.94% of 216",
+   "mj4_held3": "61.57% of 216",
+   "mj4-look_held3": "72.22% of 216",
+   "hermes_t1_held3": "46.15% of 13",
+   "hermes_t2_held3": "61.54% of 13"
+  }
+ ],
+ "on_hermes_episodes": {
+  "t1": {
+   "hermes_t1_held3": {
+    "held": 36,
+    "episodes": 61,
+    "pct": 59.02
+   },
+   "sweep_4.2.0_A": {
+    "held": 51,
+    "episodes": 61,
+    "pct": 83.61
+   },
+   "sweep_4.2.0_B": {
+    "held": 53,
+    "episodes": 61,
+    "pct": 86.89
+   },
+   "mj4_held3": {
+    "held": 32,
+    "episodes": 61,
+    "pct": 52.46
+   },
+   "mj317_held3": {
+    "held": 35,
+    "episodes": 61,
+    "pct": 57.38
+   },
+   "mj4-look_held3": {
+    "held": 53,
+    "episodes": 61,
+    "pct": 86.89
+   }
+  },
+  "t2": {
+   "hermes_t2_held3": {
+    "held": 34,
+    "episodes": 60,
+    "pct": 56.67
+   },
+   "sweep_4.2.0_A": {
+    "held": 50,
+    "episodes": 60,
+    "pct": 83.33
+   },
+   "sweep_4.2.0_B": {
+    "held": 52,
+    "episodes": 60,
+    "pct": 86.67
+   },
+   "mj4_held3": {
+    "held": 32,
+    "episodes": 60,
+    "pct": 53.33
+   },
+   "mj317_held3": {
+    "held": 34,
+    "episodes": 60,
+    "pct": 56.67
+   },
+   "mj4-look_held3": {
+    "held": 52,
+    "episodes": 60,
+    "pct": 86.67
+   }
+  }
+ },
+ "cells": {
+  "mj4-c6m0": {
+   "cell": [
+    6.0,
+    0.0
+   ],
+   "follower": {
+    "pairs": 500,
+    "diff_pts": 4.0,
+    "ci_low_pts": -1.2,
+    "ci_high_pts": 9.4,
+    "x_only_held": 105,
+    "y_only_held": 85
+   },
+   "A": {
+    "pairs": 200,
+    "diff_pts": 15.0,
+    "ci_low_pts": 10.0,
+    "ci_high_pts": 20.5,
+    "x_only_held": 31,
+    "y_only_held": 1
+   },
+   "B": {
+    "pairs": 200,
+    "diff_pts": 15.0,
+    "ci_low_pts": 10.0,
+    "ci_high_pts": 20.0,
+    "x_only_held": 30,
+    "y_only_held": 0
+   }
+  },
+  "mj4-c0m2": {
+   "cell": [
+    0.0,
+    2.0
+   ],
+   "follower": {
+    "pairs": 500,
+    "diff_pts": 9.4,
+    "ci_low_pts": 5.4,
+    "ci_high_pts": 13.6,
+    "x_only_held": 81,
+    "y_only_held": 34
+   },
+   "A": {
+    "pairs": 200,
+    "diff_pts": 12.0,
+    "ci_low_pts": 6.5,
+    "ci_high_pts": 18.0,
+    "x_only_held": 30,
+    "y_only_held": 6
+   },
+   "B": {
+    "pairs": 200,
+    "diff_pts": 9.5,
+    "ci_low_pts": 4.0,
+    "ci_high_pts": 15.5,
+    "x_only_held": 27,
+    "y_only_held": 8
+   }
+  },
+  "mj4-c0m0": {
+   "cell": [
+    0.0,
+    0.0
+   ],
+   "follower": {
+    "pairs": 500,
+    "diff_pts": 26.6,
+    "ci_low_pts": 22.0,
+    "ci_high_pts": 31.2,
+    "x_only_held": 155,
+    "y_only_held": 22
+   },
+   "A": {
+    "pairs": 200,
+    "diff_pts": 16.0,
+    "ci_low_pts": 11.0,
+    "ci_high_pts": 21.5,
+    "x_only_held": 32,
+    "y_only_held": 0
+   },
+   "B": {
+    "pairs": 200,
+    "diff_pts": 15.5,
+    "ci_low_pts": 10.5,
+    "ci_high_pts": 20.5,
+    "x_only_held": 31,
+    "y_only_held": 0
+   }
+  }
+ }
+}

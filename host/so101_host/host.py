@@ -434,9 +434,10 @@ def _overlay(viewer):
     return show
 
 
-def serve(*, arm_kind="sim", gif=False, view=False, realtime=False, sock=None, video=False):
+def serve(*, arm_kind="sim", gif=False, view=False, realtime=False, sock=None, video=False, seed=0):
     """arm_kind="sim": the MuJoCo SO-101 with a simulated wrist ultrasonic and plantable faults.
-    arm_kind="real": a real SO-101 through LeRobot ($SO101_PORT, $SO101_ID), with taught poses."""
+    arm_kind="real": a real SO-101 through LeRobot ($SO101_PORT, $SO101_ID), with taught poses.
+    seed: sim only; seeds the stream the noise faults and the sensor jitter draw from."""
     sock = Path(sock or SOCK)
     runs = data_dir() / "runs"
     runs.mkdir(parents=True, exist_ok=True)
@@ -450,7 +451,7 @@ def serve(*, arm_kind="sim", gif=False, view=False, realtime=False, sock=None, v
         taught = sorted(n for n, v in poses.items() if v is not None)
         print(f"real arm connected; taught poses: {taught or 'none'}; motions: {sorted(motions) or 'none'}", flush=True)
     else:
-        arm = SimArm(recorder=rec, start=prims.REST)
+        arm = SimArm(recorder=rec, start=prims.REST, seed=seed)
         skills = Skills(arm)
     dog = Watchdog(arm, rec)
     dog.home = skills.p.get("home")
@@ -743,9 +744,10 @@ def main(argv=None):
     ap.add_argument("--view", action="store_true", help="sim: open MuJoCo's viewer (on macOS, run with mjpython)")
     ap.add_argument("--realtime", action="store_true", help="sim: pace to wall-clock time")
     ap.add_argument("--sock", default=None, help="socket path (default $SO101_SOCK or <temp>/so101-arm.sock)")
+    ap.add_argument("--seed", type=int, default=0, help="sim: seed for the noise faults and sensor jitter (default 0)")
     a = ap.parse_args(argv)
     serve(arm_kind="real" if a.real else "sim", gif=a.gif, view=a.view, realtime=a.realtime, sock=a.sock,
-          video=a.video)
+          video=a.video, seed=a.seed)
 
 
 if __name__ == "__main__":

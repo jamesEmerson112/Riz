@@ -1,0 +1,144 @@
+Thu Dec 17 02:27:00 PST 2026
+{"run_id": "main-t1-k00", "exit": 0, "wall_s": 120.5, "final_holding": true, "tokens_total": 94764, "session": "local-3710de25517388b9a7ac53a55207557a753b25a122a6d0f16c9c4214210a0bde"}
+{"run_id": "main-t2-k00", "exit": 0, "wall_s": 130.9, "final_holding": false, "tokens_total": 114047, "session": "local-fb70f80f19dc29b3eb55b348813fd462b4bf746a0549e605f4051b784ac99427"}
+{"run_id": "main-t1-k01", "exit": 0, "wall_s": 82.8, "final_holding": false, "tokens_total": 73763, "session": "local-dd929b3cdd6aba7a2cb1432945952ba1921522365233067a05ab3842b8c0069a"}
+{"run_id": "main-t2-k01", "exit": 0, "wall_s": 91.2, "final_holding": false, "tokens_total": 90270, "session": "local-28c452ec3cdea29f49d16a99c91520fa69acfc562fb33e88e4ece7f9f7f58cfa"}
+{"run_id": "main-t1-k02", "exit": 0, "wall_s": 119.6, "final_holding": true, "tokens_total": 94720, "session": "local-e35c348628f4387d0abbfc3bf8e48b2dd06526b65f245d4dd4a12e9285977b63"}
+{"run_id": "main-t2-k02", "exit": 0, "wall_s": 134.5, "final_holding": false, "tokens_total": 113983, "session": "local-30b3e7c08a5fe2dfcd1f3d05d56cb6fabfecae769e634b28039184a2929e69f2"}
+{"run_id": "main-t1-k03", "exit": 0, "wall_s": 157.3, "final_holding": false, "tokens_total": 179523, "session": "local-43d0ad0553883fe7948bba7e9cd1c0bae229754a996ae2adcd4ce99666a5632e"}
+{"run_id": "main-t2-k03", "exit": 0, "wall_s": 156.2, "final_holding": false, "tokens_total": 201208, "session": "local-9cde53aa17e19bbe5bed9b7656537e7fdd2f71a0700dd8d9bf89c6bf4974d605"}
+{"run_id": "main-t1-k04", "exit": 0, "wall_s": 131.0, "final_holding": true, "tokens_total": 94665, "session": "local-53621653667668d33ab83246cde4bf0fdcd47256f1a10b89d7fe2eef7d2b307e"}
+{"run_id": "main-t2-k04", "exit": 0, "wall_s": 96.1, "final_holding": false, "tokens_total": 113893, "session": "local-e0111ec581062b01c0d0027f9ffcd707ad85a6b7dda3889570045ff024982ef4"}
+{"run_id": "main-t1-k05", "exit": 0, "wall_s": 82.9, "final_holding": false, "tokens_total": 64444, "session": "local-452970a0dea23ec95288e652712eba9d4e87ec47c83aa5a3dc712f58aa7edd9e"}
+{"run_id": "main-t2-k05", "exit": 0, "wall_s": 70.6, "final_holding": false, "tokens_total": 65165, "session": "local-3c4ef797ad8e4663ba31558357c50fae0f533bb50f2b613f9fa886562a297481"}
+{"run_id": "main-t1-k06", "exit": 0, "wall_s": 70.9, "final_holding": false, "tokens_total": 71193, "session": "local-5459beb2e89ee5858f5bf0be8b46a696e5a7bb5be5fd9cc15518aa01b1a44511"}
+{"run_id": "main-t2-k06", "exit": 0, "wall_s": 83.4, "final_holding": false, "tokens_total": 65218, "session": "local-6ca48e387e51cfeeba3daba7b54ea647b56ef0401998b7a469f123393b44cbf0"}
+{"run_id": "main-t1-k07", "exit": 0, "wall_s": 165.8, "final_holding": false, "tokens_total": 200442, "session": "local-de6ac169bfc50a2eaf3bbaef5420884a20c0cd4dbfd813316214508fcd09f3f5"}
+{"run_id": "main-t2-k07", "exit": 0, "wall_s": 155.3, "final_holding": false, "tokens_total": 211263, "session": "local-13ae4f101d505f6be5bf504879f3e698f54be62a0724a161a89384fb62eb61b7"}
+{"run_id": "main-t1-k08", "exit": 0, "wall_s": 79.0, "final_holding": false, "tokens_total": 64384, "session": "local-b783019a837650dca517e87d4644ece61757de3d7d562082cda01e126e84f05f"}
+{"run_id": "main-t2-k08", "exit": 0, "wall_s": 57.3, "final_holding": false, "tokens_total": 65104, "session": "local-9e77e387f8c809f2254a6027c7d9f46b40231c6e4e76f7f3ef95ca3367378065"}
+{"run_id": "main-t1-k09", "exit": 0, "wall_s": 126.0, "final_holding": false, "tokens_total": 169594, "session": "local-71bf1f10df0087253e76ae9e6040ca63f4e7c233f8d20bc83b54bee99be571d5"}
+{"run_id": "main-t2-k09", "exit": 0, "wall_s": 143.0, "final_holding": false, "tokens_total": 217424, "session": "local-0fbdbaba2d841312f236ed364da8d08a3a54a289987e0136bd3fb3471cd69d0e"}
+{"run_id": "main-t1-k10", "exit": 0, "wall_s": 71.0, "final_holding": true, "tokens_total": 42919, "session": "local-d1bca25f18ce5f3967b1806f9a30a36f8263c70003ac0c9c7c03cd200b6f2ac6"}
+{"run_id": "main-t2-k10", "exit": 0, "wall_s": 83.3, "final_holding": false, "tokens_total": 57525, "session": "local-196d0e477f8f8290a6b8b6d27629a95cf6f42166792cbd09f3e5288ad591a241"}
+{"run_id": "main-t1-k11", "exit": 0, "wall_s": 130.8, "final_holding": false, "tokens_total": 134692, "session": "local-6c2601f1ef6585e0a7c919bbe67cbcfb6d2b46572d5548e40a1176c40a3a36a8"}
+{"run_id": "main-t2-k11", "exit": 0, "wall_s": 140.6, "final_holding": false, "tokens_total": 127834, "session": "local-437e8058382105ae018b67a3b209caa0b80656c8b79671d13c9e7a6d81a067c6"}
+{"run_id": "main-t1-k12", "exit": 0, "wall_s": 138.0, "final_holding": true, "tokens_total": 94686, "session": "local-0b889c4835f8517adffb1bd01929ef5e070137ea80327829acba1f3bf132b507"}
+{"run_id": "main-t2-k12", "exit": 0, "wall_s": 139.5, "final_holding": false, "tokens_total": 113939, "session": "local-d3c77041cc75d938a9b49fd1aec5d7b79a1dc3b579956e1a00c5f2b49d033d80"}
+{"run_id": "main-t1-k13", "exit": 0, "wall_s": 108.6, "final_holding": false, "tokens_total": 106058, "session": "local-2b2b59bd3d058e9f4289957b49a1ec03e2c6884dd82c7f17417f8c1bcf78266b"}
+{"run_id": "main-t2-k13", "exit": 0, "wall_s": 125.0, "final_holding": false, "tokens_total": 135208, "session": "local-e639c9405e9f8f71498e87846c2fd01780bb6670501082c8f27df73c4f638cad"}
+{"run_id": "main-t1-k14", "exit": 0, "wall_s": 86.6, "final_holding": true, "tokens_total": 42914, "session": "local-8573a7a2180cd5ded9c85ed913905a0e50fff43cea91e9464493bfca6b1db7d9"}
+{"run_id": "main-t2-k14", "exit": 0, "wall_s": 79.2, "final_holding": false, "tokens_total": 57511, "session": "local-5ee22ed2d7e72ca5b5efe08d1dafb9947cd58ba454f0fa5351453a01c904e887"}
+{"run_id": "main-t1-k15", "exit": 0, "wall_s": 89.5, "final_holding": false, "tokens_total": 74534, "session": "local-907f87092665fc370cbad04d931f2c38bc0ac934208b94fb9c520d7dc106f86f"}
+{"run_id": "main-t2-k15", "exit": 0, "wall_s": 99.8, "final_holding": false, "tokens_total": 75227, "session": "local-69781ddfa80d89d9c40276910e090d416dff6d7b206d802fcd94c34a3d71eece"}
+{"run_id": "main-t1-k16", "exit": 0, "wall_s": 94.3, "final_holding": true, "tokens_total": 89107, "session": "local-52d68b3492dc4e3068c2a2007c3fac96d889cb4af65f503a3e3274218b886197"}
+{"run_id": "main-t2-k16", "exit": 0, "wall_s": 111.0, "final_holding": false, "tokens_total": 133529, "session": "local-4d709ecced6926c59a600c31343bdd5d44f757ab9c5e7067cc8f8546ba9b91b2"}
+{"run_id": "main-t1-k17", "exit": 0, "wall_s": 192.6, "final_holding": false, "tokens_total": 161583, "session": "local-a6518e0beef4dc3077113ea32405ef7685f8904908838b72a9b81ad0e24b8a2f"}
+{"run_id": "main-t2-k17", "exit": 0, "wall_s": 235.8, "final_holding": false, "tokens_total": 198419, "session": "local-00a2bf3ebc411689867c6056ac267b4b841135b8f9bb467633cabeb8351e561f"}
+{"run_id": "main-t1-k18", "exit": 0, "wall_s": 88.6, "final_holding": true, "tokens_total": 42869, "session": "local-cf5a52c932d3e31518097544a275d4eba41fcdb9371cecf5b0ca74c52c6a3fb1"}
+{"run_id": "main-t2-k18", "exit": 0, "wall_s": 119.7, "final_holding": false, "tokens_total": 57639, "session": "local-be30d52fe618a2123392c432f6a7e888233b68e03f5209b59736fed323c87672"}
+{"run_id": "main-t1-k19", "exit": 0, "wall_s": 196.8, "final_holding": false, "tokens_total": 165731, "session": "local-57474bd0281c95a2f7d29b7bacbf1170eee8e476292483503141c01a43049e9c"}
+{"run_id": "main-t2-k19", "exit": 0, "wall_s": 184.0, "final_holding": false, "tokens_total": 177966, "session": "local-34f1b719c63d2f1618efa86a1233de7b3d2e4ffa91fc371905e2ffe9c43d6ff8"}
+{"run_id": "main-t1-k20", "exit": 0, "wall_s": 115.4, "final_holding": false, "tokens_total": 112445, "session": "local-03175a42b681e56dfe37bfd17748f7436f08bf81e58664b433445b28b76a0184"}
+{"run_id": "main-t2-k20", "exit": 0, "wall_s": 119.2, "final_holding": false, "tokens_total": 106219, "session": "local-9c9b6c03b3915245c58e358eb2f6ddd3d3582fcebebc634ed80f8032e97da3d5"}
+main-t1-k21: usage cap ('HTTP 429: The usage limit has been reached'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 7839s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 6765s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 5689s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 4624s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 3561s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 2505s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 1460s. Credentials are still valid.'); waiting 15 min
+main-t1-k21: usage cap ('Codex provider quota exhausted (429); retry after 415s. Credentials are still valid.'); waiting 15 min
+{"run_id": "main-t1-k21", "exit": 0, "wall_s": 111.6, "final_holding": true, "tokens_total": 80741, "session": "local-240b2e6861aecceb0c2dda31be80e3d3f7d2e93c0dec33a148e8e0b3596d8596"}
+{"run_id": "main-t2-k21", "exit": 0, "wall_s": 142.8, "final_holding": false, "tokens_total": 97796, "session": "local-40f96add9563791e698f4a605af0dbc5f3ea489948e92b1737f4b5f69013d56e"}
+{"run_id": "main-t1-k22", "exit": 0, "wall_s": 223.0, "final_holding": false, "tokens_total": 162098, "session": "local-40e4d11bec1c3df88eb0d7b8b6306b208bfcc6971cbd41dd5a7927d4397e8633"}
+{"run_id": "main-t2-k22", "exit": 0, "wall_s": 217.9, "final_holding": false, "tokens_total": 162340, "session": "local-ef69af504c0b217151294855163cf7ab51236c0477963e81834c9524542acff4"}
+{"run_id": "main-t1-k23", "exit": 0, "wall_s": 125.8, "final_holding": true, "tokens_total": 132694, "session": "local-ea06e970ac9bc5bcd71bf2077f0981fe7f664c80d0b94891682761ec3d38e580"}
+{"run_id": "main-t2-k23", "exit": 0, "wall_s": 224.1, "final_holding": false, "tokens_total": 153062, "session": "local-6db9917647787f44cbb17263e6efc06b540c410a317fe943b817894feb300943"}
+{"run_id": "main-t1-k24", "exit": 0, "wall_s": 90.4, "final_holding": true, "tokens_total": 42931, "session": "local-10543777c47c26b19e8ddb41cf3ed9605c21f1a07407b0159b2815872e2ee25a"}
+{"run_id": "main-t2-k24", "exit": 0, "wall_s": 107.5, "final_holding": false, "tokens_total": 57547, "session": "local-0c9ddfcc7bb68bbefbfc5b19fe1a56231a17441c499353536d229029ac31d2d3"}
+{"run_id": "main-t1-k25", "exit": 0, "wall_s": 231.6, "final_holding": false, "tokens_total": 209348, "session": "local-e0139e8986bbac9aabc6dfacad5a43e0b98dd6d1bf7759a443d730de47c7840d"}
+{"run_id": "main-t2-k25", "exit": 0, "wall_s": 203.8, "final_holding": false, "tokens_total": 215715, "session": "local-a8ba29aa27b9ff541bea455047e5f6e6216a2d50871ff735280eb3e4c9c69aa3"}
+{"run_id": "main-t1-k26", "exit": 0, "wall_s": 202.2, "final_holding": true, "tokens_total": 156450, "session": "local-407b7a6adba5365a97a895ab9dce62f6d23ea8d2e92a71e20ee4fcaed76430de"}
+{"run_id": "main-t2-k26", "exit": 0, "wall_s": 140.0, "final_holding": false, "tokens_total": 183259, "session": "local-b57599983f056af9d28bf0ae41427894e64aaf1f9e890edb5027b94bc04d9184"}
+{"run_id": "main-t1-k27", "exit": 0, "wall_s": 226.6, "final_holding": false, "tokens_total": 185681, "session": "local-52c8544f9da8c0ae39a66594f6beb782ca63088d8ee0500bcd5b2e8f3c83ec71"}
+{"run_id": "main-t2-k27", "exit": 0, "wall_s": 215.1, "final_holding": false, "tokens_total": 173344, "session": "local-16b3ae6634c29c28583de434e8656470de1f43c15d21fc4583fcde6fba31821b"}
+{"run_id": "main-t1-k28", "exit": 0, "wall_s": 149.2, "final_holding": true, "tokens_total": 94673, "session": "local-995f917f385a482c732fbe1ea6d5a4404e75b37ed67ab53dd223f6055ffd4551"}
+{"run_id": "main-t2-k28", "exit": 0, "wall_s": 160.9, "final_holding": false, "tokens_total": 113977, "session": "local-6e1e883c91eefb64fe07758f236480aa9e72d9053a89dca7eed0dce7e474b751"}
+{"run_id": "main-t1-k29", "exit": 0, "wall_s": 121.7, "final_holding": false, "tokens_total": 132139, "session": "local-4aed6f9fc176e28250a690aff3ae149924c60bc77bd4bfbc5cd4c55c83e3dc9f"}
+{"run_id": "main-t2-k29", "exit": 0, "wall_s": 126.5, "final_holding": false, "tokens_total": 133346, "session": "local-2fd1f42aebba1aece20b88c93903ce22ac009241e7a633702ff4486fed94037d"}
+{"run_id": "main-t1-k30", "exit": 0, "wall_s": 73.1, "final_holding": false, "tokens_total": 64401, "session": "local-4256760dbdf4ed0078e38869493e24d2f6f90e744d9cb231152abdc137a2bad4"}
+{"run_id": "main-t2-k30", "exit": 0, "wall_s": 101.5, "final_holding": false, "tokens_total": 65137, "session": "local-08efa1abc55a1a3fe201fd5da4cd44817addc095c389e1a718ef487a7a104434"}
+{"run_id": "main-t1-k31", "exit": 0, "wall_s": 213.7, "final_holding": true, "tokens_total": 156638, "session": "local-38ac8fa82fb2c387f1ef4e314e1eaf386e453a93710868e5c25dafc04628d69b"}
+{"run_id": "main-t2-k31", "exit": 0, "wall_s": 210.7, "final_holding": false, "tokens_total": 172531, "session": "local-d9d733ffb85b698afc552221e1929a7115e7fe17e20d441ce23768019e81c9df"}
+{"run_id": "main-t1-k32", "exit": 0, "wall_s": 100.6, "final_holding": true, "tokens_total": 49270, "session": "local-7022cae40141f531e7d36a6eb9bc1d18cac0cd27d023ca17b6945c6ae9236fe8"}
+{"run_id": "main-t2-k32", "exit": 0, "wall_s": 96.1, "final_holding": false, "tokens_total": 57451, "session": "local-377d9d177affae580ca592629e5e4b3cf870fa7817bf0da93661a0979ccb9d09"}
+{"run_id": "main-t1-k33", "exit": 0, "wall_s": 147.0, "final_holding": true, "tokens_total": 106635, "session": "local-67fa88660806d9d5845a6d09ec13b807583e5374ad7a9eb9cfbfa55b9d08a418"}
+{"run_id": "main-t2-k33", "exit": 0, "wall_s": 153.9, "final_holding": false, "tokens_total": 117748, "session": "local-8f79e9035600ced6a6ed5f210c9050a3c27f747b865cc3b9780060eeb6f6644f"}
+{"run_id": "main-t1-k34", "exit": 0, "wall_s": 146.5, "final_holding": true, "tokens_total": 94740, "session": "local-4944bfb1b88da852e7373ce5bbb79d6d415ae96259721a9f75cf7ff98451af93"}
+{"run_id": "main-t2-k34", "exit": 0, "wall_s": 157.6, "final_holding": false, "tokens_total": 114018, "session": "local-d8ffb1f54e018f82427d2c517f56f43b7722251016cfbd5c7185797a80529fca"}
+{"run_id": "main-t1-k35", "exit": 0, "wall_s": 91.2, "final_holding": true, "tokens_total": 42864, "session": "local-a145c3a047fb5b2302d9bbe7f55bfc88cdc36000d32e8b5ce035e945c055a302"}
+{"run_id": "main-t2-k35", "exit": 0, "wall_s": 90.3, "final_holding": false, "tokens_total": 57411, "session": "local-55a1a5c743b931fb8356000470920e81cf505f1af60c6a5550e92572d99d4e3b"}
+{"run_id": "main-t1-k36", "exit": 0, "wall_s": 195.8, "final_holding": true, "tokens_total": 86435, "session": "local-ab5e65ba0f4764beb601a4893efa3feff81637410e6fb0cb690a9631a3ab101f"}
+{"run_id": "main-t2-k36", "exit": 0, "wall_s": 230.9, "final_holding": false, "tokens_total": 106333, "session": "local-0d8c11d9140ba4d55f70b9c7b5f2ceaa2b6fda2ece04e67bbd10bab7cc83b2a4"}
+{"run_id": "main-t1-k37", "exit": 0, "wall_s": 193.6, "final_holding": true, "tokens_total": 199409, "session": "local-10ed07fc24394fc607c8c81abdfafebe4b334150c2d0b574fac174fa2e836e6f"}
+{"run_id": "main-t2-k37", "exit": 0, "wall_s": 185.7, "final_holding": false, "tokens_total": 144392, "session": "local-424ba7be77ece7c9e60bf4e9dbc354c07437618dd33b3c6fef19284025dec28e"}
+{"run_id": "main-t1-k38", "exit": 0, "wall_s": 117.5, "final_holding": false, "tokens_total": 105130, "session": "local-de50be89b58125212b21044151f59968770d3713cd06a90b9b8fcaa585860e73"}
+{"run_id": "main-t2-k38", "exit": 0, "wall_s": 122.2, "final_holding": false, "tokens_total": 106083, "session": "local-1ac4c4ebd9ae6a0f942b675cefb62d488dabe883a4d79219e86050627fe2cb4d"}
+{"run_id": "main-t1-k39", "exit": 0, "wall_s": 243.6, "final_holding": true, "tokens_total": 150430, "session": "local-b77b9914ed0c77b2d818d18c1e2ca39bd3366ff52ba827fb944184e107a4460e"}
+{"run_id": "main-t2-k39", "exit": 0, "wall_s": 217.9, "final_holding": false, "tokens_total": 174068, "session": "local-25e8c85d3e0b5b089cdf232036cdd24fd8406cc0664739549dcdfe327092645e"}
+{"run_id": "main-t1-k40", "exit": 0, "wall_s": 82.8, "final_holding": true, "tokens_total": 42851, "session": "local-d507525f2a7792dbaf301ac24fe6b3d16662576eef28fd089e34a35019f2df9d"}
+{"run_id": "main-t2-k40", "exit": 0, "wall_s": 116.8, "final_holding": false, "tokens_total": 57391, "session": "local-2f5e3653dc1e879352d9082700bd92231145916f9c9084f335196b0a4d384813"}
+{"run_id": "main-t1-k41", "exit": 0, "wall_s": 234.4, "final_holding": false, "tokens_total": 182998, "session": "local-518447e1183d88f3cd7381aea0dd8b01ec226cc357e4f6de28582e8cad725952"}
+{"run_id": "main-t2-k41", "exit": 0, "wall_s": 174.7, "final_holding": false, "tokens_total": 183233, "session": "local-8bdce57d33a5d5cb98288376c6e19efffbf1facaed64b2be8bf84f97916261f2"}
+main-t1-k42: usage cap ('HTTP 429: The usage limit has been reached'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 7543s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 6486s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 5429s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 4352s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 3306s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 2254s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 1267s. Credentials are still valid.'); waiting 15 min
+main-t1-k42: usage cap ('Codex provider quota exhausted (429); retry after 318s. Credentials are still valid.'); waiting 15 min
+{"run_id": "main-t1-k42", "exit": 0, "wall_s": 78.5, "final_holding": true, "tokens_total": 94590, "session": "local-6d2154a812394886c3725fb0201b39dbdb04683df18d5f3edaddbbb4c060a598"}
+{"run_id": "main-t2-k42", "exit": 0, "wall_s": 85.9, "final_holding": false, "tokens_total": 113827, "session": "local-b0e4fa22b1fcba7117ca732e993847ae5a2b1ea667ab6cd660042b4b04a75cc7"}
+{"run_id": "main-t1-k43", "exit": 0, "wall_s": 97.9, "final_holding": true, "tokens_total": 138976, "session": "local-e2a86c898a4fdb3a767b5844191c68228939111ae4ac8436dd4deb4a37331bc1"}
+{"run_id": "main-t2-k43", "exit": 0, "wall_s": 108.7, "final_holding": false, "tokens_total": 218971, "session": "local-a7905605eb75e125df7153965da7b354062a035fee651c28043c2ea650bf4e28"}
+{"run_id": "main-t1-k44", "exit": 0, "wall_s": 56.7, "final_holding": false, "tokens_total": 64478, "session": "local-7d51782a0c57df9f692fe5b95ac282ab0d0e599ffc3a5d8eec362abea7c01bd7"}
+{"run_id": "main-t2-k44", "exit": 0, "wall_s": 47.2, "final_holding": false, "tokens_total": 57837, "session": "local-b2e4b400f56141afa30ec9747ef5bcc45d8b3d95f184929b7ffe6bba76e0f3ca"}
+{"run_id": "main-t1-k45", "exit": 0, "wall_s": 43.9, "final_holding": true, "tokens_total": 42864, "session": "local-d643b4b442795d69672cb2ae7d11069eee44aa0d9bde34620f6eff7a123b51df"}
+{"run_id": "main-t2-k45", "exit": 0, "wall_s": 49.6, "final_holding": false, "tokens_total": 57412, "session": "local-2b1fb0b694f4a663a976f85ebd1b2be3e7189eb576fc3d9c9063cab1f54cb30a"}
+{"run_id": "main-t1-k46", "exit": 0, "wall_s": 125.5, "final_holding": false, "tokens_total": 264023, "session": "local-c3d972d22ea009e8077a792e5b40f854c816120ea51ba114c93bfc89d75efcfb"}
+{"run_id": "main-t2-k46", "exit": 0, "wall_s": 101.4, "final_holding": false, "tokens_total": 172445, "session": "local-5d7c20b7cf784967a57b1e670d598d2ae998092d91b104e38197ca315ef296eb"}
+{"run_id": "main-t1-k47", "exit": 0, "wall_s": 76.6, "final_holding": true, "tokens_total": 96823, "session": "local-b183af98962931d45a7989d20ac50bb059af22f1d3a64ef8e640bed767cbd53a"}
+{"run_id": "main-t2-k47", "exit": 0, "wall_s": 144.2, "final_holding": false, "tokens_total": 192237, "session": "local-0b487d38c6afe1c3247c95ade29ac4d2ece6aa963ec08217ffbf883e4b0b16e6"}
+{"run_id": "main-t1-k48", "exit": 0, "wall_s": 85.1, "final_holding": false, "tokens_total": 151895, "session": "local-945e813729e8ca1b3f8f2d42991270de4e3d4eb74919fe99b3622ce5b54ebeb8"}
+{"run_id": "main-t2-k48", "exit": 0, "wall_s": 84.7, "final_holding": false, "tokens_total": 153227, "session": "local-c069c3fdfbffcb4c4adc00727dba90ebf6b124bb4f026b8f32684b5688e0420c"}
+{"run_id": "main-t1-k49", "exit": 0, "wall_s": 98.2, "final_holding": true, "tokens_total": 133466, "session": "local-6d06d8ce11cfc142c2602f6c07fa98276b564f786f48ba6936fa19c0922c814d"}
+{"run_id": "main-t2-k49", "exit": 0, "wall_s": 65.9, "final_holding": false, "tokens_total": 102633, "session": "local-90abcfb793932d2609085553613124144c548727ed2c6260f69d3cd3317ff594"}
+{"run_id": "main-t1-k50", "exit": 0, "wall_s": 77.3, "final_holding": true, "tokens_total": 94762, "session": "local-71578f2b9dc169d7d4bb83a6d529f9c6ba0afcf385cc799197c5427cd6dd608a"}
+{"run_id": "main-t2-k50", "exit": 0, "wall_s": 66.8, "final_holding": false, "tokens_total": 114045, "session": "local-6756a81e4a51b03684e2d744f6b0ed9c604afc4fd838fa36d1c546b2ff9da833"}
+{"run_id": "main-t1-k51", "exit": 0, "wall_s": 55.9, "final_holding": true, "tokens_total": 42926, "session": "local-0a12aec5d93273e840f5900b79b0cb7461c1d7d8e07fd09dd8d99ed48aa6561d"}
+{"run_id": "main-t2-k51", "exit": 0, "wall_s": 58.1, "final_holding": false, "tokens_total": 57535, "session": "local-66167470cac8d8d53e0b961dca5884d6225f3db84896a1e3311fdcda6d002130"}
+{"run_id": "main-t1-k52", "exit": 0, "wall_s": 143.9, "final_holding": true, "tokens_total": 141075, "session": "local-ae63b697aa560b78087c0f33dec347381e1c1b9d20fd8511781869c66d849929"}
+{"run_id": "main-t2-k52", "exit": 0, "wall_s": 115.0, "final_holding": false, "tokens_total": 163316, "session": "local-8c7c2448c3571273a0a6b218b3c7d1887a43b266a5a5bf8e37da2f793a92cb5e"}
+{"run_id": "main-t1-k53", "exit": 0, "wall_s": 114.5, "final_holding": false, "tokens_total": 206267, "session": "local-8facfe839b9e2aaf7a325fd6fc2ec59b2d2563798ab22893a151e3070553fcc2"}
+{"run_id": "main-t2-k53", "exit": 0, "wall_s": 129.4, "final_holding": false, "tokens_total": 228467, "session": "local-4d9b576d388aa232bb24801c18f7f4d997138bf94e540ca7e217e7efd620083a"}
+{"run_id": "main-t1-k54", "exit": 0, "wall_s": 71.5, "final_holding": false, "tokens_total": 106887, "session": "local-b08d3606af4a9b7b2a298631bda9236d3dccd2ed55e7817fdd25851728c570f8"}
+{"run_id": "main-t2-k54", "exit": 0, "wall_s": 72.6, "final_holding": false, "tokens_total": 107891, "session": "local-51fadf98bc99548e09b89ce327df4d59c4b84d81fa239a9b50792d1aedf84bba"}
+{"run_id": "main-t1-k55", "exit": 0, "wall_s": 142.3, "final_holding": true, "tokens_total": 149696, "session": "local-e7a7560506392b90901e6437670a2de7386abe80b9e962bec688e50766d6a38e"}
+{"run_id": "main-t2-k55", "exit": 0, "wall_s": 128.3, "final_holding": false, "tokens_total": 173234, "session": "local-7d5cb53517ef9db1b374426a9124dc57fdb05bde12823940038b7c9c07639cc7"}
+{"run_id": "main-t1-k56", "exit": 0, "wall_s": 143.6, "final_holding": false, "tokens_total": 186556, "session": "local-26e36d429e4ae2469f5b7fb4b83359cef72acf11e26e48b700b6f28fea1d95c9"}
+{"run_id": "main-t2-k56", "exit": 0, "wall_s": 151.4, "final_holding": false, "tokens_total": 188583, "session": "local-c66ef95f56173313b8774191ad59f442adeb65471ef0ec7dd89e8ba94c7d8366"}
+{"run_id": "main-t1-k57", "exit": 0, "wall_s": 128.4, "final_holding": false, "tokens_total": 184646, "session": "local-97474a24b8b2ddbf21ad88ead8396cc5ed6242498e9a1386f0ff4324c688afaa"}
+{"run_id": "main-t2-k57", "exit": 0, "wall_s": 114.2, "final_holding": false, "tokens_total": 172392, "session": "local-3d75857c84bc89583a543364ce83d06ef5cf27cc3059c8ff289e92b136ab0328"}
+{"run_id": "main-t1-k58", "exit": 0, "wall_s": 117.3, "final_holding": true, "tokens_total": 150901, "session": "local-9d70200fea12c6abd464e38e41529ad876cfe354adbe5023b44ebfabd901b2d6"}
+{"run_id": "main-t2-k58", "exit": 0, "wall_s": 115.6, "final_holding": false, "tokens_total": 173318, "session": "local-796d6fa92f8749c0bfffa65bd279e42023794048e642f5f341738b2c98f9161e"}
+{"run_id": "main-t1-k59", "exit": 0, "wall_s": 134.9, "final_holding": false, "tokens_total": 178199, "session": "local-1b9507e40f9b887aedf6b5efc151f3a6e0b317bad62fa1915e82366e77119e4d"}
+{"run_id": "main-t2-k59", "exit": 0, "wall_s": 104.4, "final_holding": false, "tokens_total": 149769, "session": "local-f67a8fe2c4716500c8fe25df184fddd2fb24db96e8563c6c30f4914b79451c13"}
+{"run_id": "main-t1-k60", "exit": 0, "wall_s": 100.9, "final_holding": true, "tokens_total": 209450, "session": "local-d3d5be0f84c0cfc9914d79e4bfaaac7cd17983fe893c6c459fa4bc41da443235"}
+main-t2-k60: usage cap ('HTTP 429: The usage limit has been reached'); waiting 15 min
+main-t2-k60: usage cap ('Codex provider quota exhausted (429); retry after 12291s. Credentials are still valid.'); waiting 15 min
+driver exit=143
+Thu Dec 17 13:53:56 PST 2026

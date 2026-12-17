@@ -1,0 +1,133 @@
+{
+ "prompts": {
+  "t1": {
+   "runs": 21,
+   "held_within_3": 14,
+   "held_within_3_pct": 66.67,
+   "wilson": [
+    45.37,
+    82.81
+   ],
+   "held_any": 14,
+   "held_first": 4,
+   "final_holding": 12,
+   "released_at_end": 0,
+   "mean_attempts": 1.76,
+   "mean_rehearsals": 1.05,
+   "mean_looks": 0.14,
+   "mean_tool_calls": 16.0,
+   "mean_tokens": 136396.62,
+   "mean_wall_s": 105.24,
+   "runs_with_rehearsal": 15,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 1,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 10,
+    "held on the first pick": 4,
+    "stopped after misses": 3,
+    "stopped: block seen out of reach": 1,
+    "stopped: watchdog incident": 3
+   },
+   "first_pick_looked": 0,
+   "deviations": [
+    [
+     "main-t1-k48",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k54",
+     "no pick attempt"
+    ]
+   ],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 21,
+     "held": 20,
+     "pct": 95.24
+    },
+    "B": {
+     "episodes": 21,
+     "held": 20,
+     "pct": 95.24
+    }
+   }
+  },
+  "t2": {
+   "runs": 20,
+   "held_within_3": 13,
+   "held_within_3_pct": 65.0,
+   "wilson": [
+    43.29,
+    81.88
+   ],
+   "held_any": 13,
+   "held_first": 4,
+   "final_holding": 0,
+   "released_at_end": 11,
+   "mean_attempts": 1.7,
+   "mean_rehearsals": 1.0,
+   "mean_looks": 0.15,
+   "mean_tool_calls": 16.65,
+   "mean_tokens": 141888.15,
+   "mean_wall_s": 101.75,
+   "runs_with_rehearsal": 13,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 1,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 9,
+    "held on the first pick": 4,
+    "stopped after misses": 1,
+    "stopped: block seen out of reach": 2,
+    "stopped: servo alarm": 1,
+    "stopped: watchdog incident": 3
+   },
+   "first_pick_looked": 0,
+   "deviations": [
+    [
+     "main-t2-k48",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k54",
+     "no pick attempt"
+    ]
+   ],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 20,
+     "held": 19,
+     "pct": 95.0
+    },
+    "B": {
+     "episodes": 20,
+     "held": 19,
+     "pct": 95.0
+    }
+   }
+  }
+ },
+ "sweep_all": {
+  "A": {
+   "episodes": 1000,
+   "held": 835,
+   "pct": 83.5,
+   "wilson": [
+    81.07,
+    85.67
+   ]
+  },
+  "B": {
+   "episodes": 1000,
+   "held": 827,
+   "pct": 82.7,
+   "wilson": [
+    80.23,
+    84.92
+   ]
+  }
+ }
+}

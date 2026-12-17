@@ -1,0 +1,9 @@
+label,aims,assume,cam,copies,friction,mass,motor,policy,episodes,seed_batches,success_pct,seed_mean_pct,seed_sd_pct,wilson_low_pct,wilson_high_pct,first_try_pct,mean_tries,cpu_s_mean,cpu_s_per_success,misses_at_approach,misses_at_grip,misses_at_lift,misses_no_block_seen,rehearsals,rehearsal_changed_pct,rehearsal_none_held_pct,unstable_copies,copies_run,main_unstable,errors,role,comparison,pairs,diff_pts,ci_low_pts,ci_high_pts,x_only_held,y_only_held,seed_sd_pts
+Look again,,1.0,6.0,0,1.0,1.0,2.0,look,1000,10,83.5,83.5,2.55,81.07,85.67,56.2,1.679,0.807,0.966,362,388,94,0,0,,,0,0,0,0,A,,,,,,,,
+Riz rehearsal (5 aims x 3),cross,1.0,6.0,3,1.0,1.0,2.0,rehearse,1000,10,82.7,82.7,4.22,80.23,84.92,56.2,1.695,5.279,6.384,371,409,88,0,695,57.7,1.29,0,10425,0,0,B,,,,,,,,
+9 aims x 8,around,1.0,6.0,8,1.0,1.0,2.0,rehearse,1000,10,83.6,83.6,2.72,81.18,85.77,56.2,1.681,25.064,29.98,335,415,95,0,681,68.14,0.44,0,49032,0,0,C,,,,,,,,
+Averaged looks,,1.0,6.0,0,1.0,1.0,2.0,average,1000,10,87.4,87.4,2.67,85.2,89.31,56.2,1.643,0.991,1.134,296,365,108,0,0,,,0,0,0,0,D,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,primary,B - A,1000,-0.8,-2.6,1.0,38,46,2.94
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,secondary,C - B,1000,0.9,-1.3,3.0,66,57,4.38
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,secondary,D - A,1000,3.9,1.5,6.3,97,58,2.85
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,exploratory,C - A,1000,0.1,-1.9,2.0,51,50,2.47

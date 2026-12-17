@@ -1,0 +1,70 @@
+2026-12-16 01:29:00 start: 0 episodes already done, stop at 2026-12-16T12:45:00-08:00, 10 workers
+2026-12-16 01:35:58 primary seed 1: 400 episodes in 418 s
+2026-12-16 01:43:33 primary seed 2: 400 episodes in 454 s
+2026-12-16 01:50:29 primary seed 3: 400 episodes in 416 s
+2026-12-16 01:57:41 primary seed 4: 400 episodes in 432 s
+2026-12-16 02:05:08 primary seed 5: 400 episodes in 447 s
+2026-12-16 02:11:22 primary seed 6: 400 episodes in 374 s
+2026-12-16 02:17:38 primary seed 7: 400 episodes in 376 s
+2026-12-16 02:23:12 primary seed 8: 400 episodes in 334 s
+2026-12-16 02:30:43 primary seed 9: 400 episodes in 451 s
+2026-12-16 02:37:34 primary seed 10: 400 episodes in 411 s
+2026-12-16 02:37:34 part primary finished
+2026-12-16 02:37:34 projection: 8.2 CPU-s per s, cost scale 1.32, finish 10:34
+2026-12-16 02:46:18 grid seed 1: 2880 episodes in 524 s
+2026-12-16 02:55:49 grid seed 2: 2880 episodes in 571 s
+2026-12-16 03:04:03 grid seed 3: 2880 episodes in 494 s
+2026-12-16 03:12:14 grid seed 4: 2880 episodes in 490 s
+2026-12-16 03:19:43 grid seed 5: 2880 episodes in 449 s
+2026-12-16 03:19:43 part grid finished
+2026-12-16 03:19:43 projection: 8.4 CPU-s per s, cost scale 0.98, finish 08:04
+2026-12-16 03:37:44 copies seed 1: 560 episodes in 1081 s
+2026-12-16 04:05:13 copies seed 2: 560 episodes in 1649 s
+2026-12-16 04:23:41 copies seed 3: 560 episodes in 1108 s
+2026-12-16 04:42:51 copies seed 4: 560 episodes in 1150 s
+2026-12-16 05:01:12 copies seed 5: 560 episodes in 1101 s
+2026-12-16 05:25:48 copies seed 6: 640 episodes in 1476 s
+2026-12-16 05:45:38 copies seed 7: 640 episodes in 1190 s
+2026-12-16 06:03:21 copies seed 8: 640 episodes in 1063 s
+2026-12-16 06:26:20 copies seed 9: 640 episodes in 1379 s
+2026-12-16 06:47:54 copies seed 10: 640 episodes in 1293 s
+2026-12-16 06:47:54 part copies finished
+2026-12-16 06:47:54 projection: 8.6 CPU-s per s, cost scale 1.22, finish 09:29
+2026-12-16 07:06:17 wrong_world seed 1: 720 episodes in 1103 s
+2026-12-16 07:27:52 wrong_world seed 2: 720 episodes in 1295 s
+2026-12-16 07:41:48 wrong_world seed 3: 720 episodes in 836 s
+2026-12-16 07:56:59 wrong_world seed 4: 720 episodes in 912 s
+2026-12-16 08:10:56 wrong_world seed 5: 720 episodes in 836 s
+2026-12-16 08:29:44 wrong_world seed 6: 720 episodes in 1128 s
+2026-12-16 08:45:38 wrong_world seed 7: 720 episodes in 954 s
+2026-12-16 08:58:16 wrong_world seed 8: 720 episodes in 758 s
+2026-12-16 09:16:14 wrong_world seed 9: 720 episodes in 1078 s
+2026-12-16 09:33:13 wrong_world seed 10: 720 episodes in 1019 s
+2026-12-16 09:33:13 part wrong_world finished
+2026-12-16 09:33:14 all parts finished
+2026-12-16 09:38:13 start: 31600 episodes already done, stop at 2026-12-16T12:45:00-08:00, 10 workers
+2026-12-16 09:44:15 wrong_world seed 1: 240 episodes in 362 s
+2026-12-16 09:54:28 wrong_world seed 2: 240 episodes in 614 s
+2026-12-16 10:01:40 wrong_world seed 3: 240 episodes in 431 s
+2026-12-16 10:08:29 wrong_world seed 4: 240 episodes in 409 s
+2026-12-16 10:14:37 wrong_world seed 5: 240 episodes in 368 s
+2026-12-16 10:22:09 wrong_world seed 6: 240 episodes in 451 s
+2026-12-16 10:28:55 wrong_world seed 7: 240 episodes in 406 s
+2026-12-16 10:34:47 wrong_world seed 8: 240 episodes in 352 s
+2026-12-16 10:42:34 wrong_world seed 9: 240 episodes in 467 s
+2026-12-16 10:49:41 wrong_world seed 10: 240 episodes in 428 s
+2026-12-16 10:49:41 part wrong_world finished
+2026-12-16 10:49:42 all parts finished
+2026-12-16 10:50:01 start: 34000 episodes already done, stop at 2026-12-16T12:20:00-08:00, 10 workers
+2026-12-16 10:56:38 wrong_world seed 1: 240 episodes in 396 s
+2026-12-16 11:04:32 wrong_world seed 2: 240 episodes in 474 s
+2026-12-16 11:09:20 wrong_world seed 3: 240 episodes in 287 s
+2026-12-16 11:14:22 wrong_world seed 4: 240 episodes in 302 s
+2026-12-16 11:19:08 wrong_world seed 5: 240 episodes in 286 s
+2026-12-16 11:27:29 wrong_world seed 6: 240 episodes in 501 s
+2026-12-16 11:33:52 wrong_world seed 7: 240 episodes in 383 s
+2026-12-16 11:38:53 wrong_world seed 8: 240 episodes in 301 s
+2026-12-16 11:45:12 wrong_world seed 9: 240 episodes in 379 s
+2026-12-16 11:51:02 wrong_world seed 10: 240 episodes in 350 s
+2026-12-16 11:51:02 part wrong_world finished
+2026-12-16 11:51:02 all parts finished

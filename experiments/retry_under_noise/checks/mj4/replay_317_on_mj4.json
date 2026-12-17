@@ -1,0 +1,145 @@
+{
+ "mujoco": "4.2.0",
+ "results": "checks/mj4/smoke_keys_317.jsonl",
+ "episodes": 42,
+ "match": 28,
+ "held_same": 38,
+ "mismatch": [
+  [
+   "{\"aims\": null, \"assume\": 1.0, \"cam\": 6.0, \"copies\": 0, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"average\"}#100001",
+   [
+    "tries"
+   ],
+   true,
+   true
+  ],
+  [
+   "{\"aims\": null, \"assume\": 1.0, \"cam\": 6.0, \"copies\": 0, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"look\"}#100001",
+   [
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"cross\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 3, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "held",
+    "n_tries",
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   true
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 8, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "held",
+    "n_tries",
+    "rehearsals",
+    "tries"
+   ],
+   true,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 1, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 4, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "held",
+    "n_tries",
+    "rehearsals",
+    "tries"
+   ],
+   true,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 2, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 16, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 0.5, \"cam\": 6.0, \"copies\": 4, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 2.0, \"cam\": 6.0, \"copies\": 4, \"friction\": 1.0, \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"consts\": \"recomputed\", \"copies\": 4, \"friction\": 1.0, \"mass\": 1.5, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "held",
+    "n_tries",
+    "rehearsals",
+    "tries"
+   ],
+   true,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"consts\": \"recomputed\", \"copies\": 4, \"friction\": 1.0, \"mass\": 0.5, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 4, \"friction\": 0.5, \"friction_on\": \"all_geoms\", \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   true,
+   true
+  ],
+  [
+   "{\"aims\": \"around\", \"assume\": 1.0, \"cam\": 6.0, \"copies\": 4, \"friction\": 1.5, \"friction_on\": \"all_geoms\", \"mass\": 1.0, \"motor\": 2.0, \"policy\": \"rehearse\"}#100001",
+   [
+    "rehearsals",
+    "tries"
+   ],
+   false,
+   false
+  ]
+ ],
+ "copies": 969,
+ "copies_unstable": 0,
+ "main_unstable": 0,
+ "wall_s": 277
+}

@@ -1,0 +1,162 @@
+{
+ "prompts": {
+  "t1": {
+   "runs": 61,
+   "held_within_3": 36,
+   "held_within_3_pct": 59.02,
+   "wilson": [
+    46.5,
+    70.46
+   ],
+   "held_any": 36,
+   "held_first": 14,
+   "final_holding": 33,
+   "released_at_end": 0,
+   "mean_attempts": 1.59,
+   "mean_rehearsals": 0.87,
+   "mean_looks": 0.13,
+   "mean_tool_calls": 14.43,
+   "mean_tokens": 119542.07,
+   "mean_wall_s": 125.62,
+   "runs_with_rehearsal": 39,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 4,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 22,
+    "held on the first pick": 14,
+    "stopped after misses": 4,
+    "stopped: block seen out of reach": 10,
+    "stopped: servo alarm": 2,
+    "stopped: watchdog incident": 9
+   },
+   "first_pick_looked": 0,
+   "deviations": [
+    [
+     "main-t1-k20",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k29",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k38",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k48",
+     "no pick attempt"
+    ],
+    [
+     "main-t1-k54",
+     "no pick attempt"
+    ]
+   ],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 61,
+     "held": 51,
+     "pct": 83.61
+    },
+    "B": {
+     "episodes": 61,
+     "held": 53,
+     "pct": 86.89
+    }
+   }
+  },
+  "t2": {
+   "runs": 60,
+   "held_within_3": 34,
+   "held_within_3_pct": 56.67,
+   "wilson": [
+    44.1,
+    68.43
+   ],
+   "held_any": 34,
+   "held_first": 13,
+   "final_holding": 0,
+   "released_at_end": 32,
+   "mean_attempts": 1.53,
+   "mean_rehearsals": 0.83,
+   "mean_looks": 0.13,
+   "mean_tool_calls": 15.4,
+   "mean_tokens": 129031.87,
+   "mean_wall_s": 128.26,
+   "runs_with_rehearsal": 37,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 4,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 21,
+    "held on the first pick": 13,
+    "stopped after misses": 3,
+    "stopped: block seen out of reach": 11,
+    "stopped: servo alarm": 3,
+    "stopped: watchdog incident": 9
+   },
+   "first_pick_looked": 0,
+   "deviations": [
+    [
+     "main-t2-k16",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k20",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k29",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k38",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k48",
+     "no pick attempt"
+    ],
+    [
+     "main-t2-k54",
+     "no pick attempt"
+    ]
+   ],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 60,
+     "held": 50,
+     "pct": 83.33
+    },
+    "B": {
+     "episodes": 60,
+     "held": 52,
+     "pct": 86.67
+    }
+   }
+  }
+ },
+ "sweep_all": {
+  "A": {
+   "episodes": 1000,
+   "held": 835,
+   "pct": 83.5,
+   "wilson": [
+    81.07,
+    85.67
+   ]
+  },
+  "B": {
+   "episodes": 1000,
+   "held": 827,
+   "pct": 82.7,
+   "wilson": [
+    80.23,
+    84.92
+   ]
+  }
+ }
+}

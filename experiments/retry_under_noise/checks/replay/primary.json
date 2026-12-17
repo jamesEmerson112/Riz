@@ -1,0 +1,11 @@
+{
+ "which": "primary",
+ "episodes": 80,
+ "missing": 0,
+ "match": 80,
+ "mismatch": [],
+ "copies": 2160,
+ "copies_unstable": 0,
+ "main_unstable": 0,
+ "wall_s": 743
+}

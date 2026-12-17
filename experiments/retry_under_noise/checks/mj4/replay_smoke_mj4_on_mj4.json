@@ -1,0 +1,12 @@
+{
+ "mujoco": "4.2.0",
+ "results": "smoke_mj4/results.jsonl",
+ "episodes": 42,
+ "match": 42,
+ "held_same": 42,
+ "mismatch": [],
+ "copies": 969,
+ "copies_unstable": 0,
+ "main_unstable": 0,
+ "wall_s": 265
+}

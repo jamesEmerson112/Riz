@@ -1,0 +1,39 @@
+so101 arm host (sim) listening on /tmp/so101-arm.sock; run record /home/user/riz-hermes/main-t2-k29/home/runs/20261217-081254-5f6913.jsonl
+{"req": "{\"op\": \"ping\"}", "reply": {"ok": true, "arm": "sim", "t": 0.0}}
+{"req": "{\"op\": \"inject\", \"fault\": \"block_shift\", \"params\": {\"dx_mm\": -3.852825013496542, \"dy_mm\": -15.67204979957088}}", "reply": {"ok": true, "fault": {"at": 0.0, "dx_mm": -3.852825013496542, "dy_mm": -15.67204979957088}}}
+{"req": "{\"op\": \"inject\", \"fault\": \"camera_noise\", \"params\": {\"mm\": 6.0}}", "reply": {"ok": true, "fault": {"at": 0.0, "mm": 6.0}}}
+{"req": "{\"op\": \"inject\", \"fault\": \"joint_noise\", \"params\": {\"deg\": 2.0}}", "reply": {"ok": true, "fault": {"at": 0.0, "deg": 2.0}}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 0.0, "load_nm": 0.0}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": 0.0, "shoulder_lift.pos": -95.0, "elbow_flex.pos": 90.0, "wrist_flex.pos": 55.0, "wrist_roll.pos": 90.8, "gripper.pos": 0.0}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 7, "us": 43, "st": "out_of_range"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 0.0, "load_nm": 0.0}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"skill\", \"name\": \"go_home\"}", "reply": {"ok": true, "skill": "go_home", "result": {"arrived": true, "max_err_deg": 0.02, "seconds": 0.0}, "t": 1.5}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.0, "load_nm": 0.027}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+WATCHDOG inc-1 joint_stall: Shoulder lift stopped 7 deg short of its target (load 2.9 N*m)
+{"req": "{\"op\": \"skill\", \"name\": \"approach\"}", "reply": {"ok": true, "skill": "approach", "result": {"arrived": false, "max_err_deg": 6.61, "seconds": 2.02, "worst_joint": "shoulder_lift", "steps": 15, "readings": [147, 139, 141, 113, 128, 125, 113, 104, 110, 105, 91, 92, 89, 83, 77, 68], "switched_at_mm": 68, "offset_mm": [0.0, 0.0]}, "t": 19.12, "parked": {"arrived": false, "max_err_deg"
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 32, 0, 0, 0], "grasp": {"holding": false, "gripper": 0.0, "load_nm": 0.001}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [{"id": "inc-1", "kind": "joint_stall", "severity": "critical", "summary": "Shoulder lift stopped 7 deg short of its target (load 2.9 N*m)", "at": "2026-12-17T16:14:58+00:00
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": 1.562400667844271, "shoulder_lift.pos": -94.19264705332195, "elbow_flex.pos": 89.60536560480458, "wrist_flex.pos": 54.609530353450396, "wrist_roll.pos": 90.80320901688519, "gripper.pos": 2.7815209619032626e-05}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 7, "us": 43, "st": "out_of_range"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+WATCHDOG inc-1 resolved (repair: verify)
+{"req": "{\"op\": \"repair\", \"action\": \"verify\"}", "reply": {"ok": true, "action": "verify", "verified": true, "home_arrived": true, "ok_rows": 35, "still": [], "resolved": ["inc-1"], "handed_off": [], "open": []}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.0, "load_nm": 0.003}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": 5.580311466765517, "shoulder_lift.pos": -29.900190562345035, "elbow_flex.pos": 31.592969255059796, "wrist_flex.pos": 92.51272655990658, "wrist_roll.pos": 90.7999768512337, "gripper.pos": 59.99985319176558}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 121, "us": 705, "st": "ok"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.0, "load_nm": 0.003}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"skill\", \"name\": \"go_home\"}", "reply": {"ok": true, "skill": "go_home", "result": {"arrived": true, "max_err_deg": 0.02, "seconds": 0.0}, "t": 30.82}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.0, "load_nm": 0.003}, "parked": false, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+WATCHDOG inc-2 joint_stall: Shoulder lift stopped 6 deg short of its target (load 2.9 N*m)
+{"req": "{\"op\": \"skill\", \"name\": \"approach\"}", "reply": {"ok": true, "skill": "approach", "result": {"arrived": false, "max_err_deg": 6.4, "seconds": 2.0, "worst_joint": "shoulder_lift", "steps": 8, "readings": [113, 102, 132, 130, 92, 86, 105, 78, 70], "switched_at_mm": 70, "offset_mm": [0.0, 0.0]}, "t": 40.2, "parked": {"arrived": true, "max_err_deg": 0.03, "seconds": 0.0, "torque": "off
+WATCHDOG inc-2 resolved (repair: verify)
+{"req": "{\"op\": \"repair\", \"action\": \"verify\"}", "reply": {"ok": true, "action": "verify", "verified": true, "home_arrived": true, "ok_rows": 35, "still": [], "resolved": ["inc-2"], "handed_off": [], "open": []}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": 60.0, "load_nm": 0.003}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"skill\", \"name\": \"park\"}", "reply": {"ok": true, "skill": "park", "result": {"arrived": true, "max_err_deg": 0.03, "seconds": 0.0, "torque": "off"}, "t": 48.2}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": -0.0, "load_nm": 0.029}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"read\"}", "reply": {"ok": true, "pos": {"shoulder_pan.pos": -1.630347820259065, "shoulder_lift.pos": -92.04946276012144, "elbow_flex.pos": 91.9162247113036, "wrist_flex.pos": 52.70621274906199, "wrist_roll.pos": 90.80006247697519, "gripper.pos": -0.001836992831088853}}}
+{"req": "{\"op\": \"distance\"}", "reply": {"ok": true, "row": {"mm": 7, "us": 43, "st": "out_of_range"}}}
+{"req": "{\"op\": \"motions\"}", "reply": {"ok": true, "motions": ["wave"]}}
+{"req": "{\"op\": \"status\"}", "reply": {"ok": true, "arm": "sim", "status": [0, 0, 0, 0, 0, 0], "grasp": {"holding": false, "gripper": -0.0, "load_nm": 0.029}, "parked": true, "frozen": null, "has_sensor": true, "incidents": [], "handed_off": []}}
+{"req": "{\"op\": \"shutdown\"}", "reply": {"ok": true, "bye": true}}

@@ -1,0 +1,11 @@
+{
+ "which": "wrong_world",
+ "episodes": 160,
+ "missing": 0,
+ "match": 160,
+ "mismatch": [],
+ "copies": 4428,
+ "copies_unstable": 0,
+ "main_unstable": 0,
+ "wall_s": 1474
+}

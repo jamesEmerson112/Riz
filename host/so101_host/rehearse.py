@@ -124,14 +124,18 @@ def cross(block_mm, step=6.0, limit=40.0):
             for i, j in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1))]
 
 
-def rehearse(block_mm, aims, *, trials=1, noise=None, picture=True, stage=None, video=None, fps=50):
+def rehearse(block_mm, aims, *, trials=1, noise=None, picture=True, stage=None, video=None, fps=50,
+             seed=1000, model=None):
     """Run every aim on `trials` copies each, all together. Returns the hit rate per aim, the best aim, and a
     contact sheet of the copies' last frames (PNG, base64) when `picture`. With a `stage` (the viewer) the
-    copies are drawn live at real-time pace and stay on it afterwards; with a `video`, they're filmed too."""
+    copies are drawn live at real-time pace and stay on it afterwards; with a `video`, they're filmed too.
+    Copy i is seeded `seed + i`, so a caller that runs many rehearsals can give each its own draws. `model`
+    replaces the copies' freshly built bench, for copies that are wrong about the world (a heavier block,
+    say); the main arm never sees it."""
     noise = noise or {}
-    model = build()
+    model = build() if model is None else model
     runs = [(aim, t) for aim in aims for t in range(trials)]
-    copies = [_copy(model, block_mm, noise, seed=1000 + i) for i in range(len(runs))]
+    copies = [_copy(model, block_mm, noise, seed=seed + i) for i in range(len(runs))]
     offsets = layout(len(aims), trials)
     results = [None] * len(runs)
     gate = Gate(len(runs))
@@ -180,7 +184,9 @@ def rehearse(block_mm, aims, *, trials=1, noise=None, picture=True, stage=None, 
         per_aim.append({"dx_mm": aim[0], "dy_mm": aim[1], "held": sum(r["held"] for r in rs), "trials": trials,
                         "failed_at": [r["failed_at"] for r in rs if not r["held"]]})
     best = _best(per_aim, block_mm)
-    out = {"copies": len(runs), "trials": trials, "held": sum(r["held"] for r in results),
+    bad = (mujoco.mjtWarning.mjWARN_BADQPOS, mujoco.mjtWarning.mjWARN_BADQVEL, mujoco.mjtWarning.mjWARN_BADQACC)
+    unstable = sum(int(any(c.d.warning[w].number > 0 for w in bad)) for c in copies)
+    out = {"copies": len(runs), "trials": trials, "held": sum(r["held"] for r in results), "unstable": unstable,
            "block_mm_seen": list(block_mm), "noise": noise,
            "best": best and {k: best[k] for k in ("dx_mm", "dy_mm", "held", "trials")}, "results": per_aim}
     if picture:

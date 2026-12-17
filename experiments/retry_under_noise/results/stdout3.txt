@@ -1,0 +1,13 @@
+2026-12-16 10:50:01 start: 34000 episodes already done, stop at 2026-12-16T12:20:00-08:00, 10 workers
+2026-12-16 10:56:38 wrong_world seed 1: 240 episodes in 396 s
+2026-12-16 11:04:32 wrong_world seed 2: 240 episodes in 474 s
+2026-12-16 11:09:20 wrong_world seed 3: 240 episodes in 287 s
+2026-12-16 11:14:22 wrong_world seed 4: 240 episodes in 302 s
+2026-12-16 11:19:08 wrong_world seed 5: 240 episodes in 286 s
+2026-12-16 11:27:29 wrong_world seed 6: 240 episodes in 501 s
+2026-12-16 11:33:52 wrong_world seed 7: 240 episodes in 383 s
+2026-12-16 11:38:53 wrong_world seed 8: 240 episodes in 301 s
+2026-12-16 11:45:12 wrong_world seed 9: 240 episodes in 379 s
+2026-12-16 11:51:02 wrong_world seed 10: 240 episodes in 350 s
+2026-12-16 11:51:02 part wrong_world finished
+2026-12-16 11:51:02 all parts finished
