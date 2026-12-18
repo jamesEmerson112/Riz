@@ -3,7 +3,7 @@
     "title": "Retry under noise: MuJoCo 4.2.0 rerun, Hermes + gpt-6-astra agent runs and a scripted follower",
     "experiment": "experiments/retry_under_noise",
     "branch": "mj4-rerun-hermes",
-    "commit": "6e184ae (local, not pushed)",
+    "commit": "dcafce3 on branch mj4-rerun-hermes",
     "data_dates": "2026-12-16 to 2026-12-17",
     "schema": "narrative sections, then results pulled from the committed analysis files",
     "interval_conventions": "95%; Wilson for single rates, paired bootstrap (10,000 resamples, seed 20261216) for differences"
