@@ -11,6 +11,14 @@ extension of both prompts for k = 40–59 plus T1 for k = 60. They stopped at th
 results are in `analysis_k0-39/RESULTS.md`, `analysis_k40-up/` and `analysis_all/`. The follower's are in
 `scripted/SCRIPTED.md`, and what the runs showed is in NOTES.md.
 
+All 121 main runs had Hermes's persistent memory off. A later, separate set of 8 T1 runs, `mem-t1-k00` to
+`mem-t1-k07`, turned it on and let it carry over from run to run. Those are scored in `analysis_mem/`, and
+PROTOCOL.md's Changes describe them. The agent never wrote to memory in any of the 8.
+
+Before publishing, the WSL username, the uid, the timezone and host lines and the encrypted reasoning items
+were removed from the run files. Paths read `/home/user`. Scoring the scrubbed files gives byte-identical
+analysis output.
+
 ## Files
 
 | File | What it is |
@@ -30,6 +38,7 @@ results are in `analysis_k0-39/RESULTS.md`, `analysis_k40-up/` and `analysis_all
 | refused.jsonl, refused/ | Runs the provider refused, such as a usage cap; not scored, and run again |
 | setup_failures/ | The first pilot attempt, which failed on a command-line flag before reaching the model |
 | analysis_k0-39/, analysis_k40-up/, analysis_all/ | score.py output for the pre-specified episodes, for the extension episodes, and for every episode run |
+| analysis_mem/, mem_driver.log, mem_memory.log | The memory-on set: its score, the driver's output, and a log of every change to Hermes's memory folder during it (there were none) |
 | scripted/ | The follower's runs, one JSONL file each (listed below); `SCRIPTED.md` and `scripted_summary.json`, the report; `per_episode.csv`, every decision-maker's result on each primary-cell episode side by side; and `discarded/`, runs from superseded versions |
 
 The follower's runs, all on the sweep's own block starts and seeds (k = 0–99 is seed batch 1, k = 100–199 batch 2, and so on):

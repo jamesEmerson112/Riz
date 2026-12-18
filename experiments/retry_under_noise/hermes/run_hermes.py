@@ -60,6 +60,8 @@ def main():
         for d in ("skills", "memories"):
             if (HERMES_HOME / d).exists():
                 shutil.copytree(HERMES_HOME / d, SNAP / d, symlinks=True)
+    if a.keep_memory:
+        snapshot_restore(("memories",))           # memory starts from the snapshot, then carries over
     deadline = datetime.fromisoformat(a.deadline) if a.deadline else None
     for k in parse_ks(a.ks):
         for t in a.tasks.split(","):
@@ -126,11 +128,12 @@ def run_one(a, k, t, run_id, dest):
         shutil.rmtree(work)
     (work / "cwd").mkdir(parents=True)
     dest.mkdir(parents=True, exist_ok=True)
-    snapshot_restore()
+    snapshot_restore(("skills",) if a.keep_memory else ("skills", "memories"))
     rec = {"run_id": run_id, "k": k, "eseed": eseed, "start_mm": None if a.no_faults else start_mm,
            "cam_mm": None if a.no_faults else a.cam, "motor_deg": None if a.no_faults else a.motor,
            "prompt": t, "task": task, "model": a.model, "provider": a.provider, "reasoning": a.reasoning,
-           "max_turns": a.max_turns, "budget_s": a.budget, "t_start": time.strftime("%Y-%m-%dT%H:%M:%S%z")}
+           "max_turns": a.max_turns, "budget_s": a.budget, "toolsets": a.toolsets,
+           "keep_memory": a.keep_memory, "t_start": time.strftime("%Y-%m-%dT%H:%M:%S%z")}
     proc = hostctl.start(a.py, eseed, work / "home", SOCK, dest / "host.log")
     try:
         if not a.no_faults:
@@ -139,7 +142,7 @@ def run_one(a, k, t, run_id, dest):
         cmd = [HERMES, "chat", "--oneshot", "--source", "tool", "--format", "stream-json",
                "--max-turns", str(a.max_turns),
                "-m", a.model, "--provider", a.provider, "--reasoning", a.reasoning,
-               "-t", "so101_arm,vision,skills", "-q", task]
+               "-t", a.toolsets, "-q", task]
         rec["cmd"] = cmd
         t0 = time.time()
         if a.dry_run:
@@ -212,13 +215,14 @@ def gateway_stop(wait_s=90.0):
     return False
 
 
-def snapshot_restore():
+def snapshot_restore(dirs=("skills", "memories")):
     """
-    Description: Puts Hermes's skills/ and memories/ back as they were in the snapshot.
-    Inputs: none
+    Description: Puts the named Hermes folders back as they were in the snapshot.
+    Inputs:
+    - dirs: which of skills/ and memories/ to restore.
     Outputs: none
     """
-    for d in ("skills", "memories"):
+    for d in dirs:
         if not (SNAP / d).exists():
             continue
         live = HERMES_HOME / d
@@ -287,6 +291,9 @@ def args():
     p.add_argument("--max-turns", type=int, default=40)
     p.add_argument("--budget", type=int, default=900,
                    help="seconds; must match agent.run_budget_seconds in ~/.hermes/config.yaml")
+    p.add_argument("--toolsets", default="so101_arm,vision,skills", help="Hermes -t toolsets")
+    p.add_argument("--keep-memory", action="store_true",
+                   help="restore memories/ once at the start, then let it carry over between runs")
     p.add_argument("--py", default=sys.executable, help="the Python that runs the arm host")
     p.add_argument("--dry-run", action="store_true", help="everything but Hermes")
     return p.parse_args()

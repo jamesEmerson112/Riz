@@ -1,0 +1,67 @@
+{
+ "prompts": {
+  "t1": {
+   "runs": 8,
+   "held_within_3": 4,
+   "held_within_3_pct": 50.0,
+   "wilson": [
+    21.52,
+    78.48
+   ],
+   "held_any": 4,
+   "held_first": 0,
+   "final_holding": 4,
+   "released_at_end": 0,
+   "mean_attempts": 1.5,
+   "mean_rehearsals": 0.75,
+   "mean_looks": 0.0,
+   "mean_tool_calls": 13.5,
+   "mean_tokens": 119916.25,
+   "mean_wall_s": 58.11,
+   "runs_with_rehearsal": 6,
+   "runs_more_than_3_attempts": 0,
+   "guard_blocks": 0,
+   "stop_hints": 0,
+   "state_writes": 0,
+   "outcomes": {
+    "held after a rehearsal": 4,
+    "stopped: block seen out of reach": 3,
+    "stopped: watchdog incident": 1
+   },
+   "first_pick_looked": 0,
+   "deviations": [],
+   "sweep_same_episodes": {
+    "A": {
+     "episodes": 8,
+     "held": 6,
+     "pct": 75.0
+    },
+    "B": {
+     "episodes": 8,
+     "held": 7,
+     "pct": 87.5
+    }
+   }
+  }
+ },
+ "sweep_all": {
+  "A": {
+   "episodes": 1000,
+   "held": 835,
+   "pct": 83.5,
+   "wilson": [
+    81.07,
+    85.67
+   ]
+  },
+  "B": {
+   "episodes": 1000,
+   "held": 827,
+   "pct": 82.7,
+   "wilson": [
+    80.23,
+    84.92
+   ]
+  }
+ }
+}

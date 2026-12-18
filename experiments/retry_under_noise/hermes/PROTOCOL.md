@@ -238,3 +238,21 @@ These are properties of the agent path, not bugs.
 - **14:15, the call order.** Scoring now takes each run's call order from the session export, which also holds
   calls the plugin's guard blocked; the stream leaves them out. This changed the alarm, refusal and tool-call
   counts of 8 runs and no held, attempt or ending field (HAND_CHECK.md).
+- **20:36, persistent memory on, as a separate set.** All the main runs above had memory off.
+  - **Changes.** `memory.memory_enabled` was set to true in `~/.hermes/config.yaml`, and the `memory` toolset
+    was added (`--toolsets so101_arm,vision,skills,memory`).
+  - **Carry-over.** With `--keep-memory`, the driver restores `memories/` from the snapshot once, at the start,
+    and then lets it carry over between runs. `skills/` is still restored before every run. The user profile
+    and the curator stay off.
+  - **Runs.** Eight T1 runs, `mem-t1-k00` to `mem-t1-k07`, ran one after another until a 20:47 deadline, and
+    are scored in `analysis_mem/`.
+  - **Result.** They held 4 of 8, against 3 of 8 for the main T1 runs on the same episodes. Seven of the eight
+    ended the same way, and only k = 7 differs.
+  - **Memory was never used.** No run called the memory tool or `skill_manage`, and `memories/` stayed empty
+    throughout (`mem_memory.log`). Every run therefore started with no memory, and the k = 7 difference is
+    run-to-run variation.
+  - **Why it was likely unused.** Hermes's system prompt keeps memory for facts that apply to every session,
+    and sends lessons to skills, which the driver still resets.
+- **2026-12-18, before publishing.** The WSL username, the uid, the timezone and host lines, and the encrypted
+  `codex_reasoning_items`, were removed from every run file. Paths now read `/home/user`. Rescoring the
+  scrubbed files gives byte-identical `analysis_all/` and `analysis_mem/` output.

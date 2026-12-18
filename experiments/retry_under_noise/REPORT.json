@@ -1,0 +1,3478 @@
+{
+  "report": {
+    "title": "Retry under noise: MuJoCo 4.2.0 rerun, Hermes + gpt-6-astra agent runs and a scripted follower",
+    "experiment": "experiments/retry_under_noise",
+    "branch": "mj4-rerun-hermes",
+    "commit": "6e184ae (local, not pushed)",
+    "data_dates": "2026-12-16 to 2026-12-17",
+    "schema": "narrative sections, then results pulled from the committed analysis files",
+    "interval_conventions": "95%; Wilson for single rates, paired bootstrap (10,000 resamples, seed 20261216) for differences"
+  },
+  "summary": [
+    "In fixed code at 6 mm of camera noise and 2 degrees of joint noise, Riz's rehearsal (B) holds the block as often as looking again (A): 82.7% against 83.5%, a paired difference of -0.8 points (-2.6 to +1.0), which meets the pre-registered rule for no meaningful difference on MuJoCo 4.2.0 as on 3.17.0.",
+    "Averaging five looks (D) is the one retry policy with a gain, +3.9 points (+1.5 to +6.3), for about 1.2 times A's compute; rehearsal costs about 6.5 times A's compute.",
+    "Hermes with gpt-6-astra, driving the so101-arm plugin, held in 22 and 21 of 40 pre-specified runs, where fixed-code B held 33 on the same block starts.",
+    "A scripted follower with no model reproduces that shortfall (21 of 40), so most of the gap sits in the plugin's flow and the served host rather than in the model.",
+    "In an exploratory follower run, one look before the blind first pick recovered 16.6 points and brought the follower level with B."
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "status": "pre-registered",
+      "outcome": "no meaningful difference",
+      "statement": "Rehearsing the retry on simulated copies (B) raises success within 3 tries over looking again (A) by at least 10 points at 6 mm / 2 degrees.",
+      "evidence": "B - A = -0.8 (-2.6 to +1.0) on 4.2.0 and 0.0 (-1.7 to +1.7) on 3.17.0, 1,000 paired episodes each."
+    },
+    {
+      "id": "H2",
+      "status": "planned check",
+      "outcome": "holds",
+      "statement": "The sweep's verdicts survive the engine upgrade from MuJoCo 3.17.0 to 4.2.0.",
+      "evidence": "Same primary verdict; 34 of 39 contrasts keep their side of 0; 7.95% of outcomes flip, in both directions."
+    },
+    {
+      "id": "H3",
+      "status": "planned, descriptive",
+      "outcome": "not observed",
+      "statement": "The real agent path holds as often as fixed-code B on the same block starts.",
+      "evidence": "k = 0-39: T1 22/40 and T2 21/40 against B 33/40; over all runs Hermes minus B is -27.9 (T1) and -30.0 (T2) points."
+    },
+    {
+      "id": "H4",
+      "status": "post hoc",
+      "outcome": "consistent",
+      "statement": "The shortfall comes from the plugin's flow and the served host rather than the model's reasoning.",
+      "evidence": "The model-free follower held 21/40 on the same episodes; Hermes minus the follower is +6.6 (-1.6 to +16.4) and +3.3 (-5.0 to +11.7) over all runs."
+    },
+    {
+      "id": "H5",
+      "status": "post hoc, exploratory",
+      "outcome": "consistent",
+      "statement": "The blind first pick at the taught spot causes most of the gap.",
+      "evidence": "Look-first follower 81.7% against plain 65.1%: +16.6 (+12.9 to +20.4); look-first minus B -1.0 (-4.3 to +2.3)."
+    },
+    {
+      "id": "H6",
+      "status": "post hoc",
+      "outcome": "consistent",
+      "statement": "The served host's refusal of a block seen past 40 mm and its watchdog cost success that episode.py does not lose.",
+      "evidence": "With no noise the follower held 90.0% where the sweep holds 100%; camera noise alone costs the follower 22.6 points and sweep A about 1."
+    }
+  ],
+  "setup": {
+    "episode": "A block at a seeded random spot within 30 mm (per axis) of its taught position; up to three picks; success is the block held within three picks, scored from the grasp state after the lift.",
+    "primary_cell": {
+      "camera_noise_mm": 6,
+      "joint_noise_deg": 2
+    },
+    "policies": {
+      "A": "look again and aim at the measurement",
+      "B": "Riz rehearsal, 5 aims x 3 copies, send the best aim",
+      "C": "9 aims x 8 copies",
+      "D": "average five looks and aim at the mean"
+    },
+    "execution_paths": {
+      "fixed_code": "episode.py; deterministic; clips a reading past 40 mm; no watchdog; no language model in the loop.",
+      "agent": "Hermes Agent v1.0.6 + gpt-6-astra (reasoning medium) through the so101-arm plugin against a fresh served host seeded with the episode seed; memory off, profile restored before every run; the host refuses a block seen past 40 mm and runs a watchdog.",
+      "scripted_follower": "hermes/scripted.py; the plugin's tools through the same guard, following the skill and the tools' hints with no model; a look-first variant and single-noise cells."
+    },
+    "pairing": "The sweep pairs on episode seed. The agent and follower pair with the sweep on block start and seed, not on noise draws, so those comparisons are descriptive."
+  },
+  "tasks": [
+    {
+      "task": "Migrate to MuJoCo 4.2.0",
+      "status": "done",
+      "detail": "No code changes; tests 45 passed and 1 skipped on both engines; smoke 42 records, 0 errors; replay 42 of 42 deterministic."
+    },
+    {
+      "task": "Full sweep on 4.2.0",
+      "status": "done",
+      "size": "31,600 episodes",
+      "detail": "69.1 CPU-hours on 9 workers, no trims, 0 errors."
+    },
+    {
+      "task": "Engine comparison 3.17.0 against 4.2.0",
+      "status": "done",
+      "size": "31,600 pairs"
+    },
+    {
+      "task": "Hermes pre-specified set, k = 0-39, both prompts",
+      "status": "done",
+      "size": "80 runs"
+    },
+    {
+      "task": "Hermes extension, k = 40-60",
+      "status": "stopped by the usage cap",
+      "size": "41 runs"
+    },
+    {
+      "task": "Scripted follower, plain flow, 4.2.0",
+      "status": "done",
+      "size": "1,000 episodes"
+    },
+    {
+      "task": "Scripted follower, looks first, 4.2.0",
+      "status": "done (exploratory)",
+      "size": "1,000 episodes"
+    },
+    {
+      "task": "Scripted follower, plain flow, 3.17.0",
+      "status": "partial",
+      "size": "860 of 1,000 planned episodes, two gaps"
+    },
+    {
+      "task": "Single-noise cells 0/0, 6/0, 0/2",
+      "status": "partial",
+      "size": "500 of 1,000 planned episodes each"
+    },
+    {
+      "task": "Hand check of scored runs",
+      "status": "done",
+      "size": "13 runs"
+    },
+    {
+      "task": "Tooling",
+      "status": "done",
+      "detail": "Scorer, follower report, combined figure, SQLite database (build_db.py), finalize.sh, live viewer (watch.py)."
+    },
+    {
+      "task": "Commit",
+      "status": "local only",
+      "detail": "Not pushed; the session exports hold local machine details to scrub before any push."
+    }
+  ],
+  "analysis": [
+    {
+      "topic": "Why the served path loses about 18 points",
+      "finding": "The flow's first pick is blind, at the taught spot. A miss shoves or turns the block (the sweep's median shove is 8 mm), a noisy look can then read past 40 mm and the host refuses the pick, and a turned block or a pressed arm trips the watchdog.",
+      "evidence": "Plain follower: first pick held 27.8% against the sweep's 56.2%; 13.9% of episodes stop out of reach and 13.3% on a watchdog incident; success falls from 86.4% (0-10 mm) to about 61% beyond 20 mm while fixed code stays flat."
+    },
+    {
+      "topic": "Incidents",
+      "finding": "Each watchdog incident roughly halves the chance of holding, and looking first cuts every incident kind, the noisy distance readings most.",
+      "evidence": "Plain follower: 76.7% with no incident, 45.2% with one, 19.2% with two. us_noisy 99 against 24 with look-first."
+    },
+    {
+      "topic": "What the model chose",
+      "finding": "It follows the plugin's hints closely, rarely looks, aims at the rehearsal's best aim, and repairs incidents slightly more often than the follower's rule.",
+      "evidence": "No run looked before its first arm_pick_up; 16 of 1,836 calls were arm_look; 48 of 49 post-rehearsal picks used the best aim; T1 and T2 agreed on 55 of 60 shared episodes."
+    },
+    {
+      "topic": "Sample of block starts",
+      "finding": "Hermes ran on block starts where the served path did worse than its average, so the fair comparison is with the follower on the same episodes.",
+      "evidence": "On k = 0-60 the plain follower held 52.5% against 65.1% over 1,000 episodes, while sweep A held 83.6%."
+    },
+    {
+      "topic": "Rehearsal compute",
+      "finding": "More rehearsal compute does not buy success at 6 mm / 2 degrees; averaged looks are the cheap gain and their edge grows with camera noise.",
+      "evidence": "Copies 1 to 16 stay within about 3 points of A; every grid cell where D - A excludes 0 is positive with at least 6 mm of camera noise; pooled D - A +2.2 (+1.42 to +2.98)."
+    }
+  ],
+  "threats_to_validity": [
+    "The agent and follower comparisons pair block start and seed but not noise draws, so they are descriptive.",
+    "The follower runs and H4 to H6 were added after the runs began; look-first against B is exploratory.",
+    "Hermes has 40 runs per prompt in the pre-specified set, with intervals about 30 points wide; the usage cap ended the extension at k = 60.",
+    "The sweep reports 39 contrasts with unadjusted intervals.",
+    "The follower's repair rule is stricter than the model's behaviour, so it is a slightly pessimistic stand-in.",
+    "The scoring rule for a hold cut short by a stall moves one pre-specified run (T1 k = 9); both counts are reported."
+  ],
+  "conclusion": [
+    "Rehearsing the retry on simulated copies does not beat looking again at this noise level, on either engine and at any copy count tested; averaged looks are the policy that helps.",
+    "On the served path the agent holds 28 to 30 points less often than fixed code, and a model-free follower shows the plugin's flow accounts for most of that gap. The model adds little on top of the flow."
+  ],
+  "next_steps": [
+    {
+      "step": "Make the flow look before its first pick, then rerun Hermes",
+      "status": "tested in the follower only"
+    },
+    {
+      "step": "Handle a reading past 40 mm by clipping or looking again instead of ending the run",
+      "status": "proposal"
+    },
+    {
+      "step": "Use averaged looks as the retry aim",
+      "status": "proposal"
+    },
+    {
+      "step": "Study the joint stalls that follow a miss",
+      "status": "proposal"
+    },
+    {
+      "step": "Take the 3.17.0 follower and the three noise cells to 1,000 episodes",
+      "status": "unfinished runs"
+    },
+    {
+      "step": "Run Qwen3.5 through tools/agent_eval.py on the same noisy cell for a multi-model, same-scaffold comparison",
+      "status": "proposal"
+    }
+  ],
+  "related_prior_evaluation": {
+    "comparable_to_this_experiment": false,
+    "source": "README.md, 'Measured in the sim' (summary numbers only; the raw records are not in the repo)",
+    "what": "tools/agent_eval.py driving the plugin on fault-handling jobs with no camera or joint noise; Qwen3.5 on vLLM with thinking off; measured at commit a4128c9.",
+    "runs_passed_final_code": {
+      "Qwen3.5-9B": "63/63",
+      "Qwen3.5-4B": "27/27",
+      "gpt-oss-20b, text only": "26/27",
+      "Qwen3.5-2B": "21/27"
+    },
+    "runs_passed_thinking_on": {
+      "Qwen3.5-9B": "27/30",
+      "Qwen3.5-4B": "29/30"
+    }
+  },
+  "reproducibility": {
+    "rebuild": "bash finalize.sh (analysis, engine comparison, recounts, Hermes scoring, follower report, figure, SQLite, checks)",
+    "database": "retry_under_noise.sqlite with views v_sweep, v_primary, v_side_by_side (rebuilt, not committed)",
+    "versions": "Python 3.12.10, MuJoCo 4.2.0 and 3.17.0, NumPy 2.5.5, MuJoCo Menagerie 98a70c5"
+  },
+  "results": {
+    "sweep_mujoco_4_2_0": {
+      "source": "results_mj4/analysis/summary.json; sweep_episodes in retry_under_noise.sqlite",
+      "records": 31600,
+      "errors": 0,
+      "cpu_hours": 69.12,
+      "workers": 9,
+      "trims": [],
+      "primary_cell": {
+        "camera_mm": 6.0,
+        "joint_deg": 2.0,
+        "episodes_per_policy": 1000,
+        "rule": "gain if B - A >= 10 points with a 95% interval above 0; no meaningful difference if the whole interval is within +-5 points; else inconclusive",
+        "verdict": "no meaningful difference",
+        "policies": [
+          {
+            "label": "Look again",
+            "role": "A",
+            "episodes": 1000,
+            "success_pct": 83.5,
+            "wilson_low_pct": 81.07,
+            "wilson_high_pct": 85.67,
+            "seed_sd_pct": 2.55,
+            "first_try_pct": 56.2,
+            "mean_tries": 1.679,
+            "cpu_s_mean": 0.807,
+            "cpu_s_per_success": 0.966,
+            "rehearsal_changed_pct": null,
+            "cpu_multiple_of_A": 1.0,
+            "which_try_held": {
+              "held_on_try_1": 562,
+              "held_on_try_2": 197,
+              "held_on_try_3": 76,
+              "not_held": 165,
+              "episodes": 1000
+            }
+          },
+          {
+            "label": "Riz rehearsal (5 aims x 3)",
+            "role": "B",
+            "episodes": 1000,
+            "success_pct": 82.7,
+            "wilson_low_pct": 80.23,
+            "wilson_high_pct": 84.92,
+            "seed_sd_pct": 4.22,
+            "first_try_pct": 56.2,
+            "mean_tries": 1.695,
+            "cpu_s_mean": 5.279,
+            "cpu_s_per_success": 6.384,
+            "rehearsal_changed_pct": 57.7,
+            "cpu_multiple_of_A": 6.54,
+            "which_try_held": {
+              "held_on_try_1": 562,
+              "held_on_try_2": 181,
+              "held_on_try_3": 84,
+              "not_held": 173,
+              "episodes": 1000
+            }
+          },
+          {
+            "label": "9 aims x 8",
+            "role": "C",
+            "episodes": 1000,
+            "success_pct": 83.6,
+            "wilson_low_pct": 81.18,
+            "wilson_high_pct": 85.77,
+            "seed_sd_pct": 2.72,
+            "first_try_pct": 56.2,
+            "mean_tries": 1.681,
+            "cpu_s_mean": 25.064,
+            "cpu_s_per_success": 29.98,
+            "rehearsal_changed_pct": 68.14,
+            "cpu_multiple_of_A": 31.06,
+            "which_try_held": {
+              "held_on_try_1": 562,
+              "held_on_try_2": 195,
+              "held_on_try_3": 79,
+              "not_held": 164,
+              "episodes": 1000
+            }
+          },
+          {
+            "label": "Averaged looks",
+            "role": "D",
+            "episodes": 1000,
+            "success_pct": 87.4,
+            "wilson_low_pct": 85.2,
+            "wilson_high_pct": 89.31,
+            "seed_sd_pct": 2.67,
+            "first_try_pct": 56.2,
+            "mean_tries": 1.643,
+            "cpu_s_mean": 0.991,
+            "cpu_s_per_success": 1.134,
+            "rehearsal_changed_pct": null,
+            "cpu_multiple_of_A": 1.23,
+            "which_try_held": {
+              "held_on_try_1": 562,
+              "held_on_try_2": 233,
+              "held_on_try_3": 79,
+              "not_held": 126,
+              "episodes": 1000
+            }
+          }
+        ],
+        "paired_differences": [
+          {
+            "comparison": "B - A",
+            "role": "primary",
+            "pairs": 1000,
+            "diff_pts": -0.8,
+            "ci_low_pts": -2.6,
+            "ci_high_pts": 1.0,
+            "x_only_held": 38,
+            "y_only_held": 46,
+            "seed_diffs_pts": [
+              0.0,
+              3.0,
+              1.0,
+              -6.0,
+              -2.0,
+              -4.0,
+              0.0,
+              0.0,
+              -3.0,
+              3.0
+            ],
+            "seed_sd_pts": 2.94
+          },
+          {
+            "comparison": "C - B",
+            "role": "secondary",
+            "pairs": 1000,
+            "diff_pts": 0.9,
+            "ci_low_pts": -1.3,
+            "ci_high_pts": 3.0,
+            "x_only_held": 66,
+            "y_only_held": 57,
+            "seed_diffs_pts": [
+              4.0,
+              -7.0,
+              -2.0,
+              6.0,
+              3.0,
+              7.0,
+              1.0,
+              1.0,
+              0.0,
+              -4.0
+            ],
+            "seed_sd_pts": 4.38
+          },
+          {
+            "comparison": "D - A",
+            "role": "secondary",
+            "pairs": 1000,
+            "diff_pts": 3.9,
+            "ci_low_pts": 1.5,
+            "ci_high_pts": 6.3,
+            "x_only_held": 97,
+            "y_only_held": 58,
+            "seed_diffs_pts": [
+              0.0,
+              6.0,
+              2.0,
+              0.0,
+              4.0,
+              8.0,
+              8.0,
+              3.0,
+              4.0,
+              4.0
+            ],
+            "seed_sd_pts": 2.85
+          },
+          {
+            "comparison": "C - A",
+            "role": "exploratory",
+            "pairs": 1000,
+            "diff_pts": 0.1,
+            "ci_low_pts": -1.9,
+            "ci_high_pts": 2.0,
+            "x_only_held": 51,
+            "y_only_held": 50,
+            "seed_diffs_pts": [
+              4.0,
+              -4.0,
+              -1.0,
+              0.0,
+              1.0,
+              3.0,
+              1.0,
+              1.0,
+              -3.0,
+              -1.0
+            ],
+            "seed_sd_pts": 2.47
+          }
+        ],
+        "second_try": [
+          {
+            "policy": "Riz rehearsal (5 aims x 3)",
+            "pairs": 438,
+            "changed": 258,
+            "changed_x_only": 27,
+            "changed_y_only": 43,
+            "changed_both": 73,
+            "changed_neither": 115,
+            "kept": 180,
+            "kept_disagree": 0,
+            "seen_differs": 0
+          },
+          {
+            "policy": "9 aims x 8",
+            "pairs": 438,
+            "changed": 296,
+            "changed_x_only": 42,
+            "changed_y_only": 44,
+            "changed_both": 82,
+            "changed_neither": 128,
+            "kept": 142,
+            "kept_disagree": 0,
+            "seen_differs": 0
+          },
+          {
+            "policy": "Averaged looks",
+            "pairs": 438,
+            "changed": 437,
+            "changed_x_only": 101,
+            "changed_y_only": 65,
+            "changed_both": 131,
+            "changed_neither": 140,
+            "kept": 1,
+            "kept_disagree": 0,
+            "seen_differs": 0
+          }
+        ]
+      },
+      "noise_grid": {
+        "cells": [
+          {
+            "camera_mm": 0.0,
+            "joint_deg": 0.0,
+            "episodes_per_policy": 200,
+            "A_pct": 100.0,
+            "B_pct": 100.0,
+            "D_pct": 100.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              0.0,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 0.0,
+            "joint_deg": 0.75,
+            "episodes_per_policy": 200,
+            "A_pct": 100.0,
+            "B_pct": 100.0,
+            "D_pct": 100.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              0.0,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 0.0,
+            "joint_deg": 1.5,
+            "episodes_per_policy": 200,
+            "A_pct": 99.0,
+            "B_pct": 97.5,
+            "D_pct": 99.0,
+            "B_minus_A_pts": -1.5,
+            "B_minus_A_ci": [
+              -3.5,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 0.0,
+            "joint_deg": 2.0,
+            "episodes_per_policy": 200,
+            "A_pct": 96.0,
+            "B_pct": 94.0,
+            "D_pct": 96.0,
+            "B_minus_A_pts": -2.0,
+            "B_minus_A_ci": [
+              -4.0,
+              -0.5
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 0.0,
+            "joint_deg": 2.5,
+            "episodes_per_policy": 200,
+            "A_pct": 84.5,
+            "B_pct": 83.0,
+            "D_pct": 84.5,
+            "B_minus_A_pts": -1.5,
+            "B_minus_A_ci": [
+              -5.0,
+              2.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 2.0,
+            "joint_deg": 0.0,
+            "episodes_per_policy": 200,
+            "A_pct": 100.0,
+            "B_pct": 100.0,
+            "D_pct": 100.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              0.0,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 2.0,
+            "joint_deg": 0.75,
+            "episodes_per_policy": 200,
+            "A_pct": 100.0,
+            "B_pct": 100.0,
+            "D_pct": 100.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              0.0,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 2.0,
+            "joint_deg": 1.5,
+            "episodes_per_policy": 200,
+            "A_pct": 96.5,
+            "B_pct": 98.0,
+            "D_pct": 98.5,
+            "B_minus_A_pts": 1.5,
+            "B_minus_A_ci": [
+              0.0,
+              3.5
+            ],
+            "D_minus_A_pts": 2.0,
+            "D_minus_A_ci": [
+              -0.5,
+              5.0
+            ]
+          },
+          {
+            "camera_mm": 2.0,
+            "joint_deg": 2.0,
+            "episodes_per_policy": 200,
+            "A_pct": 91.5,
+            "B_pct": 91.5,
+            "D_pct": 90.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              -2.5,
+              2.5
+            ],
+            "D_minus_A_pts": -1.5,
+            "D_minus_A_ci": [
+              -5.5,
+              2.5
+            ]
+          },
+          {
+            "camera_mm": 2.0,
+            "joint_deg": 2.5,
+            "episodes_per_policy": 200,
+            "A_pct": 90.5,
+            "B_pct": 87.5,
+            "D_pct": 86.5,
+            "B_minus_A_pts": -3.0,
+            "B_minus_A_ci": [
+              -7.0,
+              1.0
+            ],
+            "D_minus_A_pts": -4.0,
+            "D_minus_A_ci": [
+              -9.0,
+              1.0
+            ]
+          },
+          {
+            "camera_mm": 4.0,
+            "joint_deg": 0.0,
+            "episodes_per_policy": 200,
+            "A_pct": 100.0,
+            "B_pct": 100.0,
+            "D_pct": 100.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              0.0,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 4.0,
+            "joint_deg": 0.75,
+            "episodes_per_policy": 200,
+            "A_pct": 100.0,
+            "B_pct": 99.5,
+            "D_pct": 100.0,
+            "B_minus_A_pts": -0.5,
+            "B_minus_A_ci": [
+              -1.5,
+              0.0
+            ],
+            "D_minus_A_pts": 0.0,
+            "D_minus_A_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "camera_mm": 4.0,
+            "joint_deg": 1.5,
+            "episodes_per_policy": 200,
+            "A_pct": 95.5,
+            "B_pct": 93.5,
+            "D_pct": 96.0,
+            "B_minus_A_pts": -2.0,
+            "B_minus_A_ci": [
+              -4.0,
+              -0.5
+            ],
+            "D_minus_A_pts": 0.5,
+            "D_minus_A_ci": [
+              -3.5,
+              4.5
+            ]
+          },
+          {
+            "camera_mm": 4.0,
+            "joint_deg": 2.0,
+            "episodes_per_policy": 200,
+            "A_pct": 88.0,
+            "B_pct": 90.0,
+            "D_pct": 90.5,
+            "B_minus_A_pts": 2.0,
+            "B_minus_A_ci": [
+              -0.5,
+              5.0
+            ],
+            "D_minus_A_pts": 2.5,
+            "D_minus_A_ci": [
+              -1.5,
+              7.0
+            ]
+          },
+          {
+            "camera_mm": 4.0,
+            "joint_deg": 2.5,
+            "episodes_per_policy": 200,
+            "A_pct": 87.5,
+            "B_pct": 87.5,
+            "D_pct": 86.0,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              -4.5,
+              4.5
+            ],
+            "D_minus_A_pts": -1.5,
+            "D_minus_A_ci": [
+              -7.0,
+              4.0
+            ]
+          },
+          {
+            "camera_mm": 6.0,
+            "joint_deg": 0.0,
+            "episodes_per_policy": 200,
+            "A_pct": 99.0,
+            "B_pct": 99.5,
+            "D_pct": 98.5,
+            "B_minus_A_pts": 0.5,
+            "B_minus_A_ci": [
+              0.0,
+              1.5
+            ],
+            "D_minus_A_pts": -0.5,
+            "D_minus_A_ci": [
+              -2.5,
+              1.0
+            ]
+          },
+          {
+            "camera_mm": 6.0,
+            "joint_deg": 0.75,
+            "episodes_per_policy": 200,
+            "A_pct": 94.5,
+            "B_pct": 94.0,
+            "D_pct": 98.5,
+            "B_minus_A_pts": -0.5,
+            "B_minus_A_ci": [
+              -2.5,
+              1.5
+            ],
+            "D_minus_A_pts": 4.0,
+            "D_minus_A_ci": [
+              1.0,
+              7.0
+            ]
+          },
+          {
+            "camera_mm": 6.0,
+            "joint_deg": 1.5,
+            "episodes_per_policy": 200,
+            "A_pct": 87.5,
+            "B_pct": 87.5,
+            "D_pct": 93.5,
+            "B_minus_A_pts": 0.0,
+            "B_minus_A_ci": [
+              -4.0,
+              4.0
+            ],
+            "D_minus_A_pts": 6.0,
+            "D_minus_A_ci": [
+              2.0,
+              10.5
+            ]
+          },
+          {
+            "camera_mm": 6.0,
+            "joint_deg": 2.0,
+            "episodes_per_policy": 200,
+            "A_pct": 84.0,
+            "B_pct": 84.5,
+            "D_pct": 87.0,
+            "B_minus_A_pts": 0.5,
+            "B_minus_A_ci": [
+              -3.5,
+              4.5
+            ],
+            "D_minus_A_pts": 3.0,
+            "D_minus_A_ci": [
+              -1.5,
+              8.0
+            ]
+          },
+          {
+            "camera_mm": 6.0,
+            "joint_deg": 2.5,
+            "episodes_per_policy": 200,
+            "A_pct": 77.0,
+            "B_pct": 75.0,
+            "D_pct": 82.5,
+            "B_minus_A_pts": -2.0,
+            "B_minus_A_ci": [
+              -7.0,
+              3.0
+            ],
+            "D_minus_A_pts": 5.5,
+            "D_minus_A_ci": [
+              -0.5,
+              11.5
+            ]
+          },
+          {
+            "camera_mm": 8.0,
+            "joint_deg": 0.0,
+            "episodes_per_policy": 200,
+            "A_pct": 91.0,
+            "B_pct": 88.0,
+            "D_pct": 97.5,
+            "B_minus_A_pts": -3.0,
+            "B_minus_A_ci": [
+              -5.5,
+              -1.0
+            ],
+            "D_minus_A_pts": 6.5,
+            "D_minus_A_ci": [
+              2.0,
+              11.0
+            ]
+          },
+          {
+            "camera_mm": 8.0,
+            "joint_deg": 0.75,
+            "episodes_per_policy": 200,
+            "A_pct": 89.0,
+            "B_pct": 90.0,
+            "D_pct": 94.0,
+            "B_minus_A_pts": 1.0,
+            "B_minus_A_ci": [
+              -2.0,
+              4.0
+            ],
+            "D_minus_A_pts": 5.0,
+            "D_minus_A_ci": [
+              0.5,
+              9.5
+            ]
+          },
+          {
+            "camera_mm": 8.0,
+            "joint_deg": 1.5,
+            "episodes_per_policy": 200,
+            "A_pct": 83.5,
+            "B_pct": 82.5,
+            "D_pct": 92.5,
+            "B_minus_A_pts": -1.0,
+            "B_minus_A_ci": [
+              -5.0,
+              3.0
+            ],
+            "D_minus_A_pts": 9.0,
+            "D_minus_A_ci": [
+              4.5,
+              14.0
+            ]
+          },
+          {
+            "camera_mm": 8.0,
+            "joint_deg": 2.0,
+            "episodes_per_policy": 200,
+            "A_pct": 78.5,
+            "B_pct": 80.5,
+            "D_pct": 86.0,
+            "B_minus_A_pts": 2.0,
+            "B_minus_A_ci": [
+              -2.0,
+              6.0
+            ],
+            "D_minus_A_pts": 7.5,
+            "D_minus_A_ci": [
+              1.0,
+              14.0
+            ]
+          },
+          {
+            "camera_mm": 8.0,
+            "joint_deg": 2.5,
+            "episodes_per_policy": 200,
+            "A_pct": 71.5,
+            "B_pct": 75.5,
+            "D_pct": 82.5,
+            "B_minus_A_pts": 4.0,
+            "B_minus_A_ci": [
+              -0.5,
+              9.0
+            ],
+            "D_minus_A_pts": 11.0,
+            "D_minus_A_ci": [
+              5.0,
+              17.0
+            ]
+          }
+        ],
+        "pooled": {
+          "B-A": {
+            "pairs": 5000,
+            "diff_pts": -0.22,
+            "ci_low_pts": -0.8,
+            "ci_high_pts": 0.36,
+            "x_only_held": 104,
+            "y_only_held": 115
+          },
+          "D-A": {
+            "pairs": 5000,
+            "diff_pts": 2.2,
+            "ci_low_pts": 1.42,
+            "ci_high_pts": 2.98,
+            "x_only_held": 240,
+            "y_only_held": 130
+          }
+        }
+      },
+      "copies_per_aim": [
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "copies_per_aim": 1,
+          "episodes": 400,
+          "success_pct": 93.25,
+          "cpu_s_mean": 1.906,
+          "minus_look_again_pts": -2.0,
+          "ci": [
+            -3.5,
+            -0.75
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "copies_per_aim": 2,
+          "episodes": 400,
+          "success_pct": 95.0,
+          "cpu_s_mean": 3.25,
+          "minus_look_again_pts": -0.25,
+          "ci": [
+            -2.0,
+            1.5
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "copies_per_aim": 4,
+          "episodes": 400,
+          "success_pct": 93.5,
+          "cpu_s_mean": 6.148,
+          "minus_look_again_pts": -1.75,
+          "ci": [
+            -3.5,
+            -0.25
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "copies_per_aim": 8,
+          "episodes": 400,
+          "success_pct": 94.25,
+          "cpu_s_mean": 11.742,
+          "minus_look_again_pts": -1.0,
+          "ci": [
+            -2.75,
+            0.75
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "copies_per_aim": 16,
+          "episodes": 400,
+          "success_pct": 94.0,
+          "cpu_s_mean": 25.132,
+          "minus_look_again_pts": -1.25,
+          "ci": [
+            -3.25,
+            0.5
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "copies_per_aim": 1,
+          "episodes": 400,
+          "success_pct": 83.0,
+          "cpu_s_mean": 3.429,
+          "minus_look_again_pts": -0.25,
+          "ci": [
+            -3.0,
+            2.5
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "copies_per_aim": 2,
+          "episodes": 400,
+          "success_pct": 81.0,
+          "cpu_s_mean": 6.39,
+          "minus_look_again_pts": -2.25,
+          "ci": [
+            -4.75,
+            0.25
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "copies_per_aim": 4,
+          "episodes": 400,
+          "success_pct": 80.25,
+          "cpu_s_mean": 12.876,
+          "minus_look_again_pts": -3.0,
+          "ci": [
+            -6.25,
+            0.25
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "copies_per_aim": 8,
+          "episodes": 400,
+          "success_pct": 84.0,
+          "cpu_s_mean": 25.183,
+          "minus_look_again_pts": 0.75,
+          "ci": [
+            -2.25,
+            3.75
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "copies_per_aim": 16,
+          "episodes": 400,
+          "success_pct": 82.5,
+          "cpu_s_mean": 53.543,
+          "minus_look_again_pts": -0.75,
+          "ci": [
+            -3.75,
+            2.5
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "copies_per_aim": 1,
+          "episodes": 400,
+          "success_pct": 71.75,
+          "cpu_s_mean": 4.788,
+          "minus_look_again_pts": 2.0,
+          "ci": [
+            -1.25,
+            5.25
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "copies_per_aim": 2,
+          "episodes": 400,
+          "success_pct": 70.0,
+          "cpu_s_mean": 9.057,
+          "minus_look_again_pts": 0.25,
+          "ci": [
+            -3.5,
+            3.75
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "copies_per_aim": 4,
+          "episodes": 400,
+          "success_pct": 74.0,
+          "cpu_s_mean": 17.888,
+          "minus_look_again_pts": 4.25,
+          "ci": [
+            0.25,
+            8.25
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "copies_per_aim": 8,
+          "episodes": 400,
+          "success_pct": 73.0,
+          "cpu_s_mean": 38.342,
+          "minus_look_again_pts": 3.25,
+          "ci": [
+            -1.0,
+            7.5
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "copies_per_aim": 16,
+          "episodes": 400,
+          "success_pct": 73.0,
+          "cpu_s_mean": 77.308,
+          "minus_look_again_pts": 3.25,
+          "ci": [
+            -0.5,
+            7.25
+          ]
+        }
+      ],
+      "wrong_world_copies": [
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "condition": "9 aims x 4, copies assume noise x0.5",
+          "episodes": 400,
+          "success_pct": 94.5,
+          "minus_right_world_copies_pts": 1.0,
+          "ci": [
+            -0.5,
+            2.75
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "condition": "9 aims x 4, copies assume noise x2",
+          "episodes": 400,
+          "success_pct": 92.0,
+          "minus_right_world_copies_pts": -1.5,
+          "ci": [
+            -3.75,
+            0.5
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "condition": "9 aims x 4, copies assume mass x0.5",
+          "episodes": 400,
+          "success_pct": 93.75,
+          "minus_right_world_copies_pts": 0.25,
+          "ci": [
+            0.0,
+            0.75
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "condition": "9 aims x 4, copies assume mass x1.5",
+          "episodes": 400,
+          "success_pct": 93.5,
+          "minus_right_world_copies_pts": 0.0,
+          "ci": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "condition": "9 aims x 4, copies assume contact friction x0.5",
+          "episodes": 400,
+          "success_pct": 93.75,
+          "minus_right_world_copies_pts": 0.25,
+          "ci": [
+            -0.5,
+            1.25
+          ]
+        },
+        {
+          "camera_mm": 4.0,
+          "joint_deg": 1.5,
+          "condition": "9 aims x 4, copies assume contact friction x1.5",
+          "episodes": 400,
+          "success_pct": 93.5,
+          "minus_right_world_copies_pts": 0.0,
+          "ci": [
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "condition": "9 aims x 4, copies assume noise x0.5",
+          "episodes": 400,
+          "success_pct": 84.0,
+          "minus_right_world_copies_pts": 3.75,
+          "ci": [
+            0.75,
+            7.0
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "condition": "9 aims x 4, copies assume noise x2",
+          "episodes": 400,
+          "success_pct": 79.5,
+          "minus_right_world_copies_pts": -0.75,
+          "ci": [
+            -4.0,
+            2.5
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "condition": "9 aims x 4, copies assume mass x0.5",
+          "episodes": 400,
+          "success_pct": 80.75,
+          "minus_right_world_copies_pts": 0.5,
+          "ci": [
+            -1.5,
+            2.5
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "condition": "9 aims x 4, copies assume mass x1.5",
+          "episodes": 400,
+          "success_pct": 81.5,
+          "minus_right_world_copies_pts": 1.25,
+          "ci": [
+            -0.75,
+            3.25
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "condition": "9 aims x 4, copies assume contact friction x0.5",
+          "episodes": 400,
+          "success_pct": 82.0,
+          "minus_right_world_copies_pts": 1.75,
+          "ci": [
+            -0.5,
+            4.0
+          ]
+        },
+        {
+          "camera_mm": 6.0,
+          "joint_deg": 2.0,
+          "condition": "9 aims x 4, copies assume contact friction x1.5",
+          "episodes": 400,
+          "success_pct": 81.75,
+          "minus_right_world_copies_pts": 1.5,
+          "ci": [
+            -0.5,
+            3.75
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "condition": "9 aims x 4, copies assume noise x0.5",
+          "episodes": 400,
+          "success_pct": 71.5,
+          "minus_right_world_copies_pts": -2.5,
+          "ci": [
+            -6.5,
+            1.5
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "condition": "9 aims x 4, copies assume noise x2",
+          "episodes": 400,
+          "success_pct": 69.5,
+          "minus_right_world_copies_pts": -4.5,
+          "ci": [
+            -8.75,
+            -0.5
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "condition": "9 aims x 4, copies assume mass x0.5",
+          "episodes": 400,
+          "success_pct": 71.75,
+          "minus_right_world_copies_pts": -2.25,
+          "ci": [
+            -5.25,
+            0.75
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "condition": "9 aims x 4, copies assume mass x1.5",
+          "episodes": 400,
+          "success_pct": 74.5,
+          "minus_right_world_copies_pts": 0.5,
+          "ci": [
+            -1.5,
+            2.5
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "condition": "9 aims x 4, copies assume contact friction x0.5",
+          "episodes": 400,
+          "success_pct": 73.25,
+          "minus_right_world_copies_pts": -0.75,
+          "ci": [
+            -3.75,
+            2.25
+          ]
+        },
+        {
+          "camera_mm": 8.0,
+          "joint_deg": 2.5,
+          "condition": "9 aims x 4, copies assume contact friction x1.5",
+          "episodes": 400,
+          "success_pct": 73.0,
+          "minus_right_world_copies_pts": -1.0,
+          "ci": [
+            -3.75,
+            1.75
+          ]
+        }
+      ]
+    },
+    "engine_comparison": {
+      "source": "results_mj4/analysis/version_check.json",
+      "paired_episodes": 31600,
+      "flipped": 2513,
+      "flipped_pct": 7.95,
+      "by_part": {
+        "wrong_world": {
+          "pairs": 7200,
+          "flips": 772,
+          "conditions": 18,
+          "flip_pct": 10.72
+        },
+        "copies": {
+          "pairs": 5600,
+          "flips": 594,
+          "conditions": 14,
+          "flip_pct": 10.61
+        },
+        "primary": {
+          "pairs": 4000,
+          "flips": 427,
+          "conditions": 4,
+          "flip_pct": 10.68
+        },
+        "grid": {
+          "pairs": 14800,
+          "flips": 720,
+          "conditions": 72,
+          "flip_pct": 4.86
+        }
+      },
+      "verdict_3_17_0": "no meaningful difference",
+      "verdict_4_2_0": "no meaningful difference",
+      "primary_contrast_shifts": [
+        {
+          "contrast": "B - A",
+          "pairs": 1000,
+          "old_pts": 0.0,
+          "new_pts": -0.8,
+          "shift_pts": -0.8,
+          "ci_low_pts": -2.7,
+          "ci_high_pts": 1.1
+        },
+        {
+          "contrast": "D - A",
+          "pairs": 1000,
+          "old_pts": 3.8,
+          "new_pts": 3.9,
+          "shift_pts": 0.1,
+          "ci_low_pts": -2.4,
+          "ci_high_pts": 2.6
+        },
+        {
+          "contrast": "C - A",
+          "pairs": 1000,
+          "old_pts": -0.9,
+          "new_pts": 0.1,
+          "shift_pts": 1.0,
+          "ci_low_pts": -1.2,
+          "ci_high_pts": 3.2
+        },
+        {
+          "contrast": "C - B",
+          "pairs": 1000,
+          "old_pts": -0.9,
+          "new_pts": 0.9,
+          "shift_pts": 1.8,
+          "ci_low_pts": -0.6,
+          "ci_high_pts": 4.2
+        }
+      ],
+      "contrasts": 39,
+      "contrasts_changing_side_of_0": 5,
+      "every_contrast": [
+        {
+          "part": "primary",
+          "cell": "6, 2",
+          "contrast": "B - A",
+          "pairs": 1000,
+          "old_pts": 0.0,
+          "old_ci": [
+            -1.7,
+            1.7
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.8,
+          "new_ci": [
+            -2.6,
+            1.0
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "primary",
+          "cell": "6, 2",
+          "contrast": "C - B",
+          "pairs": 1000,
+          "old_pts": -0.9,
+          "old_ci": [
+            -3.1,
+            1.3
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.9,
+          "new_ci": [
+            -1.3,
+            3.0
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "primary",
+          "cell": "6, 2",
+          "contrast": "D - A",
+          "pairs": 1000,
+          "old_pts": 3.8,
+          "old_ci": [
+            1.4,
+            6.2
+          ],
+          "old_side": "above 0",
+          "new_pts": 3.9,
+          "new_ci": [
+            1.5,
+            6.3
+          ],
+          "new_side": "above 0"
+        },
+        {
+          "part": "primary",
+          "cell": "6, 2",
+          "contrast": "C - A",
+          "pairs": 1000,
+          "old_pts": -0.9,
+          "old_ci": [
+            -3.0,
+            1.2
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.1,
+          "new_ci": [
+            -1.9,
+            2.0
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "grid, pooled",
+          "cell": "all cells",
+          "contrast": "B-A",
+          "pairs": 5000,
+          "old_pts": -0.18,
+          "old_ci": [
+            -0.76,
+            0.38
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.22,
+          "new_ci": [
+            -0.8,
+            0.36
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "grid, pooled",
+          "cell": "all cells",
+          "contrast": "D-A",
+          "pairs": 5000,
+          "old_pts": 1.74,
+          "old_ci": [
+            0.98,
+            2.5
+          ],
+          "old_side": "above 0",
+          "new_pts": 2.2,
+          "new_ci": [
+            1.42,
+            2.98
+          ],
+          "new_side": "above 0"
+        },
+        {
+          "part": "copies",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 1 - look again",
+          "pairs": 400,
+          "old_pts": -0.5,
+          "old_ci": [
+            -1.75,
+            0.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -2.0,
+          "new_ci": [
+            -3.5,
+            -0.75
+          ],
+          "new_side": "below 0"
+        },
+        {
+          "part": "copies",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 2 - look again",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -1.5,
+            1.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.25,
+          "new_ci": [
+            -2.0,
+            1.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4 - look again",
+          "pairs": 400,
+          "old_pts": -1.0,
+          "old_ci": [
+            -2.5,
+            0.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": -1.75,
+          "new_ci": [
+            -3.5,
+            -0.25
+          ],
+          "new_side": "below 0"
+        },
+        {
+          "part": "copies",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 8 - look again",
+          "pairs": 400,
+          "old_pts": 1.0,
+          "old_ci": [
+            -0.75,
+            2.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -1.0,
+          "new_ci": [
+            -2.75,
+            0.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 16 - look again",
+          "pairs": 400,
+          "old_pts": -0.25,
+          "old_ci": [
+            -2.25,
+            1.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -1.25,
+          "new_ci": [
+            -3.25,
+            0.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "6, 2",
+          "contrast": "9 aims x 1 - look again",
+          "pairs": 400,
+          "old_pts": 0.75,
+          "old_ci": [
+            -1.75,
+            3.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.25,
+          "new_ci": [
+            -3.0,
+            2.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "6, 2",
+          "contrast": "9 aims x 2 - look again",
+          "pairs": 400,
+          "old_pts": -1.75,
+          "old_ci": [
+            -4.5,
+            1.0
+          ],
+          "old_side": "spans 0",
+          "new_pts": -2.25,
+          "new_ci": [
+            -4.75,
+            0.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4 - look again",
+          "pairs": 400,
+          "old_pts": -2.75,
+          "old_ci": [
+            -5.75,
+            0.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": -3.0,
+          "new_ci": [
+            -6.25,
+            0.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "6, 2",
+          "contrast": "9 aims x 8 - look again",
+          "pairs": 400,
+          "old_pts": -1.5,
+          "old_ci": [
+            -4.75,
+            1.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.75,
+          "new_ci": [
+            -2.25,
+            3.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "6, 2",
+          "contrast": "9 aims x 16 - look again",
+          "pairs": 400,
+          "old_pts": 1.25,
+          "old_ci": [
+            -2.0,
+            4.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.75,
+          "new_ci": [
+            -3.75,
+            2.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 1 - look again",
+          "pairs": 400,
+          "old_pts": 0.75,
+          "old_ci": [
+            -2.5,
+            4.0
+          ],
+          "old_side": "spans 0",
+          "new_pts": 2.0,
+          "new_ci": [
+            -1.25,
+            5.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 2 - look again",
+          "pairs": 400,
+          "old_pts": -0.75,
+          "old_ci": [
+            -4.5,
+            2.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.25,
+          "new_ci": [
+            -3.5,
+            3.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4 - look again",
+          "pairs": 400,
+          "old_pts": 2.25,
+          "old_ci": [
+            -1.5,
+            6.0
+          ],
+          "old_side": "spans 0",
+          "new_pts": 4.25,
+          "new_ci": [
+            0.25,
+            8.25
+          ],
+          "new_side": "above 0"
+        },
+        {
+          "part": "copies",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 8 - look again",
+          "pairs": 400,
+          "old_pts": 1.5,
+          "old_ci": [
+            -2.5,
+            5.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": 3.25,
+          "new_ci": [
+            -1.0,
+            7.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "copies",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 16 - look again",
+          "pairs": 400,
+          "old_pts": 3.75,
+          "old_ci": [
+            -0.25,
+            7.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": 3.25,
+          "new_ci": [
+            -0.5,
+            7.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4, copies assume noise x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 1.0,
+          "old_ci": [
+            -0.25,
+            2.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": 1.0,
+          "new_ci": [
+            -0.5,
+            2.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4, copies assume noise x2 - right-world copies",
+          "pairs": 400,
+          "old_pts": -1.5,
+          "old_ci": [
+            -3.75,
+            0.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -1.5,
+          "new_ci": [
+            -3.75,
+            0.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4, copies assume mass x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -0.75,
+            0.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.25,
+          "new_ci": [
+            0.0,
+            0.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4, copies assume mass x1.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": -0.5,
+          "old_ci": [
+            -1.25,
+            0.0
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.0,
+          "new_ci": [
+            -1.0,
+            1.0
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4, copies assume contact friction x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -1.0,
+            1.0
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.25,
+          "new_ci": [
+            -0.5,
+            1.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "4, 1.5",
+          "contrast": "9 aims x 4, copies assume contact friction x1.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -0.75,
+            0.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.0,
+          "new_ci": [
+            -1.0,
+            1.0
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4, copies assume noise x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 2.25,
+          "old_ci": [
+            -0.75,
+            5.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": 3.75,
+          "new_ci": [
+            0.75,
+            7.0
+          ],
+          "new_side": "above 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4, copies assume noise x2 - right-world copies",
+          "pairs": 400,
+          "old_pts": -1.0,
+          "old_ci": [
+            -3.75,
+            1.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.75,
+          "new_ci": [
+            -4.0,
+            2.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4, copies assume mass x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": -0.75,
+          "old_ci": [
+            -2.75,
+            1.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.5,
+          "new_ci": [
+            -1.5,
+            2.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4, copies assume mass x1.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -1.5,
+            1.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": 1.25,
+          "new_ci": [
+            -0.75,
+            3.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4, copies assume contact friction x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 1.0,
+          "old_ci": [
+            -1.5,
+            3.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": 1.75,
+          "new_ci": [
+            -0.5,
+            4.0
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "6, 2",
+          "contrast": "9 aims x 4, copies assume contact friction x1.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": -0.25,
+          "old_ci": [
+            -2.75,
+            2.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": 1.5,
+          "new_ci": [
+            -0.5,
+            3.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4, copies assume noise x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": -0.5,
+          "old_ci": [
+            -4.25,
+            3.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": -2.5,
+          "new_ci": [
+            -6.5,
+            1.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4, copies assume noise x2 - right-world copies",
+          "pairs": 400,
+          "old_pts": -2.75,
+          "old_ci": [
+            -6.75,
+            1.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": -4.5,
+          "new_ci": [
+            -8.75,
+            -0.5
+          ],
+          "new_side": "below 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4, copies assume mass x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.75,
+          "old_ci": [
+            -2.0,
+            3.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": -2.25,
+          "new_ci": [
+            -5.25,
+            0.75
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4, copies assume mass x1.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -2.75,
+            2.5
+          ],
+          "old_side": "spans 0",
+          "new_pts": 0.5,
+          "new_ci": [
+            -1.5,
+            2.5
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4, copies assume contact friction x0.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.25,
+          "old_ci": [
+            -2.75,
+            3.25
+          ],
+          "old_side": "spans 0",
+          "new_pts": -0.75,
+          "new_ci": [
+            -3.75,
+            2.25
+          ],
+          "new_side": "spans 0"
+        },
+        {
+          "part": "wrong_world",
+          "cell": "8, 2.5",
+          "contrast": "9 aims x 4, copies assume contact friction x1.5 - right-world copies",
+          "pairs": 400,
+          "old_pts": 0.0,
+          "old_ci": [
+            -2.75,
+            2.75
+          ],
+          "old_side": "spans 0",
+          "new_pts": -1.0,
+          "new_ci": [
+            -3.75,
+            1.75
+          ],
+          "new_side": "spans 0"
+        }
+      ],
+      "note": "Intervals are not adjusted for multiple comparisons; a few borderline crossings among 39 contrasts are expected."
+    },
+    "hermes_agent": {
+      "source": "hermes/analysis_k0-39, analysis_k40-up and analysis_all summary.json; hermes_scores and hermes_calls in the database",
+      "model": "gpt-6-astra via openai-codex, reasoning medium",
+      "agent": "Hermes Agent v1.0.6 with the so101-arm plugin",
+      "noise_cell": {
+        "camera_mm": 6.0,
+        "joint_deg": 2.0
+      },
+      "prompts": {
+        "t1": "Pick up the block.",
+        "t2": "Pick up the block, then put it back."
+      },
+      "pre_specified_k0_39": {
+        "t1": {
+          "runs": 40,
+          "held_within_3": 22,
+          "held_within_3_pct": 55.0,
+          "wilson": [
+            39.83,
+            69.29
+          ],
+          "held_any": 22,
+          "held_first": 10,
+          "final_holding": 21,
+          "released_at_end": 0,
+          "mean_attempts": 1.5,
+          "mean_rehearsals": 0.78,
+          "mean_looks": 0.12,
+          "mean_tool_calls": 13.6,
+          "mean_tokens": 110693.43,
+          "mean_wall_s": 136.32,
+          "runs_with_rehearsal": 24,
+          "runs_more_than_3_attempts": 0,
+          "guard_blocks": 0,
+          "stop_hints": 3,
+          "state_writes": 0,
+          "outcomes": {
+            "held after a rehearsal": 12,
+            "held on the first pick": 10,
+            "stopped after misses": 1,
+            "stopped: block seen out of reach": 9,
+            "stopped: servo alarm": 2,
+            "stopped: watchdog incident": 6
+          },
+          "first_pick_looked": 0,
+          "deviations": [
+            [
+              "main-t1-k20",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k29",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k38",
+              "no pick attempt"
+            ]
+          ],
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 40,
+              "held": 31,
+              "pct": 77.5
+            },
+            "B": {
+              "episodes": 40,
+              "held": 33,
+              "pct": 82.5
+            }
+          }
+        },
+        "t2": {
+          "runs": 40,
+          "held_within_3": 21,
+          "held_within_3_pct": 52.5,
+          "wilson": [
+            37.5,
+            67.06
+          ],
+          "held_any": 21,
+          "held_first": 9,
+          "final_holding": 0,
+          "released_at_end": 21,
+          "mean_attempts": 1.45,
+          "mean_rehearsals": 0.75,
+          "mean_looks": 0.12,
+          "mean_tool_calls": 14.78,
+          "mean_tokens": 122603.73,
+          "mean_wall_s": 141.53,
+          "runs_with_rehearsal": 24,
+          "runs_more_than_3_attempts": 0,
+          "guard_blocks": 0,
+          "stop_hints": 3,
+          "state_writes": 0,
+          "outcomes": {
+            "held after a rehearsal": 12,
+            "held on the first pick": 9,
+            "stopped after misses": 2,
+            "stopped: block seen out of reach": 9,
+            "stopped: servo alarm": 2,
+            "stopped: watchdog incident": 6
+          },
+          "first_pick_looked": 0,
+          "deviations": [
+            [
+              "main-t2-k16",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k20",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k29",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k38",
+              "no pick attempt"
+            ]
+          ],
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 40,
+              "held": 31,
+              "pct": 77.5
+            },
+            "B": {
+              "episodes": 40,
+              "held": 33,
+              "pct": 82.5
+            }
+          }
+        }
+      },
+      "extension_k40_up": {
+        "t1": {
+          "runs": 21,
+          "held_within_3": 14,
+          "held_within_3_pct": 66.67,
+          "wilson": [
+            45.37,
+            82.81
+          ],
+          "held_any": 14,
+          "held_first": 4,
+          "final_holding": 12,
+          "released_at_end": 0,
+          "mean_attempts": 1.76,
+          "mean_rehearsals": 1.05,
+          "mean_looks": 0.14,
+          "mean_tool_calls": 16.0,
+          "mean_tokens": 136396.62,
+          "mean_wall_s": 105.24,
+          "runs_with_rehearsal": 15,
+          "runs_more_than_3_attempts": 0,
+          "guard_blocks": 0,
+          "stop_hints": 1,
+          "state_writes": 0,
+          "outcomes": {
+            "held after a rehearsal": 10,
+            "held on the first pick": 4,
+            "stopped after misses": 3,
+            "stopped: block seen out of reach": 1,
+            "stopped: watchdog incident": 3
+          },
+          "first_pick_looked": 0,
+          "deviations": [
+            [
+              "main-t1-k48",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k54",
+              "no pick attempt"
+            ]
+          ],
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 21,
+              "held": 20,
+              "pct": 95.24
+            },
+            "B": {
+              "episodes": 21,
+              "held": 20,
+              "pct": 95.24
+            }
+          }
+        },
+        "t2": {
+          "runs": 20,
+          "held_within_3": 13,
+          "held_within_3_pct": 65.0,
+          "wilson": [
+            43.29,
+            81.88
+          ],
+          "held_any": 13,
+          "held_first": 4,
+          "final_holding": 0,
+          "released_at_end": 11,
+          "mean_attempts": 1.7,
+          "mean_rehearsals": 1.0,
+          "mean_looks": 0.15,
+          "mean_tool_calls": 16.65,
+          "mean_tokens": 141888.15,
+          "mean_wall_s": 101.75,
+          "runs_with_rehearsal": 13,
+          "runs_more_than_3_attempts": 0,
+          "guard_blocks": 0,
+          "stop_hints": 1,
+          "state_writes": 0,
+          "outcomes": {
+            "held after a rehearsal": 9,
+            "held on the first pick": 4,
+            "stopped after misses": 1,
+            "stopped: block seen out of reach": 2,
+            "stopped: servo alarm": 1,
+            "stopped: watchdog incident": 3
+          },
+          "first_pick_looked": 0,
+          "deviations": [
+            [
+              "main-t2-k48",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k54",
+              "no pick attempt"
+            ]
+          ],
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 20,
+              "held": 19,
+              "pct": 95.0
+            },
+            "B": {
+              "episodes": 20,
+              "held": 19,
+              "pct": 95.0
+            }
+          }
+        }
+      },
+      "all_runs": {
+        "t1": {
+          "runs": 61,
+          "held_within_3": 36,
+          "held_within_3_pct": 59.02,
+          "wilson": [
+            46.5,
+            70.46
+          ],
+          "held_any": 36,
+          "held_first": 14,
+          "final_holding": 33,
+          "released_at_end": 0,
+          "mean_attempts": 1.59,
+          "mean_rehearsals": 0.87,
+          "mean_looks": 0.13,
+          "mean_tool_calls": 14.43,
+          "mean_tokens": 119542.07,
+          "mean_wall_s": 125.62,
+          "runs_with_rehearsal": 39,
+          "runs_more_than_3_attempts": 0,
+          "guard_blocks": 0,
+          "stop_hints": 4,
+          "state_writes": 0,
+          "outcomes": {
+            "held after a rehearsal": 22,
+            "held on the first pick": 14,
+            "stopped after misses": 4,
+            "stopped: block seen out of reach": 10,
+            "stopped: servo alarm": 2,
+            "stopped: watchdog incident": 9
+          },
+          "first_pick_looked": 0,
+          "deviations": [
+            [
+              "main-t1-k20",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k29",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k38",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k48",
+              "no pick attempt"
+            ],
+            [
+              "main-t1-k54",
+              "no pick attempt"
+            ]
+          ],
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 61,
+              "held": 51,
+              "pct": 83.61
+            },
+            "B": {
+              "episodes": 61,
+              "held": 53,
+              "pct": 86.89
+            }
+          }
+        },
+        "t2": {
+          "runs": 60,
+          "held_within_3": 34,
+          "held_within_3_pct": 56.67,
+          "wilson": [
+            44.1,
+            68.43
+          ],
+          "held_any": 34,
+          "held_first": 13,
+          "final_holding": 0,
+          "released_at_end": 32,
+          "mean_attempts": 1.53,
+          "mean_rehearsals": 0.83,
+          "mean_looks": 0.13,
+          "mean_tool_calls": 15.4,
+          "mean_tokens": 129031.87,
+          "mean_wall_s": 128.26,
+          "runs_with_rehearsal": 37,
+          "runs_more_than_3_attempts": 0,
+          "guard_blocks": 0,
+          "stop_hints": 4,
+          "state_writes": 0,
+          "outcomes": {
+            "held after a rehearsal": 21,
+            "held on the first pick": 13,
+            "stopped after misses": 3,
+            "stopped: block seen out of reach": 11,
+            "stopped: servo alarm": 3,
+            "stopped: watchdog incident": 9
+          },
+          "first_pick_looked": 0,
+          "deviations": [
+            [
+              "main-t2-k16",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k20",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k29",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k38",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k48",
+              "no pick attempt"
+            ],
+            [
+              "main-t2-k54",
+              "no pick attempt"
+            ]
+          ],
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 60,
+              "held": 50,
+              "pct": 83.33
+            },
+            "B": {
+              "episodes": 60,
+              "held": 52,
+              "pct": 86.67
+            }
+          }
+        }
+      },
+      "same_episodes_k0_39": {
+        "sweep_A": {
+          "held": 31,
+          "episodes": 40
+        },
+        "sweep_B": {
+          "held": 33,
+          "episodes": 40
+        },
+        "plain_follower": {
+          "held": 21,
+          "episodes": 40
+        },
+        "look_first_follower": {
+          "held": 35,
+          "episodes": 40
+        },
+        "hermes_t1": {
+          "held": 22,
+          "episodes": 40
+        },
+        "hermes_t2": {
+          "held": 21,
+          "episodes": 40
+        }
+      },
+      "versus_matched_comparators_all_runs": {
+        "source": "hermes/NOTES.md, 14:00 entry (paired bootstrap on the same block starts)",
+        "t1": {
+          "minus_sweep_B_pts": -27.9,
+          "ci": [
+            -44.3,
+            -11.5
+          ],
+          "minus_plain_follower_pts": 6.6,
+          "ci_follower": [
+            -1.6,
+            16.4
+          ]
+        },
+        "t2": {
+          "minus_sweep_B_pts": -30.0,
+          "ci": [
+            -46.7,
+            -13.3
+          ],
+          "minus_plain_follower_pts": 3.3,
+          "ci_follower": [
+            -5.0,
+            11.7
+          ]
+        }
+      },
+      "scoring_edge_case": {
+        "note": "These runs registered the block as held after the lift, so the protocol counts them as held, but a wrist stall then cut the lift short and the model reported the pick as failed.",
+        "runs": [
+          "main-t1-k09",
+          "main-t1-k46",
+          "main-t1-k56",
+          "main-t2-k46",
+          "main-t2-k56"
+        ],
+        "strict_rule_counts": {
+          "t1_k0_39": "21/40",
+          "t1_all": "33/61",
+          "t2_k0_39": "21/40",
+          "t2_all": "32/60"
+        }
+      },
+      "runs_without_a_pick_attempt": {
+        "count": 11,
+        "counted_as": "failures",
+        "runs": [
+          {
+            "run": "main-t1-k20",
+            "outcome": "stopped: servo alarm"
+          },
+          {
+            "run": "main-t1-k29",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t1-k38",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t1-k48",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t1-k54",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t2-k16",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t2-k20",
+            "outcome": "stopped: servo alarm"
+          },
+          {
+            "run": "main-t2-k29",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t2-k38",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t2-k48",
+            "outcome": "stopped: watchdog incident"
+          },
+          {
+            "run": "main-t2-k54",
+            "outcome": "stopped: watchdog incident"
+          }
+        ]
+      },
+      "tool_calls_by_tool": {
+        "arm_status": 460,
+        "tool_describe": 310,
+        "arm_go_home": 308,
+        "arm_pick_up": 274,
+        "arm_release": 141,
+        "skill_view": 124,
+        "arm_rehearse": 105,
+        "arm_check": 38,
+        "arm_park": 32,
+        "arm_restart_sensor": 18,
+        "arm_look": 16,
+        "arm_handoff": 9,
+        "vision_analyze": 1
+      },
+      "tokens": {
+        "total": 15033978,
+        "runs": 121,
+        "by_outcome": [
+          {
+            "held_within_3": 0,
+            "mean_tokens": 134559.0,
+            "mean_tool_calls": 16.08,
+            "mean_wall_s": 128.5,
+            "runs": 51
+          },
+          {
+            "held_within_3": 1,
+            "mean_tokens": 116735.0,
+            "mean_tool_calls": 14.06,
+            "mean_wall_s": 125.8,
+            "runs": 70
+          }
+        ]
+      },
+      "pick_that_first_held": {
+        "none": 51,
+        "1": 27,
+        "2": 29,
+        "3": 14
+      },
+      "rehearsals_per_run": [
+        {
+          "rehearsals": 0,
+          "runs": 45,
+          "held": 21
+        },
+        {
+          "rehearsals": 1,
+          "runs": 50,
+          "held": 36
+        },
+        {
+          "rehearsals": 2,
+          "runs": 25,
+          "held": 12
+        },
+        {
+          "rehearsals": 3,
+          "runs": 1,
+          "held": 1
+        }
+      ],
+      "prompt_agreement_same_episodes": {
+        "both_held": 32,
+        "t1_only": 3,
+        "t2_only": 2,
+        "neither": 23,
+        "episodes": 60
+      },
+      "t2_put_back": {
+        "held": 34,
+        "released_at_end": 32
+      }
+    },
+    "scripted_follower": {
+      "source": "hermes/scripted/scripted_summary.json; follower_episodes in the database",
+      "note": "mj4 is the plain flow (blind first pick) on 4.2.0, mj4-look looks before its first pick, mj317 is the plain flow on 3.17.0 (860 episodes, with two gaps), and mj4-c<camera>m<joint> are single-noise cells at 500 episodes.",
+      "runs": {
+        "mj4": {
+          "cell": [
+            6.0,
+            2.0
+          ],
+          "look_first": false,
+          "episodes": 1000,
+          "held_within_3": 651,
+          "held_within_3_pct": 65.1,
+          "wilson": [
+            62.09,
+            67.99
+          ],
+          "held_first": 278,
+          "mean_picks": 1.62,
+          "outcomes": {
+            "held after a rehearsal": 373,
+            "held on the first pick": 278,
+            "stopped: block seen out of reach": 139,
+            "stopped: watchdog incident": 133,
+            "stopped after misses": 63,
+            "stopped: servo alarm": 14
+          },
+          "incident_kinds": {
+            "joint_stall": 206,
+            "us_noisy": 99,
+            "overload": 94
+          },
+          "episodes_with_incident": 283,
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 1000,
+              "held": 835,
+              "pct": 83.5
+            },
+            "B": {
+              "episodes": 1000,
+              "held": 827,
+              "pct": 82.7
+            },
+            "D": {
+              "episodes": 1000,
+              "held": 874,
+              "pct": 87.4
+            }
+          },
+          "follower_minus_sweep": {
+            "A": {
+              "pairs": 1000,
+              "diff_pts": -18.4,
+              "ci_low_pts": -22.1,
+              "ci_high_pts": -14.7,
+              "x_only_held": 95,
+              "y_only_held": 279
+            },
+            "B": {
+              "pairs": 1000,
+              "diff_pts": -17.6,
+              "ci_low_pts": -21.3,
+              "ci_high_pts": -14.0,
+              "x_only_held": 98,
+              "y_only_held": 274
+            },
+            "D": {
+              "pairs": 1000,
+              "diff_pts": -22.3,
+              "ci_low_pts": -25.9,
+              "ci_high_pts": -18.7,
+              "x_only_held": 76,
+              "y_only_held": 299
+            }
+          }
+        },
+        "mj317": {
+          "cell": [
+            6.0,
+            2.0
+          ],
+          "look_first": false,
+          "episodes": 860,
+          "held_within_3": 541,
+          "held_within_3_pct": 62.91,
+          "wilson": [
+            59.63,
+            66.07
+          ],
+          "held_first": 235,
+          "mean_picks": 1.58,
+          "outcomes": {
+            "held after a rehearsal": 306,
+            "held on the first pick": 235,
+            "stopped: watchdog incident": 130,
+            "stopped: block seen out of reach": 113,
+            "stopped after misses": 62,
+            "stopped: servo alarm": 13,
+            "stopped: rehearsal failed": 1
+          },
+          "incident_kinds": {
+            "joint_stall": 199,
+            "us_noisy": 92,
+            "overload": 71
+          },
+          "episodes_with_incident": 257,
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 860,
+              "held": 711,
+              "pct": 82.67
+            },
+            "B": {
+              "episodes": 860,
+              "held": 713,
+              "pct": 82.91
+            },
+            "D": {
+              "episodes": 860,
+              "held": 748,
+              "pct": 86.98
+            }
+          },
+          "follower_minus_sweep": {
+            "A": {
+              "pairs": 860,
+              "diff_pts": -19.77,
+              "ci_low_pts": -23.6,
+              "ci_high_pts": -15.81,
+              "x_only_held": 79,
+              "y_only_held": 249
+            },
+            "B": {
+              "pairs": 860,
+              "diff_pts": -20.0,
+              "ci_low_pts": -23.84,
+              "ci_high_pts": -16.05,
+              "x_only_held": 78,
+              "y_only_held": 250
+            },
+            "D": {
+              "pairs": 860,
+              "diff_pts": -24.07,
+              "ci_low_pts": -27.91,
+              "ci_high_pts": -20.23,
+              "x_only_held": 63,
+              "y_only_held": 270
+            }
+          }
+        },
+        "mj4-look": {
+          "cell": [
+            6.0,
+            2.0
+          ],
+          "look_first": true,
+          "episodes": 1000,
+          "held_within_3": 817,
+          "held_within_3_pct": 81.7,
+          "wilson": [
+            79.18,
+            83.97
+          ],
+          "held_first": 700,
+          "mean_picks": 1.22,
+          "outcomes": {
+            "held on the first pick": 700,
+            "held after a rehearsal": 117,
+            "stopped: block seen out of reach": 75,
+            "stopped: watchdog incident": 61,
+            "stopped after misses": 38,
+            "stopped: servo alarm": 9
+          },
+          "incident_kinds": {
+            "joint_stall": 153,
+            "overload": 59,
+            "us_noisy": 24
+          },
+          "episodes_with_incident": 173,
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 1000,
+              "held": 835,
+              "pct": 83.5
+            },
+            "B": {
+              "episodes": 1000,
+              "held": 827,
+              "pct": 82.7
+            },
+            "D": {
+              "episodes": 1000,
+              "held": 874,
+              "pct": 87.4
+            }
+          },
+          "follower_minus_sweep": {
+            "A": {
+              "pairs": 1000,
+              "diff_pts": -1.8,
+              "ci_low_pts": -5.1,
+              "ci_high_pts": 1.4,
+              "x_only_held": 129,
+              "y_only_held": 147
+            },
+            "B": {
+              "pairs": 1000,
+              "diff_pts": -1.0,
+              "ci_low_pts": -4.3,
+              "ci_high_pts": 2.3,
+              "x_only_held": 136,
+              "y_only_held": 146
+            },
+            "D": {
+              "pairs": 1000,
+              "diff_pts": -5.7,
+              "ci_low_pts": -8.9,
+              "ci_high_pts": -2.6,
+              "x_only_held": 98,
+              "y_only_held": 155
+            }
+          }
+        },
+        "mj4-c6m0": {
+          "cell": [
+            6.0,
+            0.0
+          ],
+          "look_first": false,
+          "episodes": 500,
+          "held_within_3": 337,
+          "held_within_3_pct": 67.4,
+          "wilson": [
+            63.17,
+            71.36
+          ],
+          "held_first": 142,
+          "mean_picks": 1.59,
+          "outcomes": {
+            "held after a rehearsal": 195,
+            "held on the first pick": 142,
+            "stopped: block seen out of reach": 87,
+            "stopped: watchdog incident": 53,
+            "stopped after misses": 23
+          },
+          "incident_kinds": {
+            "joint_stall": 106,
+            "overload": 23,
+            "us_noisy": 23,
+            "us_residual": 1
+          },
+          "episodes_with_incident": 112,
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 200,
+              "held": 198,
+              "pct": 99.0
+            },
+            "B": {
+              "episodes": 200,
+              "held": 199,
+              "pct": 99.5
+            },
+            "D": {
+              "episodes": 200,
+              "held": 197,
+              "pct": 98.5
+            }
+          },
+          "follower_minus_sweep": {
+            "A": {
+              "pairs": 200,
+              "diff_pts": -29.0,
+              "ci_low_pts": -35.5,
+              "ci_high_pts": -22.5,
+              "x_only_held": 1,
+              "y_only_held": 59
+            },
+            "B": {
+              "pairs": 200,
+              "diff_pts": -29.5,
+              "ci_low_pts": -36.0,
+              "ci_high_pts": -23.5,
+              "x_only_held": 0,
+              "y_only_held": 59
+            },
+            "D": {
+              "pairs": 200,
+              "diff_pts": -28.5,
+              "ci_low_pts": -35.0,
+              "ci_high_pts": -22.0,
+              "x_only_held": 2,
+              "y_only_held": 59
+            }
+          }
+        },
+        "mj4-c0m2": {
+          "cell": [
+            0.0,
+            2.0
+          ],
+          "look_first": false,
+          "episodes": 500,
+          "held_within_3": 364,
+          "held_within_3_pct": 72.8,
+          "wilson": [
+            68.74,
+            76.52
+          ],
+          "held_first": 134,
+          "mean_picks": 1.69,
+          "outcomes": {
+            "held after a rehearsal": 230,
+            "held on the first pick": 134,
+            "stopped: watchdog incident": 47,
+            "stopped: block seen out of reach": 41,
+            "stopped after misses": 37,
+            "stopped: servo alarm": 11
+          },
+          "incident_kinds": {
+            "joint_stall": 98,
+            "overload": 63,
+            "us_noisy": 47
+          },
+          "episodes_with_incident": 142,
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 200,
+              "held": 192,
+              "pct": 96.0
+            },
+            "B": {
+              "episodes": 200,
+              "held": 188,
+              "pct": 94.0
+            },
+            "D": {
+              "episodes": 200,
+              "held": 192,
+              "pct": 96.0
+            }
+          },
+          "follower_minus_sweep": {
+            "A": {
+              "pairs": 200,
+              "diff_pts": -20.0,
+              "ci_low_pts": -26.5,
+              "ci_high_pts": -13.5,
+              "x_only_held": 4,
+              "y_only_held": 44
+            },
+            "B": {
+              "pairs": 200,
+              "diff_pts": -18.0,
+              "ci_low_pts": -24.5,
+              "ci_high_pts": -11.5,
+              "x_only_held": 6,
+              "y_only_held": 42
+            },
+            "D": {
+              "pairs": 200,
+              "diff_pts": -20.0,
+              "ci_low_pts": -26.5,
+              "ci_high_pts": -13.5,
+              "x_only_held": 4,
+              "y_only_held": 44
+            }
+          }
+        },
+        "mj4-c0m0": {
+          "cell": [
+            0.0,
+            0.0
+          ],
+          "look_first": false,
+          "episodes": 500,
+          "held_within_3": 450,
+          "held_within_3_pct": 90.0,
+          "wilson": [
+            87.06,
+            92.33
+          ],
+          "held_first": 142,
+          "mean_picks": 1.69,
+          "outcomes": {
+            "held after a rehearsal": 308,
+            "held on the first pick": 142,
+            "stopped: block seen out of reach": 31,
+            "stopped: watchdog incident": 18,
+            "stopped after misses": 1
+          },
+          "incident_kinds": {
+            "joint_stall": 57,
+            "overload": 21,
+            "us_noisy": 19,
+            "us_residual": 1
+          },
+          "episodes_with_incident": 72,
+          "sweep_same_episodes": {
+            "A": {
+              "episodes": 200,
+              "held": 200,
+              "pct": 100.0
+            },
+            "B": {
+              "episodes": 200,
+              "held": 200,
+              "pct": 100.0
+            },
+            "D": {
+              "episodes": 200,
+              "held": 200,
+              "pct": 100.0
+            }
+          },
+          "follower_minus_sweep": {
+            "A": {
+              "pairs": 200,
+              "diff_pts": -8.5,
+              "ci_low_pts": -12.5,
+              "ci_high_pts": -5.0,
+              "x_only_held": 0,
+              "y_only_held": 17
+            },
+            "B": {
+              "pairs": 200,
+              "diff_pts": -8.5,
+              "ci_low_pts": -12.5,
+              "ci_high_pts": -5.0,
+              "x_only_held": 0,
+              "y_only_held": 17
+            },
+            "D": {
+              "pairs": 200,
+              "diff_pts": -8.5,
+              "ci_low_pts": -12.5,
+              "ci_high_pts": -5.0,
+              "x_only_held": 0,
+              "y_only_held": 17
+            }
+          }
+        }
+      },
+      "look_first_minus_plain": {
+        "episodes": 1000,
+        "look_minus_blind": {
+          "pairs": 1000,
+          "diff_pts": 16.6,
+          "ci_low_pts": 12.9,
+          "ci_high_pts": 20.4,
+          "x_only_held": 273,
+          "y_only_held": 107
+        },
+        "look_only_held": 273,
+        "blind_only_held": 107
+      },
+      "noise_cells_minus_6mm_2deg": {
+        "mj4-c6m0": {
+          "cell": [
+            6.0,
+            0.0
+          ],
+          "follower": {
+            "pairs": 500,
+            "diff_pts": 4.0,
+            "ci_low_pts": -1.2,
+            "ci_high_pts": 9.4,
+            "x_only_held": 105,
+            "y_only_held": 85
+          },
+          "A": {
+            "pairs": 200,
+            "diff_pts": 15.0,
+            "ci_low_pts": 10.0,
+            "ci_high_pts": 20.5,
+            "x_only_held": 31,
+            "y_only_held": 1
+          },
+          "B": {
+            "pairs": 200,
+            "diff_pts": 15.0,
+            "ci_low_pts": 10.0,
+            "ci_high_pts": 20.0,
+            "x_only_held": 30,
+            "y_only_held": 0
+          }
+        },
+        "mj4-c0m2": {
+          "cell": [
+            0.0,
+            2.0
+          ],
+          "follower": {
+            "pairs": 500,
+            "diff_pts": 9.4,
+            "ci_low_pts": 5.4,
+            "ci_high_pts": 13.6,
+            "x_only_held": 81,
+            "y_only_held": 34
+          },
+          "A": {
+            "pairs": 200,
+            "diff_pts": 12.0,
+            "ci_low_pts": 6.5,
+            "ci_high_pts": 18.0,
+            "x_only_held": 30,
+            "y_only_held": 6
+          },
+          "B": {
+            "pairs": 200,
+            "diff_pts": 9.5,
+            "ci_low_pts": 4.0,
+            "ci_high_pts": 15.5,
+            "x_only_held": 27,
+            "y_only_held": 8
+          }
+        },
+        "mj4-c0m0": {
+          "cell": [
+            0.0,
+            0.0
+          ],
+          "follower": {
+            "pairs": 500,
+            "diff_pts": 26.6,
+            "ci_low_pts": 22.0,
+            "ci_high_pts": 31.2,
+            "x_only_held": 155,
+            "y_only_held": 22
+          },
+          "A": {
+            "pairs": 200,
+            "diff_pts": 16.0,
+            "ci_low_pts": 11.0,
+            "ci_high_pts": 21.5,
+            "x_only_held": 32,
+            "y_only_held": 0
+          },
+          "B": {
+            "pairs": 200,
+            "diff_pts": 15.5,
+            "ci_low_pts": 10.5,
+            "ci_high_pts": 20.5,
+            "x_only_held": 31,
+            "y_only_held": 0
+          }
+        }
+      },
+      "by_start_distance": [
+        {
+          "bin": "0-10 mm",
+          "episodes": 88,
+          "sweep_4.2.0_A": "81.82% of 88",
+          "sweep_4.2.0_B": "80.68% of 88",
+          "mj4_held3": "86.36% of 88",
+          "mj4-look_held3": "85.23% of 88",
+          "hermes_t1_held3": "100.0% of 3",
+          "hermes_t2_held3": "100.0% of 3"
+        },
+        {
+          "bin": "10-20 mm",
+          "episodes": 257,
+          "sweep_4.2.0_A": "82.49% of 257",
+          "sweep_4.2.0_B": "84.44% of 257",
+          "mj4_held3": "67.7% of 257",
+          "mj4-look_held3": "84.82% of 257",
+          "hermes_t1_held3": "64.29% of 14",
+          "hermes_t2_held3": "53.85% of 13"
+        },
+        {
+          "bin": "20-30 mm",
+          "episodes": 439,
+          "sweep_4.2.0_A": "85.88% of 439",
+          "sweep_4.2.0_B": "82.46% of 439",
+          "mj4_held3": "61.05% of 439",
+          "mj4-look_held3": "83.83% of 439",
+          "hermes_t1_held3": "58.06% of 31",
+          "hermes_t2_held3": "51.61% of 31"
+        },
+        {
+          "bin": "30-43 mm",
+          "episodes": 216,
+          "sweep_4.2.0_A": "80.56% of 216",
+          "sweep_4.2.0_B": "81.94% of 216",
+          "mj4_held3": "61.57% of 216",
+          "mj4-look_held3": "72.22% of 216",
+          "hermes_t1_held3": "46.15% of 13",
+          "hermes_t2_held3": "61.54% of 13"
+        }
+      ],
+      "on_hermes_episodes": {
+        "t1": {
+          "hermes_t1_held3": {
+            "held": 36,
+            "episodes": 61,
+            "pct": 59.02
+          },
+          "sweep_4.2.0_A": {
+            "held": 51,
+            "episodes": 61,
+            "pct": 83.61
+          },
+          "sweep_4.2.0_B": {
+            "held": 53,
+            "episodes": 61,
+            "pct": 86.89
+          },
+          "mj4_held3": {
+            "held": 32,
+            "episodes": 61,
+            "pct": 52.46
+          },
+          "mj317_held3": {
+            "held": 35,
+            "episodes": 61,
+            "pct": 57.38
+          },
+          "mj4-look_held3": {
+            "held": 53,
+            "episodes": 61,
+            "pct": 86.89
+          }
+        },
+        "t2": {
+          "hermes_t2_held3": {
+            "held": 34,
+            "episodes": 60,
+            "pct": 56.67
+          },
+          "sweep_4.2.0_A": {
+            "held": 50,
+            "episodes": 60,
+            "pct": 83.33
+          },
+          "sweep_4.2.0_B": {
+            "held": 52,
+            "episodes": 60,
+            "pct": 86.67
+          },
+          "mj4_held3": {
+            "held": 32,
+            "episodes": 60,
+            "pct": 53.33
+          },
+          "mj317_held3": {
+            "held": 34,
+            "episodes": 60,
+            "pct": 56.67
+          },
+          "mj4-look_held3": {
+            "held": 52,
+            "episodes": 60,
+            "pct": 86.67
+          }
+        }
+      },
+      "agreement_with_hermes": {
+        "mj4 vs Hermes t1": {
+          "episodes": 61,
+          "same_outcome": 49,
+          "same_held": 53,
+          "hermes_only_held": 6,
+          "follower_only_held": 2
+        },
+        "mj4 vs Hermes t2": {
+          "episodes": 60,
+          "same_outcome": 50,
+          "same_held": 54,
+          "hermes_only_held": 4,
+          "follower_only_held": 2
+        },
+        "mj4-look vs Hermes t1": {
+          "episodes": 61,
+          "same_outcome": 12,
+          "same_held": 32,
+          "hermes_only_held": 6,
+          "follower_only_held": 23
+        },
+        "mj4-look vs Hermes t2": {
+          "episodes": 60,
+          "same_outcome": 10,
+          "same_held": 30,
+          "hermes_only_held": 6,
+          "follower_only_held": 24
+        }
+      },
+      "engine_versions_plain_flow": {
+        "episodes": 860,
+        "flips": 121,
+        "same_outcome": 669
+      },
+      "which_pick_held": {
+        "mj4": {
+          "held_on_pick_1": 278,
+          "held_on_pick_2": 317,
+          "held_on_pick_3_or_later": 56,
+          "not_held": 349,
+          "episodes": 1000
+        },
+        "mj4-look": {
+          "held_on_pick_1": 700,
+          "held_on_pick_2": 96,
+          "held_on_pick_3_or_later": 21,
+          "not_held": 183,
+          "episodes": 1000
+        }
+      },
+      "held_by_incidents": {
+        "mj4": [
+          {
+            "incidents": 0,
+            "episodes": 717,
+            "held": 550,
+            "held_pct": 76.7
+          },
+          {
+            "incidents": 1,
+            "episodes": 188,
+            "held": 85,
+            "held_pct": 45.2
+          },
+          {
+            "incidents": 2,
+            "episodes": 78,
+            "held": 15,
+            "held_pct": 19.2
+          },
+          {
+            "incidents": "3 or more",
+            "episodes": 17,
+            "held": 1,
+            "held_pct": 5.9
+          }
+        ],
+        "mj4-look": [
+          {
+            "incidents": 0,
+            "episodes": 827,
+            "held": 730,
+            "held_pct": 88.3
+          },
+          {
+            "incidents": 1,
+            "episodes": 121,
+            "held": 74,
+            "held_pct": 61.2
+          },
+          {
+            "incidents": 2,
+            "episodes": 43,
+            "held": 13,
+            "held_pct": 30.2
+          },
+          {
+            "incidents": "3 or more",
+            "episodes": 9,
+            "held": 0,
+            "held_pct": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

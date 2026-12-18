@@ -1,0 +1,9 @@
+{"run_id": "mem-t1-k00", "exit": 0, "wall_s": 65.7, "final_holding": true, "tokens_total": 111211, "session": "local-829d6a45558a3afdfed0c3977f57b6cfa16f80ce3316b23247b61d77903b550f"}
+{"run_id": "mem-t1-k01", "exit": 0, "wall_s": 37.8, "final_holding": false, "tokens_total": 79934, "session": "local-8739b8c033978855d2d56932280f1c846667031109d7c2937f2dad42ddaf6e43"}
+{"run_id": "mem-t1-k02", "exit": 0, "wall_s": 62.9, "final_holding": true, "tokens_total": 103496, "session": "local-dac18ee52d944ffaaafc809ec53894da9e93b9f68e00396f81d515f754c5b856"}
+{"run_id": "mem-t1-k03", "exit": 0, "wall_s": 77.0, "final_holding": false, "tokens_total": 193523, "session": "local-52c8e01fa7e75b5dbb6580a787c19109d3b73fc67453e9beb6ddd47662eb205d"}
+{"run_id": "mem-t1-k04", "exit": 0, "wall_s": 54.4, "final_holding": true, "tokens_total": 103440, "session": "local-acd775c5fd33430e9e03b7168cd5cc9b3f45a4b0c6d1c95875255c2046f41798"}
+{"run_id": "mem-t1-k05", "exit": 0, "wall_s": 38.6, "final_holding": false, "tokens_total": 71191, "session": "local-3580055e5e8b84297b6d990519091078b6f2a57824b5c57f644865ecdb3fbc13"}
+{"run_id": "mem-t1-k06", "exit": 0, "wall_s": 34.5, "final_holding": false, "tokens_total": 71240, "session": "local-0e9a98416aeb8eee11b8c8b8ab33e8cbba310bb0d88e0876355fa9116e72714a"}
+{"run_id": "mem-t1-k07", "exit": 0, "wall_s": 94.0, "final_holding": true, "tokens_total": 225295, "session": "local-7860bec55a270e223654d13d2524c2fdcbfc131e6a2144156cb6e7b82236fc56"}
+deadline 2026-12-17T20:47:00-08:00 reached before mem-t1-k08; stopping

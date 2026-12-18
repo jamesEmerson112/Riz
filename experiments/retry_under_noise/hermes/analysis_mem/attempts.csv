@@ -1,0 +1,13 @@
+run_id,prompt,k,n,tool,aim,held,failed_at,measured,looked_first,rehearsal_best,followed_best
+mem-t1-k00,t1,0,1,arm_pick_up,"[null, null]",False,grip,"[-22, -24]",False,null,False
+mem-t1-k00,t1,0,2,arm_pick_up,"[-25, -21]",True,,null,True,"[-25.0, -21.0]",True
+mem-t1-k01,t1,1,1,arm_pick_up,"[null, null]",False,grip,"[-25, -21]",False,null,False
+mem-t1-k02,t1,2,1,arm_pick_up,"[null, null]",False,grip,"[-27, 35]",False,null,False
+mem-t1-k02,t1,2,2,arm_pick_up,"[-30, 24]",True,,null,True,"[-30.0, 24.0]",True
+mem-t1-k03,t1,3,1,arm_pick_up,"[null, null]",False,grip,"[-23, -8]",False,null,False
+mem-t1-k04,t1,4,1,arm_pick_up,"[null, null]",False,grip,"[23, 11]",False,null,False
+mem-t1-k04,t1,4,2,arm_pick_up,"[24, 18]",True,,null,True,"[24.0, 18.0]",True
+mem-t1-k05,t1,5,1,arm_pick_up,"[null, null]",False,grip,"[45, 3]",False,null,False
+mem-t1-k06,t1,6,1,arm_pick_up,"[null, null]",False,grip,"[-41, -11]",False,null,False
+mem-t1-k07,t1,7,1,arm_pick_up,"[null, null]",False,grip,"[-30, 30]",False,null,False
+mem-t1-k07,t1,7,2,arm_pick_up,"[-36, 32]",True,,null,True,"[-36.0, 32.0]",True
